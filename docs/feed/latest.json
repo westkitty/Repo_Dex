@@ -2250,7 +2250,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2271,7 +2271,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2292,7 +2292,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2313,7 +2313,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2334,7 +2334,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "a47d3b9acd77d1950d72e0772b3a282f08680ed6",
+        "commit_sha": "458c3aa02925f3b03bf6fea375632dfeadd7cccc",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/a47d3b9acd77d1950d72e0772b3a282f08680ed6/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/458c3aa02925f3b03bf6fea375632dfeadd7cccc/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -6450,20 +6450,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "147799ade32eb097a2",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
         "level": "located",
         "mechanism": "declared-package @vitejs/plugin-react",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
       },
       "statement": "Dependency manifest declares @vitejs/plugin-react",
       "token": "@vitejs/plugin-react"
@@ -6471,20 +6471,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "615a10282611418704",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
         "level": "located",
         "mechanism": "declared-package react",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
       },
       "statement": "Dependency manifest declares react",
       "token": "react"
@@ -6492,20 +6492,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "84f25a02b55254c53f",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -6513,20 +6513,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "9532c257c13a2988cc",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -6534,20 +6534,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "58c607ffadaa38ade9",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7101,7 +7101,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "06c065ab01498d9d6a",
       "kind": "declared-package",
       "repository_id": 1473832588,
@@ -7122,7 +7122,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "388dfeaa8f6c9ca093",
       "kind": "described-export",
       "repository_id": 1473832588,
@@ -7143,7 +7143,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d13d89e6c675c70658",
       "kind": "described-export",
       "repository_id": 1473832588,
@@ -7164,7 +7164,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "f0239f71812a1fd4f9",
       "kind": "declared-package",
       "repository_id": 1473968185,
@@ -7185,7 +7185,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c5b5bcd592d56f07fb",
       "kind": "declared-package",
       "repository_id": 1473968185,
@@ -7204,15 +7204,12 @@
       "token": "typescript"
     }
   ],
-  "content_sha256": "4621a8ad51655caaa9a47d6b6150a52aa2a311ecfda365ac54259bc261e93ff7",
+  "content_sha256": "2e1cd678452952a11ebf43986d96a8e765de20d1e784c469f20dd3f882f0d6ba",
   "delta": {
     "archived": [],
     "changed": [
-      "Frozen_Aperture",
-      "museum-of-me-vnext",
-      "Protocol",
-      "Repo_Dex",
-      "westkitty"
+      "Palimpsest",
+      "Repo_Dex"
     ],
     "kind": "incremental",
     "new": [],
@@ -7226,11 +7223,11 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-11-28T18:59:17Z",
+  "generated_at": "2026-11-29T19:20:58Z",
   "inventory": {
     "complete": true,
     "cumulative_source_repositories": 169,
-    "historical_cached_repositories": 164,
+    "historical_cached_repositories": 167,
     "inspected_repositories": 22,
     "public_repositories": 228,
     "sampling_limit": 36,
@@ -7332,11 +7329,8 @@
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "Frozen_Aperture",
-        "museum-of-me-vnext",
-        "Protocol",
-        "Repo_Dex",
-        "westkitty"
+        "Palimpsest",
+        "Repo_Dex"
       ],
       "severity": "info"
     }
@@ -13817,7 +13811,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:06Z",
+        "inspected_at": "2026-11-29T19:20:41Z",
         "sources": {},
         "state": "partial"
       },
@@ -14350,7 +14344,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:05Z",
+        "inspected_at": "2026-11-29T19:20:40Z",
         "sources": {},
         "state": "partial"
       },
@@ -14433,7 +14427,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:09Z",
+        "inspected_at": "2026-11-29T19:20:45Z",
         "sources": {},
         "state": "partial"
       },
@@ -14572,7 +14566,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:07Z",
+        "inspected_at": "2026-11-29T19:20:43Z",
         "sources": {},
         "state": "partial"
       },
@@ -14632,7 +14626,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:13Z",
+        "inspected_at": "2026-11-29T19:20:50Z",
         "sources": {},
         "state": "partial"
       },
@@ -15109,7 +15103,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:03Z",
+        "inspected_at": "2026-11-29T19:20:37Z",
         "sources": {},
         "state": "partial"
       },
@@ -15131,8 +15125,11 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "errors": [],
+        "inspected_at": "2026-11-29T19:20:56Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -15624,7 +15621,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:04Z",
+        "inspected_at": "2026-11-29T19:20:38Z",
         "sources": {},
         "state": "partial"
       },
@@ -16029,7 +16026,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:02Z",
+        "inspected_at": "2026-11-29T19:20:36Z",
         "sources": {},
         "state": "partial"
       },
@@ -16466,8 +16463,11 @@
       "full_name": "westkitty/DexGen",
       "id": 1169011028,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "036d00555db341f7748a694145595cfe3fac540e",
+        "errors": [],
+        "inspected_at": "2026-11-29T19:20:58Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "Jupyter Notebook",
       "metadata_sha256": "0eda8727074b3a1b9c4d01e97cdf9384a0bf2dd0d5a40ac2b5c2c0bec33f42c6",
@@ -16835,7 +16835,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:11Z",
+        "inspected_at": "2026-11-29T19:20:48Z",
         "sources": {},
         "state": "partial"
       },
@@ -17130,7 +17130,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:16Z",
+        "inspected_at": "2026-11-29T19:20:53Z",
         "sources": {},
         "state": "partial"
       },
@@ -17875,7 +17875,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:15Z",
+        "inspected_at": "2026-11-29T19:20:52Z",
         "sources": {},
         "state": "partial"
       },
@@ -17898,6 +17898,7 @@
       "id": 1473832588,
       "inspection": {
         "commit_sha": "fb0ec42875e4b9066e021d4ade6d8802760e0f74",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-11-28T18:59:00Z",
         "sources": {
@@ -17932,7 +17933,7 @@
             "url": "https://github.com/westkitty/Frozen_Aperture/blob/fb0ec42875e4b9066e021d4ade6d8802760e0f74/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "1d8793acf8bc4d07c073e9ccd4ece054c4ee3029a81368bc84c56da48adfa5b7",
@@ -18459,7 +18460,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:14Z",
+        "inspected_at": "2026-11-29T19:20:51Z",
         "sources": {},
         "state": "partial"
       },
@@ -19339,7 +19340,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:10Z",
+        "inspected_at": "2026-11-29T19:20:46Z",
         "sources": {},
         "state": "partial"
       },
@@ -19434,6 +19435,7 @@
       "id": 1340180608,
       "inspection": {
         "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-11-28T18:58:59Z",
         "sources": {
@@ -19474,7 +19476,7 @@
             "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "a332764ec4f01238a0e0af7064493261cb81a2bad34b0eef546ecdbefd9dee79",
@@ -19866,24 +19868,23 @@
       "full_name": "westkitty/Palimpsest",
       "id": 1456641666,
       "inspection": {
-        "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
-        "current_head_verified": false,
+        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
         "errors": [],
-        "inspected_at": "2026-11-25T20:29:54Z",
+        "inspected_at": "2026-11-29T19:20:34Z",
         "sources": {
           "README.md": {
             "blob_sha": "4fb3ecf082ce7ae7fba35b42dc7754d069fb8031",
-            "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+            "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "9374d8207d12add942c9e0bf07cea90d3091491ff563b0a1678f761b0e8f4bd5",
-            "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/README.md"
+            "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/README.md"
           },
           "package.json": {
             "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-            "commit_sha": "4f80b454ab73740b874959298ee994ebf7bb6a13",
+            "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
             "level": "located",
             "packages": {
               "@vitejs/plugin-react": {
@@ -19904,15 +19905,15 @@
             },
             "path": "package.json",
             "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-            "url": "https://github.com/westkitty/Palimpsest/blob/4f80b454ab73740b874959298ee994ebf7bb6a13/package.json"
+            "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "78b36afb3610b455730ce2cc09de2609151131bf6c60d21126f9347122b11359",
+      "metadata_sha256": "3182845ab8b144a99175ddb92b2fdaa7e4df523f3428a32a2f9d1b061f47f972",
       "name": "Palimpsest",
-      "pushed_at": "2026-11-25T12:02:33Z",
+      "pushed_at": "2026-11-29T17:26:48Z",
       "topics": [],
       "updated_at": "2026-11-13T13:36:46Z",
       "url": "https://github.com/westkitty/Palimpsest",
@@ -20353,6 +20354,7 @@
       "id": 1473968185,
       "inspection": {
         "commit_sha": "1e2b294fb96d9d04d4eb4fc1438b98bdeca6ba44",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-11-28T18:59:00Z",
         "sources": {
@@ -20383,7 +20385,7 @@
             "url": "https://github.com/westkitty/Protocol/blob/1e2b294fb96d9d04d4eb4fc1438b98bdeca6ba44/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "fe70140c0afa3b8763ab49318086991f5f67805894aeac9f0202619fbb3ca4d8",
@@ -20448,13 +20450,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "a47d3b9acd77d1950d72e0772b3a282f08680ed6",
+        "commit_sha": "458c3aa02925f3b03bf6fea375632dfeadd7cccc",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:01Z",
+        "inspected_at": "2026-11-29T19:20:35Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "a47d3b9acd77d1950d72e0772b3a282f08680ed6",
+            "commit_sha": "458c3aa02925f3b03bf6fea375632dfeadd7cccc",
             "formats": {
               "json": [
                 "export"
@@ -20464,15 +20466,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/a47d3b9acd77d1950d72e0772b3a282f08680ed6/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/458c3aa02925f3b03bf6fea375632dfeadd7cccc/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "22badc6fdfee7ec41774dff6b45715351c285c5317fb56b675e2cc642213721c",
+      "metadata_sha256": "15d48c293f124317871922e29bf00ed1db33141e15bce1d0d6132f70b8e3ab89",
       "name": "Repo_Dex",
-      "pushed_at": "2026-11-27T20:00:19Z",
+      "pushed_at": "2026-11-28T18:59:19Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21065,7 +21067,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:08Z",
+        "inspected_at": "2026-11-29T19:20:44Z",
         "sources": {},
         "state": "partial"
       },
@@ -22178,8 +22180,11 @@
       "full_name": "westkitty/Vault_Architect",
       "id": 1214827574,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
+        "errors": [],
+        "inspected_at": "2026-11-29T19:20:57Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "2d5fe86645937789621a40ce029ecaa4d932ebe7e555ab3e28500773086161fa",
@@ -22323,7 +22328,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:17Z",
+        "inspected_at": "2026-11-29T19:20:55Z",
         "sources": {},
         "state": "partial"
       },
@@ -22404,6 +22409,7 @@
       "id": 1167956798,
       "inspection": {
         "commit_sha": "562f87144ae982393286028ddb44f801510669f3",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-11-28T18:58:58Z",
         "sources": {
@@ -22418,7 +22424,7 @@
             "url": "https://github.com/westkitty/westkitty/blob/562f87144ae982393286028ddb44f801510669f3/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Python",
       "metadata_sha256": "1080a7a7e8cae2801562f775283f8d2d5fbe536e5a2537b63582d1476be8c115",
@@ -22440,7 +22446,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:04Z",
+        "inspected_at": "2026-11-29T19:20:39Z",
         "sources": {},
         "state": "partial"
       },
@@ -22600,7 +22606,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-11-28T18:59:11Z",
+        "inspected_at": "2026-11-29T19:20:47Z",
         "sources": {},
         "state": "partial"
       },
