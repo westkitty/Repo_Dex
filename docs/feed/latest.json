@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "458c3aa02925f3b03bf6fea375632dfeadd7cccc",
+        "commit_sha": "78e7e073f53273b6db0d7a830055f56f857fe0b9",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/458c3aa02925f3b03bf6fea375632dfeadd7cccc/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/78e7e073f53273b6db0d7a830055f56f857fe0b9/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -6456,14 +6456,14 @@
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
         "level": "located",
         "mechanism": "declared-package @vitejs/plugin-react",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
       },
       "statement": "Dependency manifest declares @vitejs/plugin-react",
       "token": "@vitejs/plugin-react"
@@ -6477,14 +6477,14 @@
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
         "level": "located",
         "mechanism": "declared-package react",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
       },
       "statement": "Dependency manifest declares react",
       "token": "react"
@@ -6498,14 +6498,14 @@
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -6519,14 +6519,14 @@
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -6540,14 +6540,14 @@
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7202,17 +7202,105 @@
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "3030fe70b2595f5b2f",
+      "kind": "declared-package",
+      "repository_id": 1477380430,
+      "source": {
+        "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+        "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "Blood_Ring_Construction_Engine",
+        "repository_id": 1477380430,
+        "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+        "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "ea17205ab19bfee8d8",
+      "kind": "declared-package",
+      "repository_id": 1477380430,
+      "source": {
+        "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+        "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+        "level": "located",
+        "mechanism": "declared-package typescript",
+        "path": "package.json",
+        "repository": "Blood_Ring_Construction_Engine",
+        "repository_id": 1477380430,
+        "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+        "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+      },
+      "statement": "Dependency manifest declares typescript",
+      "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "67cfee8389ee17147b",
+      "kind": "declared-package",
+      "repository_id": 1477380430,
+      "source": {
+        "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+        "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+        "level": "located",
+        "mechanism": "declared-package vite",
+        "path": "package.json",
+        "repository": "Blood_Ring_Construction_Engine",
+        "repository_id": 1477380430,
+        "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+        "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+      },
+      "statement": "Dependency manifest declares vite",
+      "token": "vite"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "c8d185a03d67de8716",
+      "kind": "declared-package",
+      "repository_id": 1477380430,
+      "source": {
+        "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+        "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+        "level": "located",
+        "mechanism": "declared-package vitest",
+        "path": "package.json",
+        "repository": "Blood_Ring_Construction_Engine",
+        "repository_id": 1477380430,
+        "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+        "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+      },
+      "statement": "Dependency manifest declares vitest",
+      "token": "vitest"
     }
   ],
-  "content_sha256": "2e1cd678452952a11ebf43986d96a8e765de20d1e784c469f20dd3f882f0d6ba",
+  "content_sha256": "8e2c868f60bc4a39b0e5fd2cb225b77a1fab6472823afe55d10d65e144fc1073",
   "delta": {
     "archived": [],
     "changed": [
       "Palimpsest",
-      "Repo_Dex"
+      "Repo_Dex",
+      "Starsilk_Character_Dossier",
+      "westkitty"
     ],
     "kind": "incremental",
-    "new": [],
+    "new": [
+      "Blood_Ring_Construction_Engine"
+    ],
     "removed": [],
     "renamed": []
   },
@@ -7223,13 +7311,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-11-29T19:20:58Z",
+  "generated_at": "2026-12-01T00:08:25Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 169,
-    "historical_cached_repositories": 167,
+    "cumulative_source_repositories": 170,
+    "historical_cached_repositories": 165,
     "inspected_repositories": 22,
-    "public_repositories": 228,
+    "public_repositories": 229,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -7326,11 +7414,21 @@
   ],
   "observations": [
     {
+      "kind": "new",
+      "message": "New public repositories",
+      "repositories": [
+        "Blood_Ring_Construction_Engine"
+      ],
+      "severity": "info"
+    },
+    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
         "Palimpsest",
-        "Repo_Dex"
+        "Repo_Dex",
+        "Starsilk_Character_Dossier",
+        "westkitty"
       ],
       "severity": "info"
     }
@@ -8841,9 +8939,20 @@
   "parser_version": "1.1.0",
   "relationships": [
     {
-      "a": 1458515600,
-      "b": 1167074355,
+      "a": 1477380430,
+      "b": 1458515600,
       "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
           "commit_sha": "66513c1717a87d6dd867ae9b6a0c2a5b4fe46cde",
@@ -8854,23 +8963,12 @@
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
           "url": "https://github.com/westkitty/Dex_Sculpt/blob/66513c1717a87d6dd867ae9b6a0c2a5b4fe46cde/package.json"
-        },
-        {
-          "blob_sha": "562f1c89c13a4f0799bd68c742ee93edc5cf17d6",
-          "commit_sha": "058c73a481d6ea3da4ff7fc850876edc01fd1e72",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "DexEarth",
-          "repository_id": 1167074355,
-          "sha256": "f23ef99296b062612ac67b74cf9068f96f2f1b106352496e780f9afc4c5c8d89",
-          "url": "https://github.com/westkitty/DexEarth/blob/058c73a481d6ea3da4ff7fc850876edc01fd1e72/package.json"
         }
       ],
       "evidence_level": "located",
       "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
       "freshness": "historical",
-      "id": "018867aff80859cdc2",
+      "id": "0102708685ee604758",
       "mechanism": "Vitest",
       "status": "documented",
       "type": "shared-technology"
@@ -9121,6 +9219,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1477380430,
+      "b": 1305269701,
+      "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
+        {
+          "blob_sha": "d164d1bae56ebee904c2bbc7f12397595f24c931",
+          "commit_sha": "3b725e78c7b1ad4d05522fac0c33981a814f346d",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "ClearCut",
+          "repository_id": 1305269701,
+          "sha256": "50a64ca7391e37dde44c9043388d906757f1e5a566e668d4551c7fd932d2fa70",
+          "url": "https://github.com/westkitty/ClearCut/blob/3b725e78c7b1ad4d05522fac0c33981a814f346d/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "0e64edd033f1cccdc0",
+      "mechanism": "TypeScript",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1333328042,
       "b": 1467237802,
       "evidence": [
@@ -9215,41 +9348,6 @@
       "type": "shared-technology"
     },
     {
-      "a": 1467237802,
-      "b": 1359522603,
-      "evidence": [
-        {
-          "blob_sha": "0292b120b1be8ee9895cdf18a6b82d0673c09c3b",
-          "commit_sha": "9922de88a5990f0e21fe810138577ff0209c9248",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "Betrayal_Agy",
-          "repository_id": 1467237802,
-          "sha256": "79332915da978cb22702c9b5d69b14df39b83b57777de4fb8cbeb4ea0b5c1fb4",
-          "url": "https://github.com/westkitty/Betrayal_Agy/blob/9922de88a5990f0e21fe810138577ff0209c9248/package.json"
-        },
-        {
-          "blob_sha": "95e360dccc37e7a773080d5a9b215bb41815c87f",
-          "commit_sha": "9279fc91bc9f5a0aec3c1a505b27fd06dae4456c",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "dash_ledger_grok",
-          "repository_id": 1359522603,
-          "sha256": "fbfc3a0edc80a05e881d15c93e1431000b9ec68e48ee91f5971b53546db1b977",
-          "url": "https://github.com/westkitty/dash_ledger_grok/blob/9279fc91bc9f5a0aec3c1a505b27fd06dae4456c/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "14b953bca762aac245",
-      "mechanism": "TypeScript",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
       "a": 1305269701,
       "b": 1443660930,
       "evidence": [
@@ -9281,6 +9379,41 @@
       "freshness": "historical",
       "id": "15a861330c357238a4",
       "mechanism": "Vite React plugin",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1477380430,
+      "b": 1301342142,
+      "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
+        {
+          "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
+          "commit_sha": "be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "Causal-Civilization-Engine",
+          "repository_id": 1301342142,
+          "sha256": "ae2cd4540df9a25589ce4ce0b729109427450f68d77ed91a11c31191f0524b20",
+          "url": "https://github.com/westkitty/Causal-Civilization-Engine/blob/be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "1660fa220f930e569b",
+      "mechanism": "TypeScript",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -9530,6 +9663,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1333328042,
+      "b": 1477380430,
+      "evidence": [
+        {
+          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
+          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "level": "located",
+          "mechanism": "package three",
+          "path": "package.json",
+          "repository": "3js-VFX-platform",
+          "repository_id": 1333328042,
+          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        },
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package three",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare three. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "21c14f04254b70cfe4",
+      "mechanism": "Three.js",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1467237802,
       "b": 1305269701,
       "evidence": [
@@ -9600,6 +9768,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1477380430,
+      "b": 1301342142,
+      "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
+        {
+          "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
+          "commit_sha": "be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Causal-Civilization-Engine",
+          "repository_id": 1301342142,
+          "sha256": "ae2cd4540df9a25589ce4ce0b729109427450f68d77ed91a11c31191f0524b20",
+          "url": "https://github.com/westkitty/Causal-Civilization-Engine/blob/be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "2ab9bc43e61ff144a7",
+      "mechanism": "Vitest",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1389490904,
       "b": 1301147945,
       "evidence": [
@@ -9631,6 +9834,41 @@
       "freshness": "historical",
       "id": "2f3be1dfb5a720904a",
       "mechanism": "Playwright",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1345619777,
+      "b": 1477380430,
+      "evidence": [
+        {
+          "blob_sha": "2d78e6158afbd500f139a885edd5cdbeead60908",
+          "commit_sha": "2c09742600cdb3ee06fe7cbd3f33210d2225f361",
+          "level": "located",
+          "mechanism": "package vite",
+          "path": "package.json",
+          "repository": "2d_Game_Factory",
+          "repository_id": 1345619777,
+          "sha256": "7f84b6d9de4932090d9d31928091c03335082755963eef66109ad7f41addf085",
+          "url": "https://github.com/westkitty/2d_Game_Factory/blob/2c09742600cdb3ee06fe7cbd3f33210d2225f361/package.json"
+        },
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package vite",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare vite. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "2f4158e1f9278d57a3",
+      "mechanism": "Vite",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -9858,6 +10096,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1411116658,
+      "b": 1477380430,
+      "evidence": [
+        {
+          "blob_sha": "db5286600a5eedf5162ee6d25599f89eae93adae",
+          "commit_sha": "ea6b0c4008a2e0ac5aa588281480c130a72d2102",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "audiodrama_heliocide",
+          "repository_id": 1411116658,
+          "sha256": "2c226ae69a89db81c87e6b278fd066fd3f8a70ad55679842d38b93e391cf7922",
+          "url": "https://github.com/westkitty/audiodrama_heliocide/blob/ea6b0c4008a2e0ac5aa588281480c130a72d2102/package.json"
+        },
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "3966da9bb0d73647e2",
+      "mechanism": "TypeScript",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1458515600,
       "b": 1414040676,
       "evidence": [
@@ -9987,41 +10260,6 @@
       "type": "readme-reference"
     },
     {
-      "a": 1367714746,
-      "b": 1392929754,
-      "evidence": [
-        {
-          "blob_sha": "0a2af4ed08ac341a7f820e21c728f07d1a0edc76",
-          "commit_sha": "e97b9012e6caa15ed801f43cd3f72ab4813c03e7",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "Deeper",
-          "repository_id": 1367714746,
-          "sha256": "fe6a684a9d1105b4bbf7783064b576f77b10710b964c42dd00a3067353091278",
-          "url": "https://github.com/westkitty/Deeper/blob/e97b9012e6caa15ed801f43cd3f72ab4813c03e7/package.json"
-        },
-        {
-          "blob_sha": "0e52c4cae12297aa223c82298b4d33d5423e8421",
-          "commit_sha": "5c584b448323ceef67b74027f0b555324761f68c",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "Doom_Map",
-          "repository_id": 1392929754,
-          "sha256": "00362d888a5c9fa2b26d743d7cfd27e77e77254b88db88a9289dc23f315d6e3d",
-          "url": "https://github.com/westkitty/Doom_Map/blob/5c584b448323ceef67b74027f0b555324761f68c/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "42ae9d1d9f57530b3a",
-      "mechanism": "Vitest",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
       "a": 1338746589,
       "b": 1413936632,
       "evidence": [
@@ -10053,41 +10291,6 @@
       "freshness": "historical",
       "id": "444180487fcdebfe9b",
       "mechanism": "Rapier R3F",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1333328042,
-      "b": 1301342142,
-      "evidence": [
-        {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
-          "level": "located",
-          "mechanism": "package three",
-          "path": "package.json",
-          "repository": "3js-VFX-platform",
-          "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
-        },
-        {
-          "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
-          "commit_sha": "be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140",
-          "level": "located",
-          "mechanism": "package three",
-          "path": "package.json",
-          "repository": "Causal-Civilization-Engine",
-          "repository_id": 1301342142,
-          "sha256": "ae2cd4540df9a25589ce4ce0b729109427450f68d77ed91a11c31191f0524b20",
-          "url": "https://github.com/westkitty/Causal-Civilization-Engine/blob/be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare three. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "446c7edc8a9c297130",
-      "mechanism": "Three.js",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -10228,6 +10431,41 @@
       "freshness": "historical",
       "id": "4c27c395e9c4b0f165",
       "mechanism": "Zod",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1301342142,
+      "b": 1458515600,
+      "evidence": [
+        {
+          "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
+          "commit_sha": "be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Causal-Civilization-Engine",
+          "repository_id": 1301342142,
+          "sha256": "ae2cd4540df9a25589ce4ce0b729109427450f68d77ed91a11c31191f0524b20",
+          "url": "https://github.com/westkitty/Causal-Civilization-Engine/blob/be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140/package.json"
+        },
+        {
+          "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
+          "commit_sha": "66513c1717a87d6dd867ae9b6a0c2a5b4fe46cde",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Dex_Sculpt",
+          "repository_id": 1458515600,
+          "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/66513c1717a87d6dd867ae9b6a0c2a5b4fe46cde/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "4c6a168d6718e119a7",
+      "mechanism": "Vitest",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -10536,6 +10774,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1477380430,
+      "b": 1367714746,
+      "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
+        {
+          "blob_sha": "0a2af4ed08ac341a7f820e21c728f07d1a0edc76",
+          "commit_sha": "e97b9012e6caa15ed801f43cd3f72ab4813c03e7",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Deeper",
+          "repository_id": 1367714746,
+          "sha256": "fe6a684a9d1105b4bbf7783064b576f77b10710b964c42dd00a3067353091278",
+          "url": "https://github.com/westkitty/Deeper/blob/e97b9012e6caa15ed801f43cd3f72ab4813c03e7/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "6ba12939110ec82b66",
+      "mechanism": "Vitest",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1359522603,
       "b": 1172182936,
       "evidence": [
@@ -10676,41 +10949,6 @@
       "type": "shared-technology"
     },
     {
-      "a": 1301342142,
-      "b": 1359549512,
-      "evidence": [
-        {
-          "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
-          "commit_sha": "be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "Causal-Civilization-Engine",
-          "repository_id": 1301342142,
-          "sha256": "ae2cd4540df9a25589ce4ce0b729109427450f68d77ed91a11c31191f0524b20",
-          "url": "https://github.com/westkitty/Causal-Civilization-Engine/blob/be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140/package.json"
-        },
-        {
-          "blob_sha": "61605cc40a25d663d3be0301a21efc576fd276fb",
-          "commit_sha": "02da50acea83837c6ccec0c5f46fd9d2a0326f2b",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "dash_ledger_cc",
-          "repository_id": 1359549512,
-          "sha256": "78284c5453bf1ee62e4c06573b806ef7a7fb67b1f99ec82afeefafe1fcc75bcf",
-          "url": "https://github.com/westkitty/dash_ledger_cc/blob/02da50acea83837c6ccec0c5f46fd9d2a0326f2b/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "7d57c707b8311b3fb4",
-      "mechanism": "TypeScript",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
       "a": 1389490904,
       "b": 1429269569,
       "evidence": [
@@ -10742,41 +10980,6 @@
       "freshness": "historical",
       "id": "7e8252458c6fc80b9c",
       "mechanism": "Playwright",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1367714746,
-      "b": 1215328628,
-      "evidence": [
-        {
-          "blob_sha": "0a2af4ed08ac341a7f820e21c728f07d1a0edc76",
-          "commit_sha": "e97b9012e6caa15ed801f43cd3f72ab4813c03e7",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "Deeper",
-          "repository_id": 1367714746,
-          "sha256": "fe6a684a9d1105b4bbf7783064b576f77b10710b964c42dd00a3067353091278",
-          "url": "https://github.com/westkitty/Deeper/blob/e97b9012e6caa15ed801f43cd3f72ab4813c03e7/package.json"
-        },
-        {
-          "blob_sha": "bf4117872227a4083ae1517729723a39468b3a36",
-          "commit_sha": "cdc8ba17e67e70b029182e1ada7fa4ad3a7839b8",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "DnDex",
-          "repository_id": 1215328628,
-          "sha256": "32a78ea91bc25a8cd14fbf2f2800c96b0906fd31b3f12977d9cc213dfbaedb43",
-          "url": "https://github.com/westkitty/DnDex/blob/cdc8ba17e67e70b029182e1ada7fa4ad3a7839b8/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "840120a7ac5f97d3a3",
-      "mechanism": "Vitest",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -11306,6 +11509,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1477380430,
+      "b": 1359522603,
+      "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
+        {
+          "blob_sha": "95e360dccc37e7a773080d5a9b215bb41815c87f",
+          "commit_sha": "9279fc91bc9f5a0aec3c1a505b27fd06dae4456c",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "dash_ledger_grok",
+          "repository_id": 1359522603,
+          "sha256": "fbfc3a0edc80a05e881d15c93e1431000b9ec68e48ee91f5971b53546db1b977",
+          "url": "https://github.com/westkitty/dash_ledger_grok/blob/9279fc91bc9f5a0aec3c1a505b27fd06dae4456c/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "afdcfd781a0392053f",
+      "mechanism": "Vitest",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1389490904,
       "b": 1443660930,
       "evidence": [
@@ -11512,41 +11750,6 @@
       "freshness": "historical",
       "id": "b5d8a78f3755eac70c",
       "mechanism": "Vitest",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1345619777,
-      "b": 1411117169,
-      "evidence": [
-        {
-          "blob_sha": "2d78e6158afbd500f139a885edd5cdbeead60908",
-          "commit_sha": "2c09742600cdb3ee06fe7cbd3f33210d2225f361",
-          "level": "located",
-          "mechanism": "package vite",
-          "path": "package.json",
-          "repository": "2d_Game_Factory",
-          "repository_id": 1345619777,
-          "sha256": "7f84b6d9de4932090d9d31928091c03335082755963eef66109ad7f41addf085",
-          "url": "https://github.com/westkitty/2d_Game_Factory/blob/2c09742600cdb3ee06fe7cbd3f33210d2225f361/package.json"
-        },
-        {
-          "blob_sha": "8567d16b13e7535faa02b261d0c9548997dd6a53",
-          "commit_sha": "94da60e3f37c535d1e90d1448cc3e82dbe1fbfa8",
-          "level": "located",
-          "mechanism": "package vite",
-          "path": "package.json",
-          "repository": "DEX_Voice_Monologue",
-          "repository_id": 1411117169,
-          "sha256": "a08978696c4d5aae0f87900ec6d654a63ca665389b509238dc25f99d9bc2411c",
-          "url": "https://github.com/westkitty/DEX_Voice_Monologue/blob/94da60e3f37c535d1e90d1448cc3e82dbe1fbfa8/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare vite. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "b962f52db4384f2fd9",
-      "mechanism": "Vite",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -11781,41 +11984,6 @@
       "freshness": "historical",
       "id": "c6110fbc68056d6932",
       "mechanism": "Vite React plugin",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1367714746,
-      "b": 1375041185,
-      "evidence": [
-        {
-          "blob_sha": "0a2af4ed08ac341a7f820e21c728f07d1a0edc76",
-          "commit_sha": "e97b9012e6caa15ed801f43cd3f72ab4813c03e7",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "Deeper",
-          "repository_id": 1367714746,
-          "sha256": "fe6a684a9d1105b4bbf7783064b576f77b10710b964c42dd00a3067353091278",
-          "url": "https://github.com/westkitty/Deeper/blob/e97b9012e6caa15ed801f43cd3f72ab4813c03e7/package.json"
-        },
-        {
-          "blob_sha": "34679faa97cb96cbc096a7bb686206779e2fe7e9",
-          "commit_sha": "49290fe79a51ba7dfdd6773b170ecf11ec6359e0",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "DexFoundry",
-          "repository_id": 1375041185,
-          "sha256": "ba40367e460f8d17bc693dc391eeb1b1d88dbb6ab2d8b07947c40dce465edc6e",
-          "url": "https://github.com/westkitty/DexFoundry/blob/49290fe79a51ba7dfdd6773b170ecf11ec6359e0/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "c6821414b34e3aee8f",
-      "mechanism": "Vitest",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -12253,6 +12421,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1477380430,
+      "b": 1359549512,
+      "evidence": [
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        },
+        {
+          "blob_sha": "61605cc40a25d663d3be0301a21efc576fd276fb",
+          "commit_sha": "02da50acea83837c6ccec0c5f46fd9d2a0326f2b",
+          "level": "located",
+          "mechanism": "package vitest",
+          "path": "package.json",
+          "repository": "dash_ledger_cc",
+          "repository_id": 1359549512,
+          "sha256": "78284c5453bf1ee62e4c06573b806ef7a7fb67b1f99ec82afeefafe1fcc75bcf",
+          "url": "https://github.com/westkitty/dash_ledger_cc/blob/02da50acea83837c6ccec0c5f46fd9d2a0326f2b/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "da47901e05a53ca3d6",
+      "mechanism": "Vitest",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1333328042,
       "b": 1359919659,
       "evidence": [
@@ -12424,41 +12627,6 @@
       "freshness": "historical",
       "id": "e5a527d4df333f2535",
       "mechanism": "Vite",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1356807285,
-      "b": 1473832588,
-      "evidence": [
-        {
-          "blob_sha": "bb66366918e1035201864d35f453a0c8b035a34b",
-          "commit_sha": "a2ca2a7b915c9bd8d32a1409aebaf04414ea4475",
-          "level": "located",
-          "mechanism": "package three",
-          "path": "package.json",
-          "repository": "3.8flashtest",
-          "repository_id": 1356807285,
-          "sha256": "a64907b838289d4ce4e526947d82fbeee108fa951c9549a8b4a251a6de733131",
-          "url": "https://github.com/westkitty/3.8flashtest/blob/a2ca2a7b915c9bd8d32a1409aebaf04414ea4475/package.json"
-        },
-        {
-          "blob_sha": "4da5375f9ea5c97f31cc3e69a2c6c8bae3e6ecf5",
-          "commit_sha": "fb0ec42875e4b9066e021d4ade6d8802760e0f74",
-          "level": "located",
-          "mechanism": "package three",
-          "path": "package.json",
-          "repository": "Frozen_Aperture",
-          "repository_id": 1473832588,
-          "sha256": "90108cad7f306ced501e851ff4ff2aa3c92df4519e6bb83d919b2047022463d6",
-          "url": "https://github.com/westkitty/Frozen_Aperture/blob/fb0ec42875e4b9066e021d4ade6d8802760e0f74/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare three. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "e76f8c3a1ca169c05b",
-      "mechanism": "Three.js",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -12697,6 +12865,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1467237802,
+      "b": 1477380430,
+      "evidence": [
+        {
+          "blob_sha": "0292b120b1be8ee9895cdf18a6b82d0673c09c3b",
+          "commit_sha": "9922de88a5990f0e21fe810138577ff0209c9248",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "Betrayal_Agy",
+          "repository_id": 1467237802,
+          "sha256": "79332915da978cb22702c9b5d69b14df39b83b57777de4fb8cbeb4ea0b5c1fb4",
+          "url": "https://github.com/westkitty/Betrayal_Agy/blob/9922de88a5990f0e21fe810138577ff0209c9248/package.json"
+        },
+        {
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+          "level": "located",
+          "mechanism": "package typescript",
+          "path": "package.json",
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "efa80d5f1d99442abc",
+      "mechanism": "TypeScript",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1411117169,
       "b": 1270793728,
       "evidence": [
@@ -12767,41 +12970,6 @@
       "type": "shared-technology"
     },
     {
-      "a": 1301342142,
-      "b": 1305269701,
-      "evidence": [
-        {
-          "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
-          "commit_sha": "be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "Causal-Civilization-Engine",
-          "repository_id": 1301342142,
-          "sha256": "ae2cd4540df9a25589ce4ce0b729109427450f68d77ed91a11c31191f0524b20",
-          "url": "https://github.com/westkitty/Causal-Civilization-Engine/blob/be98e1d633c5a2e64dd88d5ffb71a7c53ac1d140/package.json"
-        },
-        {
-          "blob_sha": "d164d1bae56ebee904c2bbc7f12397595f24c931",
-          "commit_sha": "3b725e78c7b1ad4d05522fac0c33981a814f346d",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "ClearCut",
-          "repository_id": 1305269701,
-          "sha256": "50a64ca7391e37dde44c9043388d906757f1e5a566e668d4551c7fd932d2fa70",
-          "url": "https://github.com/westkitty/ClearCut/blob/3b725e78c7b1ad4d05522fac0c33981a814f346d/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "f1945f6ae80d295181",
-      "mechanism": "TypeScript",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
       "a": 1458515600,
       "b": 1442205360,
       "evidence": [
@@ -12824,41 +12992,6 @@
       "mechanism": "explicit repository URL",
       "status": "documented",
       "type": "readme-reference"
-    },
-    {
-      "a": 1367714746,
-      "b": 1228371565,
-      "evidence": [
-        {
-          "blob_sha": "0a2af4ed08ac341a7f820e21c728f07d1a0edc76",
-          "commit_sha": "e97b9012e6caa15ed801f43cd3f72ab4813c03e7",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "Deeper",
-          "repository_id": 1367714746,
-          "sha256": "fe6a684a9d1105b4bbf7783064b576f77b10710b964c42dd00a3067353091278",
-          "url": "https://github.com/westkitty/Deeper/blob/e97b9012e6caa15ed801f43cd3f72ab4813c03e7/package.json"
-        },
-        {
-          "blob_sha": "bf4117872227a4083ae1517729723a39468b3a36",
-          "commit_sha": "19991832d4b7d7dc244e47081f62eb71d2994096",
-          "level": "located",
-          "mechanism": "package vitest",
-          "path": "package.json",
-          "repository": "DnDex_Redux",
-          "repository_id": 1228371565,
-          "sha256": "32a78ea91bc25a8cd14fbf2f2800c96b0906fd31b3f12977d9cc213dfbaedb43",
-          "url": "https://github.com/westkitty/DnDex_Redux/blob/19991832d4b7d7dc244e47081f62eb71d2994096/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "f4369f5f3e043a578f",
-      "mechanism": "Vitest",
-      "status": "documented",
-      "type": "shared-technology"
     },
     {
       "a": 1301342142,
@@ -13001,72 +13134,37 @@
       "type": "shared-technology"
     },
     {
-      "a": 1458515600,
-      "b": 1375041185,
+      "a": 1356807285,
+      "b": 1477380430,
       "evidence": [
         {
-          "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "66513c1717a87d6dd867ae9b6a0c2a5b4fe46cde",
+          "blob_sha": "bb66366918e1035201864d35f453a0c8b035a34b",
+          "commit_sha": "a2ca2a7b915c9bd8d32a1409aebaf04414ea4475",
           "level": "located",
-          "mechanism": "package vitest",
+          "mechanism": "package three",
           "path": "package.json",
-          "repository": "Dex_Sculpt",
-          "repository_id": 1458515600,
-          "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/66513c1717a87d6dd867ae9b6a0c2a5b4fe46cde/package.json"
+          "repository": "3.8flashtest",
+          "repository_id": 1356807285,
+          "sha256": "a64907b838289d4ce4e526947d82fbeee108fa951c9549a8b4a251a6de733131",
+          "url": "https://github.com/westkitty/3.8flashtest/blob/a2ca2a7b915c9bd8d32a1409aebaf04414ea4475/package.json"
         },
         {
-          "blob_sha": "34679faa97cb96cbc096a7bb686206779e2fe7e9",
-          "commit_sha": "49290fe79a51ba7dfdd6773b170ecf11ec6359e0",
+          "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+          "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
           "level": "located",
-          "mechanism": "package vitest",
+          "mechanism": "package three",
           "path": "package.json",
-          "repository": "DexFoundry",
-          "repository_id": 1375041185,
-          "sha256": "ba40367e460f8d17bc693dc391eeb1b1d88dbb6ab2d8b07947c40dce465edc6e",
-          "url": "https://github.com/westkitty/DexFoundry/blob/49290fe79a51ba7dfdd6773b170ecf11ec6359e0/package.json"
+          "repository": "Blood_Ring_Construction_Engine",
+          "repository_id": 1477380430,
+          "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+          "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
         }
       ],
       "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare vitest. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "explanation": "Both pinned package.json manifests declare three. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
       "freshness": "historical",
-      "id": "f6b54ca43a979e1855",
-      "mechanism": "Vitest",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1411116658,
-      "b": 1372212296,
-      "evidence": [
-        {
-          "blob_sha": "db5286600a5eedf5162ee6d25599f89eae93adae",
-          "commit_sha": "ea6b0c4008a2e0ac5aa588281480c130a72d2102",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "audiodrama_heliocide",
-          "repository_id": 1411116658,
-          "sha256": "2c226ae69a89db81c87e6b278fd066fd3f8a70ad55679842d38b93e391cf7922",
-          "url": "https://github.com/westkitty/audiodrama_heliocide/blob/ea6b0c4008a2e0ac5aa588281480c130a72d2102/package.json"
-        },
-        {
-          "blob_sha": "9ac54c84f06adcceafd78fa71453cb4b466b1aac",
-          "commit_sha": "555befc50c35169878abcd325c0186c83800626f",
-          "level": "located",
-          "mechanism": "package typescript",
-          "path": "package.json",
-          "repository": "DEX-REACH",
-          "repository_id": 1372212296,
-          "sha256": "0bc77341da974225d333fbda413f9e02162ff5ed527b328f81ecc5a4e36262f5",
-          "url": "https://github.com/westkitty/DEX-REACH/blob/555befc50c35169878abcd325c0186c83800626f/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "f97ac34e1b61157128",
-      "mechanism": "TypeScript",
+      "id": "f7675a422c46bb5d43",
+      "mechanism": "Three.js",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -13811,7 +13909,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:41Z",
+        "inspected_at": "2026-12-01T00:08:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -13918,6 +14016,53 @@
       "topics": [],
       "updated_at": "2026-06-15T20:43:23Z",
       "url": "https://github.com/westkitty/BigMac_Voice_Tools",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/Blood_Ring_Construction_Engine",
+      "id": 1477380430,
+      "inspection": {
+        "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+        "errors": [],
+        "inspected_at": "2026-12-01T00:08:05Z",
+        "sources": {
+          "package.json": {
+            "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
+            "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+            "level": "located",
+            "packages": {
+              "three": {
+                "section": "dependencies"
+              },
+              "typescript": {
+                "section": "devDependencies"
+              },
+              "vite": {
+                "section": "devDependencies"
+              },
+              "vitest": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "0fcbebbc96bfb899f7f57f09896acd2c8c8b4347f19959cb1e2c0055dbd44099",
+            "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "TypeScript",
+      "metadata_sha256": "647dcd8ba9ad9e488105906859f0d049f230884c829c07e5959b513d9d500e68",
+      "name": "Blood_Ring_Construction_Engine",
+      "pushed_at": "2026-11-30T22:50:11Z",
+      "topics": [],
+      "updated_at": "2026-11-30T05:01:08Z",
+      "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine",
       "visibility": "public"
     },
     {
@@ -14344,7 +14489,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:40Z",
+        "inspected_at": "2026-12-01T00:08:09Z",
         "sources": {},
         "state": "partial"
       },
@@ -14427,7 +14572,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:45Z",
+        "inspected_at": "2026-12-01T00:08:14Z",
         "sources": {},
         "state": "partial"
       },
@@ -14566,7 +14711,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:43Z",
+        "inspected_at": "2026-12-01T00:08:12Z",
         "sources": {},
         "state": "partial"
       },
@@ -14626,7 +14771,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:50Z",
+        "inspected_at": "2026-12-01T00:08:20Z",
         "sources": {},
         "state": "partial"
       },
@@ -15103,7 +15248,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:37Z",
+        "inspected_at": "2026-12-01T00:08:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -15125,11 +15270,8 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
-        "errors": [],
-        "inspected_at": "2026-11-29T19:20:56Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -15621,7 +15763,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:38Z",
+        "inspected_at": "2026-12-01T00:08:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -16026,7 +16168,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:36Z",
+        "inspected_at": "2026-12-01T00:08:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -16463,11 +16605,8 @@
       "full_name": "westkitty/DexGen",
       "id": 1169011028,
       "inspection": {
-        "commit_sha": "036d00555db341f7748a694145595cfe3fac540e",
-        "errors": [],
-        "inspected_at": "2026-11-29T19:20:58Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "036d00555db341f7748a694145595cfe3fac540e",
+        "state": "not-selected"
       },
       "language": "Jupyter Notebook",
       "metadata_sha256": "0eda8727074b3a1b9c4d01e97cdf9384a0bf2dd0d5a40ac2b5c2c0bec33f42c6",
@@ -16835,7 +16974,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:48Z",
+        "inspected_at": "2026-12-01T00:08:17Z",
         "sources": {},
         "state": "partial"
       },
@@ -17130,7 +17269,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:53Z",
+        "inspected_at": "2026-12-01T00:08:22Z",
         "sources": {},
         "state": "partial"
       },
@@ -17875,7 +18014,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:52Z",
+        "inspected_at": "2026-12-01T00:08:21Z",
         "sources": {},
         "state": "partial"
       },
@@ -18460,7 +18599,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:51Z",
+        "inspected_at": "2026-12-01T00:08:20Z",
         "sources": {},
         "state": "partial"
       },
@@ -19340,7 +19479,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:46Z",
+        "inspected_at": "2026-12-01T00:08:15Z",
         "sources": {},
         "state": "partial"
       },
@@ -19868,23 +20007,23 @@
       "full_name": "westkitty/Palimpsest",
       "id": 1456641666,
       "inspection": {
-        "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:34Z",
+        "inspected_at": "2026-12-01T00:08:02Z",
         "sources": {
           "README.md": {
             "blob_sha": "4fb3ecf082ce7ae7fba35b42dc7754d069fb8031",
-            "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+            "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "9374d8207d12add942c9e0bf07cea90d3091491ff563b0a1678f761b0e8f4bd5",
-            "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/README.md"
+            "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/README.md"
           },
           "package.json": {
             "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-            "commit_sha": "adf18f2d3fe0bd763d650ea8400c2d68dae0b23a",
+            "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
             "level": "located",
             "packages": {
               "@vitejs/plugin-react": {
@@ -19905,15 +20044,15 @@
             },
             "path": "package.json",
             "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-            "url": "https://github.com/westkitty/Palimpsest/blob/adf18f2d3fe0bd763d650ea8400c2d68dae0b23a/package.json"
+            "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
           }
         },
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "3182845ab8b144a99175ddb92b2fdaa7e4df523f3428a32a2f9d1b061f47f972",
+      "metadata_sha256": "4dcf6ff51c6b43005d2979fc07a02fb4d66e8d71a0c49e8df59173d21af664ab",
       "name": "Palimpsest",
-      "pushed_at": "2026-11-29T17:26:48Z",
+      "pushed_at": "2026-11-29T19:59:16Z",
       "topics": [],
       "updated_at": "2026-11-13T13:36:46Z",
       "url": "https://github.com/westkitty/Palimpsest",
@@ -20450,13 +20589,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "458c3aa02925f3b03bf6fea375632dfeadd7cccc",
+        "commit_sha": "78e7e073f53273b6db0d7a830055f56f857fe0b9",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:35Z",
+        "inspected_at": "2026-12-01T00:08:04Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "458c3aa02925f3b03bf6fea375632dfeadd7cccc",
+            "commit_sha": "78e7e073f53273b6db0d7a830055f56f857fe0b9",
             "formats": {
               "json": [
                 "export"
@@ -20466,15 +20605,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/458c3aa02925f3b03bf6fea375632dfeadd7cccc/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/78e7e073f53273b6db0d7a830055f56f857fe0b9/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "15d48c293f124317871922e29bf00ed1db33141e15bce1d0d6132f70b8e3ab89",
+      "metadata_sha256": "ab3cc3ed83873c756fd5432e9d87b4c9a24e27cea660e60cd25d15d7f8bfc10b",
       "name": "Repo_Dex",
-      "pushed_at": "2026-11-28T18:59:19Z",
+      "pushed_at": "2026-11-29T19:21:00Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21067,7 +21206,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:44Z",
+        "inspected_at": "2026-12-01T00:08:13Z",
         "sources": {},
         "state": "partial"
       },
@@ -21230,9 +21369,8 @@
       "id": 1342404525,
       "inspection": {
         "commit_sha": "a3f6a32dd86da46054d6dbd6334a6408e7398e84",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-11-20T19:08:26Z",
+        "inspected_at": "2026-12-01T00:08:01Z",
         "sources": {
           "README.md": {
             "blob_sha": "c3e5100dd1593d54d3a7e07a86d3ea51f652070c",
@@ -21245,12 +21383,12 @@
             "url": "https://github.com/westkitty/Starsilk_Character_Dossier/blob/a3f6a32dd86da46054d6dbd6334a6408e7398e84/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "c25430885caacddfdb4ba21dbe62859d5d8a259c820ab8fa6409393698ad0825",
+      "metadata_sha256": "5f7f235019447b99d6483d158edcc3030d24cff3f118f5a792cfaced7e1acb01",
       "name": "Starsilk_Character_Dossier",
-      "pushed_at": "2026-11-20T03:18:15Z",
+      "pushed_at": "2026-11-30T01:18:34Z",
       "topics": [],
       "updated_at": "2026-11-15T02:38:43Z",
       "url": "https://github.com/westkitty/Starsilk_Character_Dossier",
@@ -22180,11 +22318,8 @@
       "full_name": "westkitty/Vault_Architect",
       "id": 1214827574,
       "inspection": {
-        "commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
-        "errors": [],
-        "inspected_at": "2026-11-29T19:20:57Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "2d5fe86645937789621a40ce029ecaa4d932ebe7e555ab3e28500773086161fa",
@@ -22328,7 +22463,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:55Z",
+        "inspected_at": "2026-12-01T00:08:24Z",
         "sources": {},
         "state": "partial"
       },
@@ -22408,28 +22543,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "562f87144ae982393286028ddb44f801510669f3",
-        "current_head_verified": false,
+        "commit_sha": "a821c62aa7fd955a8b24c0412bb4ef9867aa72ff",
         "errors": [],
-        "inspected_at": "2026-11-28T18:58:58Z",
+        "inspected_at": "2026-12-01T00:08:00Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "562f87144ae982393286028ddb44f801510669f3",
+            "commit_sha": "a821c62aa7fd955a8b24c0412bb4ef9867aa72ff",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/562f87144ae982393286028ddb44f801510669f3/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/a821c62aa7fd955a8b24c0412bb4ef9867aa72ff/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "1080a7a7e8cae2801562f775283f8d2d5fbe536e5a2537b63582d1476be8c115",
+      "metadata_sha256": "4070e8b241ddc695996b52f2fb40b27b273dba46173fe75ec829f642df8db273",
       "name": "westkitty",
-      "pushed_at": "2026-11-28T06:05:52Z",
+      "pushed_at": "2026-11-30T05:57:30Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -22446,7 +22580,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:39Z",
+        "inspected_at": "2026-12-01T00:08:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -22606,7 +22740,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-11-29T19:20:47Z",
+        "inspected_at": "2026-12-01T00:08:17Z",
         "sources": {},
         "state": "partial"
       },
