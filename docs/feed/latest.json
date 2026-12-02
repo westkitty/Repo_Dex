@@ -2250,20 +2250,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -2271,20 +2271,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -2292,20 +2292,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -2313,20 +2313,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -2334,20 +2334,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
       "source": {
-        "blob_sha": "f8c9bdae28c60f75fab5aed7869b0feb8c49708b",
-        "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+        "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
+        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
         "level": "described",
         "mechanism": "described-import svg",
         "path": "README.md",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
-        "sha256": "64fa5e05f1fe418f1486799e98400d9790ff2edfee5436bc0a6f37b42b8fc6ac",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/README.md"
+        "sha256": "4754c6d532698b4cdcdffe68c1871332d9db6a87f8ac6b97d2dd3c8207ebe154",
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/README.md"
       },
       "statement": "README describes import of svg",
       "token": "svg"
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "78e7e073f53273b6db0d7a830055f56f857fe0b9",
+        "commit_sha": "144e810983e98fd08e0bac74e5f1e6a9830f3b0e",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/78e7e073f53273b6db0d7a830055f56f857fe0b9/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/144e810983e98fd08e0bac74e5f1e6a9830f3b0e/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -6450,7 +6450,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "147799ade32eb097a2",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6471,7 +6471,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "615a10282611418704",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6492,7 +6492,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "84f25a02b55254c53f",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6513,7 +6513,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "9532c257c13a2988cc",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6534,7 +6534,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "58c607ffadaa38ade9",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -7206,7 +7206,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "3030fe70b2595f5b2f",
       "kind": "declared-package",
       "repository_id": 1477380430,
@@ -7227,7 +7227,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "ea17205ab19bfee8d8",
       "kind": "declared-package",
       "repository_id": 1477380430,
@@ -7248,7 +7248,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "67cfee8389ee17147b",
       "kind": "declared-package",
       "repository_id": 1477380430,
@@ -7269,7 +7269,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c8d185a03d67de8716",
       "kind": "declared-package",
       "repository_id": 1477380430,
@@ -7286,20 +7286,149 @@
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "d20e55d5e822d69aeb",
+      "kind": "declared-package",
+      "repository_id": 1478606450,
+      "source": {
+        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
+        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "Starsilk-The-Living-All",
+        "repository_id": 1478606450,
+        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "db9e669f36535f73c1",
+      "kind": "declared-package",
+      "repository_id": 1478606450,
+      "source": {
+        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
+        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "level": "located",
+        "mechanism": "declared-package typescript",
+        "path": "package.json",
+        "repository": "Starsilk-The-Living-All",
+        "repository_id": 1478606450,
+        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+      },
+      "statement": "Dependency manifest declares typescript",
+      "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "a7c2ae4d9800fed3a3",
+      "kind": "declared-package",
+      "repository_id": 1478606450,
+      "source": {
+        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
+        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "level": "located",
+        "mechanism": "declared-package vite",
+        "path": "package.json",
+        "repository": "Starsilk-The-Living-All",
+        "repository_id": 1478606450,
+        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+      },
+      "statement": "Dependency manifest declares vite",
+      "token": "vite"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "c294fa69604d7e633b",
+      "kind": "declared-package",
+      "repository_id": 1478606450,
+      "source": {
+        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
+        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "level": "located",
+        "mechanism": "declared-package vitest",
+        "path": "package.json",
+        "repository": "Starsilk-The-Living-All",
+        "repository_id": 1478606450,
+        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+      },
+      "statement": "Dependency manifest declares vitest",
+      "token": "vitest"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "cdb68716c11823571f",
+      "kind": "declared-package",
+      "repository_id": 1480374466,
+      "source": {
+        "blob_sha": "2cfc07fe521b7e0427da7cc9859ea988ad0b8ecb",
+        "commit_sha": "cfdb69ac3943d0e75a89d9e2d447605fbb407523",
+        "level": "located",
+        "mechanism": "declared-package playwright",
+        "path": "package.json",
+        "repository": "edit-war-puppet-theater",
+        "repository_id": 1480374466,
+        "sha256": "5b2a8643d057ea5799324921c07f771e1abee76e949e7cda773f30df33261b40",
+        "url": "https://github.com/westkitty/edit-war-puppet-theater/blob/cfdb69ac3943d0e75a89d9e2d447605fbb407523/package.json"
+      },
+      "statement": "Dependency manifest declares playwright",
+      "token": "playwright"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "0dc0b39446cc4ba25a",
+      "kind": "declared-package",
+      "repository_id": 1480383215,
+      "source": {
+        "blob_sha": "e711d1a73dba0517dabe876229de3d5c095f7894",
+        "commit_sha": "2c9db95333c4a7cde516bef432cf869a0f973aa2",
+        "level": "located",
+        "mechanism": "declared-package playwright",
+        "path": "package.json",
+        "repository": "living-bestiary",
+        "repository_id": 1480383215,
+        "sha256": "0c28d2f87c71fc18050ecdf5d1234f9a318d4fb9d8dde756cec2110a05f8e602",
+        "url": "https://github.com/westkitty/living-bestiary/blob/2c9db95333c4a7cde516bef432cf869a0f973aa2/package.json"
+      },
+      "statement": "Dependency manifest declares playwright",
+      "token": "playwright"
     }
   ],
-  "content_sha256": "8e2c868f60bc4a39b0e5fd2cb225b77a1fab6472823afe55d10d65e144fc1073",
+  "content_sha256": "83159b13c1f4373ff5599f4622eb66a0a3cabe2500d9113f0b4815c6ab28058b",
   "delta": {
     "archived": [],
     "changed": [
-      "Palimpsest",
+      "Infinite_Studio",
+      "museum-of-me-vnext",
+      "project_daemon",
       "Repo_Dex",
-      "Starsilk_Character_Dossier",
       "westkitty"
     ],
     "kind": "incremental",
     "new": [
-      "Blood_Ring_Construction_Engine"
+      "edit-war-puppet-theater",
+      "living-bestiary",
+      "Starsilk-The-Living-All"
     ],
     "removed": [],
     "renamed": []
@@ -7311,13 +7440,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-01T00:08:25Z",
+  "generated_at": "2026-12-02T09:05:52Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 170,
-    "historical_cached_repositories": 165,
-    "inspected_repositories": 22,
-    "public_repositories": 229,
+    "cumulative_source_repositories": 173,
+    "historical_cached_repositories": 166,
+    "inspected_repositories": 25,
+    "public_repositories": 232,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -7354,12 +7483,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "DexDraw_Redux"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "Game_Art_Director"
       },
       {
@@ -7390,18 +7513,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "OffGrid"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "Project_Forge"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "Sprite_Foundry"
       }
     ]
@@ -7417,7 +7528,9 @@
       "kind": "new",
       "message": "New public repositories",
       "repositories": [
-        "Blood_Ring_Construction_Engine"
+        "edit-war-puppet-theater",
+        "living-bestiary",
+        "Starsilk-The-Living-All"
       ],
       "severity": "info"
     },
@@ -7425,9 +7538,10 @@
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "Palimpsest",
+        "Infinite_Studio",
+        "museum-of-me-vnext",
+        "project_daemon",
         "Repo_Dex",
-        "Starsilk_Character_Dossier",
         "westkitty"
       ],
       "severity": "info"
@@ -10774,6 +10888,41 @@
       "type": "shared-technology"
     },
     {
+      "a": 1389490904,
+      "b": 1480383215,
+      "evidence": [
+        {
+          "blob_sha": "69605622637fddf2c81662fb1c39f59b01e7eed0",
+          "commit_sha": "cb0618693284486c3324b3d972109f07d0fb7339",
+          "level": "located",
+          "mechanism": "package playwright",
+          "path": "package.json",
+          "repository": "century_engine",
+          "repository_id": 1389490904,
+          "sha256": "41c976996d38b662a40fbb6d1b4e6824070f89ac79afb49adf96e71634f01484",
+          "url": "https://github.com/westkitty/century_engine/blob/cb0618693284486c3324b3d972109f07d0fb7339/package.json"
+        },
+        {
+          "blob_sha": "e711d1a73dba0517dabe876229de3d5c095f7894",
+          "commit_sha": "2c9db95333c4a7cde516bef432cf869a0f973aa2",
+          "level": "located",
+          "mechanism": "package playwright",
+          "path": "package.json",
+          "repository": "living-bestiary",
+          "repository_id": 1480383215,
+          "sha256": "0c28d2f87c71fc18050ecdf5d1234f9a318d4fb9d8dde756cec2110a05f8e602",
+          "url": "https://github.com/westkitty/living-bestiary/blob/2c9db95333c4a7cde516bef432cf869a0f973aa2/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare playwright. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "6a0415203cd15fe05f",
+      "mechanism": "Playwright",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1477380430,
       "b": 1367714746,
       "evidence": [
@@ -10944,41 +11093,6 @@
       "explanation": "Both pinned package.json manifests declare playwright. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
       "freshness": "historical",
       "id": "7cb8eca5f04a57e9be",
-      "mechanism": "Playwright",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1389490904,
-      "b": 1429269569,
-      "evidence": [
-        {
-          "blob_sha": "69605622637fddf2c81662fb1c39f59b01e7eed0",
-          "commit_sha": "cb0618693284486c3324b3d972109f07d0fb7339",
-          "level": "located",
-          "mechanism": "package playwright",
-          "path": "package.json",
-          "repository": "century_engine",
-          "repository_id": 1389490904,
-          "sha256": "41c976996d38b662a40fbb6d1b4e6824070f89ac79afb49adf96e71634f01484",
-          "url": "https://github.com/westkitty/century_engine/blob/cb0618693284486c3324b3d972109f07d0fb7339/package.json"
-        },
-        {
-          "blob_sha": "48de0c52a58b3630344c27feaab097ac04ff29cd",
-          "commit_sha": "e465c635da7a92fab2fdd2a36d010a87ae45daeb",
-          "level": "located",
-          "mechanism": "package playwright",
-          "path": "package.json",
-          "repository": "the-world-between-two-frames",
-          "repository_id": 1429269569,
-          "sha256": "725b7c88ce2a52b60c1f88eb1a1aa61831937baf14c72aa43c937089df1df711",
-          "url": "https://github.com/westkitty/the-world-between-two-frames/blob/e465c635da7a92fab2fdd2a36d010a87ae45daeb/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare playwright. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "7e8252458c6fc80b9c",
       "mechanism": "Playwright",
       "status": "documented",
       "type": "shared-technology"
@@ -11260,41 +11374,6 @@
       "freshness": "historical",
       "id": "948226982143c82a92",
       "mechanism": "Vite",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1389490904,
-      "b": 1391331808,
-      "evidence": [
-        {
-          "blob_sha": "69605622637fddf2c81662fb1c39f59b01e7eed0",
-          "commit_sha": "cb0618693284486c3324b3d972109f07d0fb7339",
-          "level": "located",
-          "mechanism": "package playwright",
-          "path": "package.json",
-          "repository": "century_engine",
-          "repository_id": 1389490904,
-          "sha256": "41c976996d38b662a40fbb6d1b4e6824070f89ac79afb49adf96e71634f01484",
-          "url": "https://github.com/westkitty/century_engine/blob/cb0618693284486c3324b3d972109f07d0fb7339/package.json"
-        },
-        {
-          "blob_sha": "fa50bd2bfa2cb1937038cb2bd23c9281f28b8071",
-          "commit_sha": "1721f95330b0f2fd8c97880a453ef4ad0ea89d70",
-          "level": "located",
-          "mechanism": "package playwright",
-          "path": "package.json",
-          "repository": "The_Living_Frontier",
-          "repository_id": 1391331808,
-          "sha256": "1e393d435876d8e22d0ae9f2476e862484697dfc271a1b1484eef04cf2d7178d",
-          "url": "https://github.com/westkitty/The_Living_Frontier/blob/1721f95330b0f2fd8c97880a453ef4ad0ea89d70/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare playwright. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "9697956dd35a3de558",
-      "mechanism": "Playwright",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -11949,6 +12028,41 @@
       "freshness": "historical",
       "id": "c38b1dd8b5f8ebb083",
       "mechanism": "TypeScript",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1389490904,
+      "b": 1480374466,
+      "evidence": [
+        {
+          "blob_sha": "69605622637fddf2c81662fb1c39f59b01e7eed0",
+          "commit_sha": "cb0618693284486c3324b3d972109f07d0fb7339",
+          "level": "located",
+          "mechanism": "package playwright",
+          "path": "package.json",
+          "repository": "century_engine",
+          "repository_id": 1389490904,
+          "sha256": "41c976996d38b662a40fbb6d1b4e6824070f89ac79afb49adf96e71634f01484",
+          "url": "https://github.com/westkitty/century_engine/blob/cb0618693284486c3324b3d972109f07d0fb7339/package.json"
+        },
+        {
+          "blob_sha": "2cfc07fe521b7e0427da7cc9859ea988ad0b8ecb",
+          "commit_sha": "cfdb69ac3943d0e75a89d9e2d447605fbb407523",
+          "level": "located",
+          "mechanism": "package playwright",
+          "path": "package.json",
+          "repository": "edit-war-puppet-theater",
+          "repository_id": 1480374466,
+          "sha256": "5b2a8643d057ea5799324921c07f771e1abee76e949e7cda773f30df33261b40",
+          "url": "https://github.com/westkitty/edit-war-puppet-theater/blob/cfdb69ac3943d0e75a89d9e2d447605fbb407523/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare playwright. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "c427c24f1686d4f7cc",
+      "mechanism": "Playwright",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -13909,7 +14023,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:10Z",
+        "inspected_at": "2026-12-02T09:05:36Z",
         "sources": {},
         "state": "partial"
       },
@@ -14028,6 +14142,7 @@
       "id": 1477380430,
       "inspection": {
         "commit_sha": "4c596af5cd5245541d2d6fb190b3814c69a857ac",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-01T00:08:05Z",
         "sources": {
@@ -14054,7 +14169,7 @@
             "url": "https://github.com/westkitty/Blood_Ring_Construction_Engine/blob/4c596af5cd5245541d2d6fb190b3814c69a857ac/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "647dcd8ba9ad9e488105906859f0d049f230884c829c07e5959b513d9d500e68",
@@ -14489,7 +14604,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:09Z",
+        "inspected_at": "2026-12-02T09:05:35Z",
         "sources": {},
         "state": "partial"
       },
@@ -14572,7 +14687,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:14Z",
+        "inspected_at": "2026-12-02T09:05:40Z",
         "sources": {},
         "state": "partial"
       },
@@ -14711,7 +14826,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:12Z",
+        "inspected_at": "2026-12-02T09:05:38Z",
         "sources": {},
         "state": "partial"
       },
@@ -14771,7 +14886,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:20Z",
+        "inspected_at": "2026-12-02T09:05:47Z",
         "sources": {},
         "state": "partial"
       },
@@ -15248,7 +15363,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:07Z",
+        "inspected_at": "2026-12-02T09:05:32Z",
         "sources": {},
         "state": "partial"
       },
@@ -15270,7 +15385,7 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -15763,7 +15878,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:07Z",
+        "inspected_at": "2026-12-02T09:05:33Z",
         "sources": {},
         "state": "partial"
       },
@@ -16168,7 +16283,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:06Z",
+        "inspected_at": "2026-12-02T09:05:31Z",
         "sources": {},
         "state": "partial"
       },
@@ -16324,10 +16439,8 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -16605,7 +16718,7 @@
       "full_name": "westkitty/DexGen",
       "id": 1169011028,
       "inspection": {
-        "historical_commit_sha": "036d00555db341f7748a694145595cfe3fac540e",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "Jupyter Notebook",
@@ -16974,7 +17087,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:17Z",
+        "inspected_at": "2026-12-02T09:05:44Z",
         "sources": {},
         "state": "partial"
       },
@@ -17269,7 +17382,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:22Z",
+        "inspected_at": "2026-12-02T09:05:50Z",
         "sources": {},
         "state": "partial"
       },
@@ -17329,6 +17442,54 @@
       "topics": [],
       "updated_at": "2026-09-21T21:55:24Z",
       "url": "https://github.com/westkitty/Drakken_Lineage",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "Wikipedia's live public edit stream as an animated puppet show: edits, reverts, bots and busy pages become marionettes, duels, clockwork figures and brawls.",
+      "fork": false,
+      "full_name": "westkitty/edit-war-puppet-theater",
+      "id": 1480374466,
+      "inspection": {
+        "commit_sha": "cfdb69ac3943d0e75a89d9e2d447605fbb407523",
+        "errors": [],
+        "inspected_at": "2026-12-02T09:05:29Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "500f867065d521772e095a524a60e10963125ee9",
+            "commit_sha": "cfdb69ac3943d0e75a89d9e2d447605fbb407523",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "a03e0f6a40058606789efd43a6ce5c8beb74fe2aff40af13a1dfb58db0d59754",
+            "url": "https://github.com/westkitty/edit-war-puppet-theater/blob/cfdb69ac3943d0e75a89d9e2d447605fbb407523/README.md"
+          },
+          "package.json": {
+            "blob_sha": "2cfc07fe521b7e0427da7cc9859ea988ad0b8ecb",
+            "commit_sha": "cfdb69ac3943d0e75a89d9e2d447605fbb407523",
+            "level": "located",
+            "packages": {
+              "playwright": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "5b2a8643d057ea5799324921c07f771e1abee76e949e7cda773f30df33261b40",
+            "url": "https://github.com/westkitty/edit-war-puppet-theater/blob/cfdb69ac3943d0e75a89d9e2d447605fbb407523/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "JavaScript",
+      "metadata_sha256": "30a881ba940373ce03d402816452d9e3c6485d98af1c4c6378f9e7d971daf96c",
+      "name": "edit-war-puppet-theater",
+      "pushed_at": "2026-12-02T07:25:32Z",
+      "topics": [],
+      "updated_at": "2026-12-02T07:21:21Z",
+      "url": "https://github.com/westkitty/edit-war-puppet-theater",
       "visibility": "public"
     },
     {
@@ -18014,7 +18175,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:21Z",
+        "inspected_at": "2026-12-02T09:05:49Z",
         "sources": {},
         "state": "partial"
       },
@@ -18599,7 +18760,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:20Z",
+        "inspected_at": "2026-12-02T09:05:48Z",
         "sources": {},
         "state": "partial"
       },
@@ -19095,9 +19256,8 @@
       "id": 1458552593,
       "inspection": {
         "commit_sha": "85945dc800cca5fbe69c18ab1f6fed98a8eda66f",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-11-22T18:33:27Z",
+        "inspected_at": "2026-12-02T09:05:23Z",
         "sources": {
           "README.md": {
             "blob_sha": "e4a9010006b4fb11c8327680fcf0a4391fb18983",
@@ -19110,12 +19270,12 @@
             "url": "https://github.com/westkitty/Infinite_Studio/blob/85945dc800cca5fbe69c18ab1f6fed98a8eda66f/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Kotlin",
-      "metadata_sha256": "d688b99a1e7d8e5bd275cb87b9993c5ec7ec9240ca3ce0c042e1f96ee3766ab4",
+      "metadata_sha256": "2a343e6e37a543e867387126e82c9ccb088b07f0ee0268e2f836b83868381132",
       "name": "Infinite_Studio",
-      "pushed_at": "2026-11-22T16:59:44Z",
+      "pushed_at": "2026-12-01T13:46:09Z",
       "topics": [],
       "updated_at": "2026-11-16T06:42:25Z",
       "url": "https://github.com/westkitty/Infinite_Studio",
@@ -19165,6 +19325,54 @@
       "topics": [],
       "updated_at": "2026-08-07T05:55:09Z",
       "url": "https://github.com/westkitty/Life_Sim",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "The Living Bestiary: a scroll-driven illuminated manuscript of 12 lesser-known creatures from world folklore and medieval bestiaries, with cited sources.",
+      "fork": false,
+      "full_name": "westkitty/living-bestiary",
+      "id": 1480383215,
+      "inspection": {
+        "commit_sha": "2c9db95333c4a7cde516bef432cf869a0f973aa2",
+        "errors": [],
+        "inspected_at": "2026-12-02T09:05:28Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "b80cf692d8c55f434a1d2252cc15095df33904ef",
+            "commit_sha": "2c9db95333c4a7cde516bef432cf869a0f973aa2",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "2ab3e52ebc4be7f4c62cd089fd2b3021a0425b599987d0f0d4ea0d41afd54692",
+            "url": "https://github.com/westkitty/living-bestiary/blob/2c9db95333c4a7cde516bef432cf869a0f973aa2/README.md"
+          },
+          "package.json": {
+            "blob_sha": "e711d1a73dba0517dabe876229de3d5c095f7894",
+            "commit_sha": "2c9db95333c4a7cde516bef432cf869a0f973aa2",
+            "level": "located",
+            "packages": {
+              "playwright": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "0c28d2f87c71fc18050ecdf5d1234f9a318d4fb9d8dde756cec2110a05f8e602",
+            "url": "https://github.com/westkitty/living-bestiary/blob/2c9db95333c4a7cde516bef432cf869a0f973aa2/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "JavaScript",
+      "metadata_sha256": "82de67159509a2319b9d254572c0362fb9ba9e7ef7879e399ea281c32289bfcd",
+      "name": "living-bestiary",
+      "pushed_at": "2026-12-02T07:32:09Z",
+      "topics": [],
+      "updated_at": "2026-12-02T07:30:20Z",
+      "url": "https://github.com/westkitty/living-bestiary",
       "visibility": "public"
     },
     {
@@ -19479,7 +19687,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:15Z",
+        "inspected_at": "2026-12-02T09:05:42Z",
         "sources": {},
         "state": "partial"
       },
@@ -19573,14 +19781,13 @@
       "full_name": "westkitty/museum-of-me-vnext",
       "id": 1340180608,
       "inspection": {
-        "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
-        "current_head_verified": false,
+        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
         "errors": [],
-        "inspected_at": "2026-11-28T18:58:59Z",
+        "inspected_at": "2026-12-02T09:05:21Z",
         "sources": {
           "README.md": {
-            "blob_sha": "f8c9bdae28c60f75fab5aed7869b0feb8c49708b",
-            "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+            "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
+            "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
             "formats": {
               "svg": [
                 "import"
@@ -19589,12 +19796,12 @@
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
-            "sha256": "64fa5e05f1fe418f1486799e98400d9790ff2edfee5436bc0a6f37b42b8fc6ac",
-            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/README.md"
+            "sha256": "4754c6d532698b4cdcdffe68c1871332d9db6a87f8ac6b97d2dd3c8207ebe154",
+            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/README.md"
           },
           "package.json": {
             "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-            "commit_sha": "36ab07f424910d48a47275a0acb1d29f9619baa3",
+            "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
             "level": "located",
             "packages": {
               "three": {
@@ -19612,15 +19819,15 @@
             },
             "path": "package.json",
             "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/36ab07f424910d48a47275a0acb1d29f9619baa3/package.json"
+            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "a332764ec4f01238a0e0af7064493261cb81a2bad34b0eef546ecdbefd9dee79",
+      "metadata_sha256": "dc3fa25baab6a4a42d95bc349b9d0c8d70eb04433bd915fd06fa23a11cb169e5",
       "name": "museum-of-me-vnext",
-      "pushed_at": "2026-11-28T02:20:48Z",
+      "pushed_at": "2026-12-02T07:37:21Z",
       "topics": [],
       "updated_at": "2026-11-12T02:27:01Z",
       "url": "https://github.com/westkitty/museum-of-me-vnext",
@@ -19742,10 +19949,8 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -20008,6 +20213,7 @@
       "id": 1456641666,
       "inspection": {
         "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-01T00:08:02Z",
         "sources": {
@@ -20047,7 +20253,7 @@
             "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "4dcf6ff51c6b43005d2979fc07a02fb4d66e8d71a0c49e8df59173d21af664ab",
@@ -20367,13 +20573,16 @@
       "full_name": "westkitty/project_daemon",
       "id": 1135801505,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
+        "errors": [],
+        "inspected_at": "2026-12-02T09:05:22Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "Python",
-      "metadata_sha256": "e51328f9f06e08db39205ee4de8c247f1c7584d919a229703dadc68166b312dd",
+      "metadata_sha256": "58b2273c9db601ad3042baf0d1a9058cae1a8669c7f6c5bb50e8c37478bacf9f",
       "name": "project_daemon",
-      "pushed_at": "2026-01-16T16:01:02Z",
+      "pushed_at": "2026-12-02T07:34:09Z",
       "topics": [],
       "updated_at": "2026-01-16T16:01:44Z",
       "url": "https://github.com/westkitty/project_daemon",
@@ -20388,10 +20597,8 @@
       "full_name": "westkitty/Project_Forge",
       "id": 1268688565,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "1ba2ad193e3287d1ee4752104e426cf3407b2b49f0761757e537457104bbfab5",
@@ -20589,13 +20796,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "78e7e073f53273b6db0d7a830055f56f857fe0b9",
+        "commit_sha": "144e810983e98fd08e0bac74e5f1e6a9830f3b0e",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:04Z",
+        "inspected_at": "2026-12-02T09:05:26Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "78e7e073f53273b6db0d7a830055f56f857fe0b9",
+            "commit_sha": "144e810983e98fd08e0bac74e5f1e6a9830f3b0e",
             "formats": {
               "json": [
                 "export"
@@ -20605,15 +20812,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/78e7e073f53273b6db0d7a830055f56f857fe0b9/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/144e810983e98fd08e0bac74e5f1e6a9830f3b0e/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "ab3cc3ed83873c756fd5432e9d87b4c9a24e27cea660e60cd25d15d7f8bfc10b",
+      "metadata_sha256": "942892193c2f5816259af046d7cb857e0cd953111251c5bc0afb8373740d0af3",
       "name": "Repo_Dex",
-      "pushed_at": "2026-11-29T19:21:00Z",
+      "pushed_at": "2026-12-01T00:08:26Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21206,7 +21413,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:13Z",
+        "inspected_at": "2026-12-02T09:05:39Z",
         "sources": {},
         "state": "partial"
       },
@@ -21363,12 +21570,70 @@
       "aliases": [],
       "archived": false,
       "default_branch": "main",
+      "description": "Starsilk: The Living All — Astronomical Worldbuilder, Location Construction Engine, and Cinematic Production Studio",
+      "fork": false,
+      "full_name": "westkitty/Starsilk-The-Living-All",
+      "id": 1478606450,
+      "inspection": {
+        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "errors": [],
+        "inspected_at": "2026-12-02T09:05:27Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "2e783263d76720ed8733a0cd7e494aeebd3df7cd",
+            "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "58938685b40a89945af5c4fdb8ab0263f420a0a6cfa3ef3e8597aacdcf5c9ea0",
+            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/README.md"
+          },
+          "package.json": {
+            "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
+            "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+            "level": "located",
+            "packages": {
+              "three": {
+                "section": "dependencies"
+              },
+              "typescript": {
+                "section": "devDependencies"
+              },
+              "vite": {
+                "section": "devDependencies"
+              },
+              "vitest": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
+            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "TypeScript",
+      "metadata_sha256": "e4e5180d3ecf0d01b4b367dfca59d2b3f5cb66951915d56d7ffdbb4e0747eb2b",
+      "name": "Starsilk-The-Living-All",
+      "pushed_at": "2026-12-02T08:53:56Z",
+      "topics": [],
+      "updated_at": "2026-12-01T00:23:16Z",
+      "url": "https://github.com/westkitty/Starsilk-The-Living-All",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
       "description": "",
       "fork": false,
       "full_name": "westkitty/Starsilk_Character_Dossier",
       "id": 1342404525,
       "inspection": {
         "commit_sha": "a3f6a32dd86da46054d6dbd6334a6408e7398e84",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-01T00:08:01Z",
         "sources": {
@@ -21383,7 +21648,7 @@
             "url": "https://github.com/westkitty/Starsilk_Character_Dossier/blob/a3f6a32dd86da46054d6dbd6334a6408e7398e84/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Python",
       "metadata_sha256": "5f7f235019447b99d6483d158edcc3030d24cff3f118f5a792cfaced7e1acb01",
@@ -22318,7 +22583,7 @@
       "full_name": "westkitty/Vault_Architect",
       "id": 1214827574,
       "inspection": {
-        "historical_commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -22463,7 +22728,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:24Z",
+        "inspected_at": "2026-12-02T09:05:52Z",
         "sources": {},
         "state": "partial"
       },
@@ -22543,27 +22808,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "a821c62aa7fd955a8b24c0412bb4ef9867aa72ff",
+        "commit_sha": "b3227160df416cda3d9a2818ce5dccb58afa41d1",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:00Z",
+        "inspected_at": "2026-12-02T09:05:25Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "a821c62aa7fd955a8b24c0412bb4ef9867aa72ff",
+            "commit_sha": "b3227160df416cda3d9a2818ce5dccb58afa41d1",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/a821c62aa7fd955a8b24c0412bb4ef9867aa72ff/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/b3227160df416cda3d9a2818ce5dccb58afa41d1/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "4070e8b241ddc695996b52f2fb40b27b273dba46173fe75ec829f642df8db273",
+      "metadata_sha256": "93ee27a7ae75f4aebe822bd8c1a299eabe318f2fa1a2220562962b8d70f3068f",
       "name": "westkitty",
-      "pushed_at": "2026-11-30T05:57:30Z",
+      "pushed_at": "2026-12-01T00:55:17Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -22580,7 +22845,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:08Z",
+        "inspected_at": "2026-12-02T09:05:34Z",
         "sources": {},
         "state": "partial"
       },
@@ -22740,7 +23005,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:17Z",
+        "inspected_at": "2026-12-02T09:05:43Z",
         "sources": {},
         "state": "partial"
       },
