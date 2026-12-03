@@ -2250,7 +2250,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2271,7 +2271,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2292,7 +2292,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2313,7 +2313,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2334,7 +2334,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "144e810983e98fd08e0bac74e5f1e6a9830f3b0e",
+        "commit_sha": "e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/144e810983e98fd08e0bac74e5f1e6a9830f3b0e/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -7296,14 +7296,14 @@
       "repository_id": 1478606450,
       "source": {
         "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
         "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -7317,14 +7317,14 @@
       "repository_id": 1478606450,
       "source": {
         "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
         "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -7338,14 +7338,14 @@
       "repository_id": 1478606450,
       "source": {
         "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
         "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7359,14 +7359,14 @@
       "repository_id": 1478606450,
       "source": {
         "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
         "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -7374,7 +7374,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "cdb68716c11823571f",
       "kind": "declared-package",
       "repository_id": 1480374466,
@@ -7395,7 +7395,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "0dc0b39446cc4ba25a",
       "kind": "declared-package",
       "repository_id": 1480383215,
@@ -7414,22 +7414,17 @@
       "token": "playwright"
     }
   ],
-  "content_sha256": "83159b13c1f4373ff5599f4622eb66a0a3cabe2500d9113f0b4815c6ab28058b",
+  "content_sha256": "1618fb28b013d84b902c09904480f56df7ac2b26a05ea52481d305ae9c074767",
   "delta": {
     "archived": [],
     "changed": [
-      "Infinite_Studio",
-      "museum-of-me-vnext",
-      "project_daemon",
+      "DexCast",
       "Repo_Dex",
+      "Starsilk-The-Living-All",
       "westkitty"
     ],
     "kind": "incremental",
-    "new": [
-      "edit-war-puppet-theater",
-      "living-bestiary",
-      "Starsilk-The-Living-All"
-    ],
+    "new": [],
     "removed": [],
     "renamed": []
   },
@@ -7440,12 +7435,12 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-02T09:05:52Z",
+  "generated_at": "2026-12-03T13:33:27Z",
   "inventory": {
     "complete": true,
     "cumulative_source_repositories": 173,
-    "historical_cached_repositories": 166,
-    "inspected_repositories": 25,
+    "historical_cached_repositories": 169,
+    "inspected_repositories": 21,
     "public_repositories": 232,
     "sampling_limit": 36,
     "source_errors": [
@@ -7475,9 +7470,21 @@
       },
       {
         "errors": [
+          "GitHub request failed or returned invalid JSON: The read operation timed out"
+        ],
+        "repository": "DexDictate_AndroidApp"
+      },
+      {
+        "errors": [
           "Branch unavailable"
         ],
         "repository": "DexDictate_ChromeOS"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "DexDraw_Redux"
       },
       {
         "errors": [
@@ -7513,6 +7520,18 @@
         "errors": [
           "Branch unavailable"
         ],
+        "repository": "OffGrid"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "Project_Forge"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
         "repository": "Sprite_Foundry"
       }
     ]
@@ -7525,23 +7544,12 @@
   ],
   "observations": [
     {
-      "kind": "new",
-      "message": "New public repositories",
-      "repositories": [
-        "edit-war-puppet-theater",
-        "living-bestiary",
-        "Starsilk-The-Living-All"
-      ],
-      "severity": "info"
-    },
-    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "Infinite_Studio",
-        "museum-of-me-vnext",
-        "project_daemon",
+        "DexCast",
         "Repo_Dex",
+        "Starsilk-The-Living-All",
         "westkitty"
       ],
       "severity": "info"
@@ -14023,7 +14031,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:36Z",
+        "inspected_at": "2026-12-03T13:33:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -14604,7 +14612,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:35Z",
+        "inspected_at": "2026-12-03T13:33:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -14687,7 +14695,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:40Z",
+        "inspected_at": "2026-12-03T13:33:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -14826,7 +14834,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:38Z",
+        "inspected_at": "2026-12-03T13:33:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -14886,7 +14894,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:47Z",
+        "inspected_at": "2026-12-03T13:33:19Z",
         "sources": {},
         "state": "partial"
       },
@@ -15363,7 +15371,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:32Z",
+        "inspected_at": "2026-12-03T13:32:57Z",
         "sources": {},
         "state": "partial"
       },
@@ -15878,7 +15886,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:33Z",
+        "inspected_at": "2026-12-03T13:32:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -16115,9 +16123,8 @@
       "id": 1281658135,
       "inspection": {
         "commit_sha": "1fdd25692c02ba6074fdca9551edb39c44df57e2",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-11-08T21:26:29Z",
+        "inspected_at": "2026-12-03T13:32:29Z",
         "sources": {
           "README.md": {
             "blob_sha": "1814d973a6a0d5a5f5d823c3e9a78e258b53113e",
@@ -16130,12 +16137,12 @@
             "url": "https://github.com/westkitty/DexCast/blob/1fdd25692c02ba6074fdca9551edb39c44df57e2/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "e1e06181884b751512c867dcf18133c7ddcb31254e0706ae962073fabae43ae9",
+      "metadata_sha256": "9d6eff6176fe8465303e07fbbd92e5d9f7142eebebaa050c4425b64ffb60704d",
       "name": "DexCast",
-      "pushed_at": "2026-09-28T03:51:26Z",
+      "pushed_at": "2026-12-03T12:52:56Z",
       "topics": [],
       "updated_at": "2026-09-28T03:51:30Z",
       "url": "https://github.com/westkitty/DexCast",
@@ -16281,11 +16288,10 @@
       "full_name": "westkitty/DexDictate_AndroidApp",
       "id": 1471170097,
       "inspection": {
-        "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
-        "errors": [],
-        "inspected_at": "2026-12-02T09:05:31Z",
-        "sources": {},
-        "state": "partial"
+        "errors": [
+          "GitHub request failed or returned invalid JSON: The read operation timed out"
+        ],
+        "state": "error"
       },
       "language": "Kotlin",
       "metadata_sha256": "ca5ab4737232cb8754bf8735fd3e58fe1276600f246ac26badc8a6c6f0aca32f",
@@ -16439,8 +16445,10 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -17087,7 +17095,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:44Z",
+        "inspected_at": "2026-12-03T13:33:15Z",
         "sources": {},
         "state": "partial"
       },
@@ -17382,7 +17390,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:50Z",
+        "inspected_at": "2026-12-03T13:33:23Z",
         "sources": {},
         "state": "partial"
       },
@@ -17454,6 +17462,7 @@
       "id": 1480374466,
       "inspection": {
         "commit_sha": "cfdb69ac3943d0e75a89d9e2d447605fbb407523",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-02T09:05:29Z",
         "sources": {
@@ -17481,7 +17490,7 @@
             "url": "https://github.com/westkitty/edit-war-puppet-theater/blob/cfdb69ac3943d0e75a89d9e2d447605fbb407523/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "30a881ba940373ce03d402816452d9e3c6485d98af1c4c6378f9e7d971daf96c",
@@ -18175,7 +18184,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:49Z",
+        "inspected_at": "2026-12-03T13:33:22Z",
         "sources": {},
         "state": "partial"
       },
@@ -18760,7 +18769,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:48Z",
+        "inspected_at": "2026-12-03T13:33:20Z",
         "sources": {},
         "state": "partial"
       },
@@ -19256,6 +19265,7 @@
       "id": 1458552593,
       "inspection": {
         "commit_sha": "85945dc800cca5fbe69c18ab1f6fed98a8eda66f",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-02T09:05:23Z",
         "sources": {
@@ -19270,7 +19280,7 @@
             "url": "https://github.com/westkitty/Infinite_Studio/blob/85945dc800cca5fbe69c18ab1f6fed98a8eda66f/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Kotlin",
       "metadata_sha256": "2a343e6e37a543e867387126e82c9ccb088b07f0ee0268e2f836b83868381132",
@@ -19337,6 +19347,7 @@
       "id": 1480383215,
       "inspection": {
         "commit_sha": "2c9db95333c4a7cde516bef432cf869a0f973aa2",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-02T09:05:28Z",
         "sources": {
@@ -19364,7 +19375,7 @@
             "url": "https://github.com/westkitty/living-bestiary/blob/2c9db95333c4a7cde516bef432cf869a0f973aa2/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "82de67159509a2319b9d254572c0362fb9ba9e7ef7879e399ea281c32289bfcd",
@@ -19687,7 +19698,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:42Z",
+        "inspected_at": "2026-12-03T13:33:11Z",
         "sources": {},
         "state": "partial"
       },
@@ -19782,6 +19793,7 @@
       "id": 1340180608,
       "inspection": {
         "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-02T09:05:21Z",
         "sources": {
@@ -19822,7 +19834,7 @@
             "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "dc3fa25baab6a4a42d95bc349b9d0c8d70eb04433bd915fd06fa23a11cb169e5",
@@ -19949,8 +19961,10 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -20575,7 +20589,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:22Z",
+        "inspected_at": "2026-12-03T13:32:35Z",
         "sources": {},
         "state": "partial"
       },
@@ -20597,8 +20611,10 @@
       "full_name": "westkitty/Project_Forge",
       "id": 1268688565,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "1ba2ad193e3287d1ee4752104e426cf3407b2b49f0761757e537457104bbfab5",
@@ -20796,13 +20812,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "144e810983e98fd08e0bac74e5f1e6a9830f3b0e",
+        "commit_sha": "e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:26Z",
+        "inspected_at": "2026-12-03T13:32:34Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "144e810983e98fd08e0bac74e5f1e6a9830f3b0e",
+            "commit_sha": "e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd",
             "formats": {
               "json": [
                 "export"
@@ -20812,15 +20828,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/144e810983e98fd08e0bac74e5f1e6a9830f3b0e/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "942892193c2f5816259af046d7cb857e0cd953111251c5bc0afb8373740d0af3",
+      "metadata_sha256": "2bf6d4dbd465e4d5c2e963e518fe806035def86d49a068becd61fa954fad3448",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-01T00:08:26Z",
+      "pushed_at": "2026-12-02T09:05:53Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21413,7 +21429,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:39Z",
+        "inspected_at": "2026-12-03T13:33:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -21575,23 +21591,23 @@
       "full_name": "westkitty/Starsilk-The-Living-All",
       "id": 1478606450,
       "inspection": {
-        "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:27Z",
+        "inspected_at": "2026-12-03T13:32:32Z",
         "sources": {
           "README.md": {
-            "blob_sha": "2e783263d76720ed8733a0cd7e494aeebd3df7cd",
-            "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+            "blob_sha": "33e62b98d6108a81a8001940470da70fc3c93771",
+            "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
-            "sha256": "58938685b40a89945af5c4fdb8ab0263f420a0a6cfa3ef3e8597aacdcf5c9ea0",
-            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/README.md"
+            "sha256": "5682237d99a2c7b58778571defc5aed4b8c58bc4c2f18e360ba005378e1ee622",
+            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/README.md"
           },
           "package.json": {
             "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-            "commit_sha": "a7a57c06c676a519e5467d2820d0e2b6b99d38fb",
+            "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
             "level": "located",
             "packages": {
               "three": {
@@ -21609,15 +21625,15 @@
             },
             "path": "package.json",
             "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/a7a57c06c676a519e5467d2820d0e2b6b99d38fb/package.json"
+            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
           }
         },
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "e4e5180d3ecf0d01b4b367dfca59d2b3f5cb66951915d56d7ffdbb4e0747eb2b",
+      "metadata_sha256": "1f92eaa2fcfbd1fee3217073ef8c662732ace095eab893116cbe356c8cbdae32",
       "name": "Starsilk-The-Living-All",
-      "pushed_at": "2026-12-02T08:53:56Z",
+      "pushed_at": "2026-12-02T09:21:09Z",
       "topics": [],
       "updated_at": "2026-12-01T00:23:16Z",
       "url": "https://github.com/westkitty/Starsilk-The-Living-All",
@@ -22728,7 +22744,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:52Z",
+        "inspected_at": "2026-12-03T13:33:26Z",
         "sources": {},
         "state": "partial"
       },
@@ -22808,27 +22824,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "b3227160df416cda3d9a2818ce5dccb58afa41d1",
+        "commit_sha": "c3179b4f3b87d7581fb4f7cf79e0748b9bb79ae0",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:25Z",
+        "inspected_at": "2026-12-03T13:32:31Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "b3227160df416cda3d9a2818ce5dccb58afa41d1",
+            "commit_sha": "c3179b4f3b87d7581fb4f7cf79e0748b9bb79ae0",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/b3227160df416cda3d9a2818ce5dccb58afa41d1/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/c3179b4f3b87d7581fb4f7cf79e0748b9bb79ae0/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "93ee27a7ae75f4aebe822bd8c1a299eabe318f2fa1a2220562962b8d70f3068f",
+      "metadata_sha256": "db63500268acf2ac25b50d1a7d1ea76e14b3f41fce21716ebb6fa60bb9564328",
       "name": "westkitty",
-      "pushed_at": "2026-12-01T00:55:17Z",
+      "pushed_at": "2026-12-02T10:02:07Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -22845,7 +22861,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:34Z",
+        "inspected_at": "2026-12-03T13:33:00Z",
         "sources": {},
         "state": "partial"
       },
@@ -23005,7 +23021,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:43Z",
+        "inspected_at": "2026-12-03T13:33:14Z",
         "sources": {},
         "state": "partial"
       },
