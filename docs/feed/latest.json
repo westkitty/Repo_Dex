@@ -2250,20 +2250,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+        "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -2271,20 +2271,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+        "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -2292,20 +2292,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+        "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -2313,20 +2313,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+        "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -2334,20 +2334,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
-        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+        "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
         "level": "described",
         "mechanism": "described-import svg",
         "path": "README.md",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "4754c6d532698b4cdcdffe68c1871332d9db6a87f8ac6b97d2dd3c8207ebe154",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/README.md"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/README.md"
       },
       "statement": "README describes import of svg",
       "token": "svg"
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd",
+        "commit_sha": "50ce0dc5ace6e09ef27dfd6046033e96fa761ec0",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/50ce0dc5ace6e09ef27dfd6046033e96fa761ec0/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -7290,7 +7290,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d20e55d5e822d69aeb",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7311,7 +7311,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "db9e669f36535f73c1",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7332,7 +7332,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a7c2ae4d9800fed3a3",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7353,7 +7353,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c294fa69604d7e633b",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7414,13 +7414,13 @@
       "token": "playwright"
     }
   ],
-  "content_sha256": "1618fb28b013d84b902c09904480f56df7ac2b26a05ea52481d305ae9c074767",
+  "content_sha256": "e69eca98717b2be3d2cc23dd0fb1a7b5be223669056b40a506c0e2e1543e72ce",
   "delta": {
     "archived": [],
     "changed": [
       "DexCast",
+      "museum-of-me-vnext",
       "Repo_Dex",
-      "Starsilk-The-Living-All",
       "westkitty"
     ],
     "kind": "incremental",
@@ -7435,12 +7435,12 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-03T13:33:27Z",
+  "generated_at": "2026-12-04T19:45:06Z",
   "inventory": {
     "complete": true,
     "cumulative_source_repositories": 173,
     "historical_cached_repositories": 169,
-    "inspected_repositories": 21,
+    "inspected_repositories": 22,
     "public_repositories": 232,
     "sampling_limit": 36,
     "source_errors": [
@@ -7467,12 +7467,6 @@
           "Branch unavailable"
         ],
         "repository": "DEX_Sovereignty"
-      },
-      {
-        "errors": [
-          "GitHub request failed or returned invalid JSON: The read operation timed out"
-        ],
-        "repository": "DexDictate_AndroidApp"
       },
       {
         "errors": [
@@ -7548,8 +7542,8 @@
       "message": "Repository metadata or push state changed",
       "repositories": [
         "DexCast",
+        "museum-of-me-vnext",
         "Repo_Dex",
-        "Starsilk-The-Living-All",
         "westkitty"
       ],
       "severity": "info"
@@ -14031,7 +14025,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:04Z",
+        "inspected_at": "2026-12-04T19:44:53Z",
         "sources": {},
         "state": "partial"
       },
@@ -14612,7 +14606,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:02Z",
+        "inspected_at": "2026-12-04T19:44:52Z",
         "sources": {},
         "state": "partial"
       },
@@ -14695,7 +14689,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:10Z",
+        "inspected_at": "2026-12-04T19:44:56Z",
         "sources": {},
         "state": "partial"
       },
@@ -14834,7 +14828,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:06Z",
+        "inspected_at": "2026-12-04T19:44:54Z",
         "sources": {},
         "state": "partial"
       },
@@ -14894,7 +14888,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:19Z",
+        "inspected_at": "2026-12-04T19:45:01Z",
         "sources": {},
         "state": "partial"
       },
@@ -15371,7 +15365,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-03T13:32:57Z",
+        "inspected_at": "2026-12-04T19:44:49Z",
         "sources": {},
         "state": "partial"
       },
@@ -15886,7 +15880,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-03T13:32:59Z",
+        "inspected_at": "2026-12-04T19:44:50Z",
         "sources": {},
         "state": "partial"
       },
@@ -16140,9 +16134,9 @@
         "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "9d6eff6176fe8465303e07fbbd92e5d9f7142eebebaa050c4425b64ffb60704d",
+      "metadata_sha256": "440a581b257d762b66a7a40b760ab91434a90de151a3bbf548d1e0db852cc1c5",
       "name": "DexCast",
-      "pushed_at": "2026-12-03T12:52:56Z",
+      "pushed_at": "2026-12-04T02:59:18Z",
       "topics": [],
       "updated_at": "2026-09-28T03:51:30Z",
       "url": "https://github.com/westkitty/DexCast",
@@ -16288,10 +16282,11 @@
       "full_name": "westkitty/DexDictate_AndroidApp",
       "id": 1471170097,
       "inspection": {
-        "errors": [
-          "GitHub request failed or returned invalid JSON: The read operation timed out"
-        ],
-        "state": "error"
+        "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
+        "errors": [],
+        "inspected_at": "2026-12-04T19:44:48Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "Kotlin",
       "metadata_sha256": "ca5ab4737232cb8754bf8735fd3e58fe1276600f246ac26badc8a6c6f0aca32f",
@@ -17095,7 +17090,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:15Z",
+        "inspected_at": "2026-12-04T19:44:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -17390,7 +17385,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:23Z",
+        "inspected_at": "2026-12-04T19:45:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -18184,7 +18179,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:22Z",
+        "inspected_at": "2026-12-04T19:45:03Z",
         "sources": {},
         "state": "partial"
       },
@@ -18769,7 +18764,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:20Z",
+        "inspected_at": "2026-12-04T19:45:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -19698,7 +19693,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:11Z",
+        "inspected_at": "2026-12-04T19:44:57Z",
         "sources": {},
         "state": "partial"
       },
@@ -19792,14 +19787,13 @@
       "full_name": "westkitty/museum-of-me-vnext",
       "id": 1340180608,
       "inspection": {
-        "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
-        "current_head_verified": false,
+        "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
         "errors": [],
-        "inspected_at": "2026-12-02T09:05:21Z",
+        "inspected_at": "2026-12-04T19:44:43Z",
         "sources": {
           "README.md": {
             "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
-            "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+            "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
             "formats": {
               "svg": [
                 "import"
@@ -19809,11 +19803,11 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "4754c6d532698b4cdcdffe68c1871332d9db6a87f8ac6b97d2dd3c8207ebe154",
-            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/README.md"
+            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/README.md"
           },
           "package.json": {
             "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-            "commit_sha": "9414dd19da12f34daa450f194706f32ea28d6f08",
+            "commit_sha": "648cf66cdf67df4a92f121018703cdf9532c6539",
             "level": "located",
             "packages": {
               "three": {
@@ -19831,15 +19825,15 @@
             },
             "path": "package.json",
             "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/9414dd19da12f34daa450f194706f32ea28d6f08/package.json"
+            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/648cf66cdf67df4a92f121018703cdf9532c6539/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "dc3fa25baab6a4a42d95bc349b9d0c8d70eb04433bd915fd06fa23a11cb169e5",
+      "metadata_sha256": "980d481860666c92d1db4d8de05b099a9a8779f7017668f45aac38297808af67",
       "name": "museum-of-me-vnext",
-      "pushed_at": "2026-12-02T07:37:21Z",
+      "pushed_at": "2026-12-04T14:52:48Z",
       "topics": [],
       "updated_at": "2026-11-12T02:27:01Z",
       "url": "https://github.com/westkitty/museum-of-me-vnext",
@@ -20589,7 +20583,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-03T13:32:35Z",
+        "inspected_at": "2026-12-04T19:44:47Z",
         "sources": {},
         "state": "partial"
       },
@@ -20812,13 +20806,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd",
+        "commit_sha": "50ce0dc5ace6e09ef27dfd6046033e96fa761ec0",
         "errors": [],
-        "inspected_at": "2026-12-03T13:32:34Z",
+        "inspected_at": "2026-12-04T19:44:46Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd",
+            "commit_sha": "50ce0dc5ace6e09ef27dfd6046033e96fa761ec0",
             "formats": {
               "json": [
                 "export"
@@ -20828,15 +20822,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/e2a5ecb83e34809305c33907a3bb5f2cd0bdb3dd/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/50ce0dc5ace6e09ef27dfd6046033e96fa761ec0/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "2bf6d4dbd465e4d5c2e963e518fe806035def86d49a068becd61fa954fad3448",
+      "metadata_sha256": "7ddf7a88c85e11a238fc40d228b9ebb3e8ab24f20e76c7cb439bb78614ad8b8a",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-02T09:05:53Z",
+      "pushed_at": "2026-12-03T13:33:31Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21429,7 +21423,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:08Z",
+        "inspected_at": "2026-12-04T19:44:55Z",
         "sources": {},
         "state": "partial"
       },
@@ -21592,6 +21586,7 @@
       "id": 1478606450,
       "inspection": {
         "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-03T13:32:32Z",
         "sources": {
@@ -21628,7 +21623,7 @@
             "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "1f92eaa2fcfbd1fee3217073ef8c662732ace095eab893116cbe356c8cbdae32",
@@ -22744,7 +22739,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:26Z",
+        "inspected_at": "2026-12-04T19:45:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -22824,27 +22819,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "c3179b4f3b87d7581fb4f7cf79e0748b9bb79ae0",
+        "commit_sha": "cd57076279d52d958bba42dffa5c4a2052da8f6f",
         "errors": [],
-        "inspected_at": "2026-12-03T13:32:31Z",
+        "inspected_at": "2026-12-04T19:44:45Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "c3179b4f3b87d7581fb4f7cf79e0748b9bb79ae0",
+            "commit_sha": "cd57076279d52d958bba42dffa5c4a2052da8f6f",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/c3179b4f3b87d7581fb4f7cf79e0748b9bb79ae0/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/cd57076279d52d958bba42dffa5c4a2052da8f6f/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "db63500268acf2ac25b50d1a7d1ea76e14b3f41fce21716ebb6fa60bb9564328",
+      "metadata_sha256": "14651291eb4127ec0c978fbb5e7c6ab2c5d9bfb60ffcfb4d9f370ef4e10f868e",
       "name": "westkitty",
-      "pushed_at": "2026-12-02T10:02:07Z",
+      "pushed_at": "2026-12-04T12:48:04Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -22861,7 +22856,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:00Z",
+        "inspected_at": "2026-12-04T19:44:51Z",
         "sources": {},
         "state": "partial"
       },
@@ -23021,7 +23016,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-03T13:33:14Z",
+        "inspected_at": "2026-12-04T19:44:58Z",
         "sources": {},
         "state": "partial"
       },
