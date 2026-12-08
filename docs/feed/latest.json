@@ -2250,7 +2250,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2271,7 +2271,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2292,7 +2292,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2313,7 +2313,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2334,7 +2334,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "4093ed9958ba41a45e8115db939d0a509404a759",
+        "commit_sha": "0268ea07b6656494a2e83c832b64de0e9785d060",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/4093ed9958ba41a45e8115db939d0a509404a759/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/0268ea07b6656494a2e83c832b64de0e9785d060/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -6450,7 +6450,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "147799ade32eb097a2",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6471,7 +6471,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "615a10282611418704",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6492,7 +6492,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "84f25a02b55254c53f",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6513,7 +6513,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "9532c257c13a2988cc",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -6534,7 +6534,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "58c607ffadaa38ade9",
       "kind": "declared-package",
       "repository_id": 1456641666,
@@ -7290,7 +7290,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d20e55d5e822d69aeb",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7311,7 +7311,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "db9e669f36535f73c1",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7332,7 +7332,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a7c2ae4d9800fed3a3",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7353,7 +7353,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c294fa69604d7e633b",
       "kind": "declared-package",
       "repository_id": 1478606450,
@@ -7479,7 +7479,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d6503200ddfddc6f38",
       "kind": "declared-package",
       "repository_id": 1485545770,
@@ -7500,7 +7500,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "749b83087310095743",
       "kind": "declared-package",
       "repository_id": 1485545770,
@@ -7563,7 +7563,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "231bed5d1b46bb49d3",
       "kind": "declared-package",
       "repository_id": 1486055256,
@@ -7584,7 +7584,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "efc6706a3f19c01e2a",
       "kind": "declared-package",
       "repository_id": 1486055256,
@@ -7605,7 +7605,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "5527538757791dd14a",
       "kind": "declared-package",
       "repository_id": 1486055256,
@@ -7626,7 +7626,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "f36d9053f6ca6390eb",
       "kind": "declared-package",
       "repository_id": 1486055256,
@@ -7645,25 +7645,16 @@
       "token": "vite"
     }
   ],
-  "content_sha256": "73f90c14e5b3ed3bb2bb523de4a8c81481bafbaf3dc0d2ee5ea93e90e2e11eca",
+  "content_sha256": "4820395a88db3780578aafc3d74a3142daa41ebab9b828b3b3f7e64dcffb94c1",
   "delta": {
     "archived": [],
     "changed": [
-      "Eternal_Neon_Arcade",
-      "museum-of-me-vnext",
-      "Palimpsest",
+      "Dex_Vox",
       "Repo_Dex",
-      "Starsilk-The-Living-All",
-      "Starsilk_Character_Dossier",
       "westkitty"
     ],
     "kind": "incremental",
-    "new": [
-      "Dex_Vox",
-      "little_gods",
-      "Smores_Republic",
-      "tenfold-realm"
-    ],
+    "new": [],
     "removed": [],
     "renamed": []
   },
@@ -7674,12 +7665,12 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-08T00:34:18Z",
+  "generated_at": "2026-12-08T22:27:30Z",
   "inventory": {
     "complete": true,
     "cumulative_source_repositories": 180,
-    "historical_cached_repositories": 169,
-    "inspected_repositories": 27,
+    "historical_cached_repositories": 177,
+    "inspected_repositories": 22,
     "public_repositories": 239,
     "sampling_limit": 36,
     "source_errors": [
@@ -7711,6 +7702,24 @@
         "errors": [
           "Branch unavailable"
         ],
+        "repository": "DexDictate_ChromeOS"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "DexDraw_Redux"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "Game_Art_Director"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
         "repository": "gsun_ai"
       },
       {
@@ -7735,6 +7744,18 @@
         "errors": [
           "Branch unavailable"
         ],
+        "repository": "OffGrid"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "Project_Forge"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
         "repository": "Sprite_Foundry"
       }
     ]
@@ -7747,26 +7768,11 @@
   ],
   "observations": [
     {
-      "kind": "new",
-      "message": "New public repositories",
-      "repositories": [
-        "Dex_Vox",
-        "little_gods",
-        "Smores_Republic",
-        "tenfold-realm"
-      ],
-      "severity": "info"
-    },
-    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "Eternal_Neon_Arcade",
-        "museum-of-me-vnext",
-        "Palimpsest",
+        "Dex_Vox",
         "Repo_Dex",
-        "Starsilk-The-Living-All",
-        "Starsilk_Character_Dossier",
         "westkitty"
       ],
       "severity": "info"
@@ -13759,7 +13765,7 @@
       ],
       "evidence_level": "described",
       "explanation": "tenfold-realm README links to Life_Sim. A documentation link does not establish a software dependency or approved integration.",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "ff847b08eaa5f7d3cb",
       "mechanism": "explicit repository URL",
       "status": "documented",
@@ -14272,7 +14278,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:06Z",
+        "inspected_at": "2026-12-08T22:27:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -14853,7 +14859,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:05Z",
+        "inspected_at": "2026-12-08T22:27:03Z",
         "sources": {},
         "state": "partial"
       },
@@ -14936,7 +14942,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:10Z",
+        "inspected_at": "2026-12-08T22:27:11Z",
         "sources": {},
         "state": "partial"
       },
@@ -15075,7 +15081,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:08Z",
+        "inspected_at": "2026-12-08T22:27:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -15135,7 +15141,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:16Z",
+        "inspected_at": "2026-12-08T22:27:20Z",
         "sources": {},
         "state": "partial"
       },
@@ -15612,7 +15618,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:02Z",
+        "inspected_at": "2026-12-08T22:26:58Z",
         "sources": {},
         "state": "partial"
       },
@@ -15634,8 +15640,11 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "errors": [],
+        "inspected_at": "2026-12-08T22:27:30Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -16127,7 +16136,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:03Z",
+        "inspected_at": "2026-12-08T22:26:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -16289,36 +16298,36 @@
       "full_name": "westkitty/Dex_Vox",
       "id": 1486795319,
       "inspection": {
-        "commit_sha": "21103e61d8e99c9c69433ce07985175a0a329d99",
+        "commit_sha": "5558e1f3c5523f80c2ef3e880b66b9f9f00da4dd",
         "errors": [],
-        "inspected_at": "2026-12-08T00:33:56Z",
+        "inspected_at": "2026-12-08T22:26:49Z",
         "sources": {
           "README.md": {
             "blob_sha": "ccabefcda57fd499ae013e3c09f281ec67d2d6dd",
-            "commit_sha": "21103e61d8e99c9c69433ce07985175a0a329d99",
+            "commit_sha": "5558e1f3c5523f80c2ef3e880b66b9f9f00da4dd",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "f221cdd1b8e3784d3a72c4b123bf42b74deebde4ad637d6ae857f1af7d5da986",
-            "url": "https://github.com/westkitty/Dex_Vox/blob/21103e61d8e99c9c69433ce07985175a0a329d99/README.md"
+            "url": "https://github.com/westkitty/Dex_Vox/blob/5558e1f3c5523f80c2ef3e880b66b9f9f00da4dd/README.md"
           },
           "pyproject.toml": {
             "blob_sha": "ed491d01b75e5855c7e803d34aba44e3e74d1b3a",
-            "commit_sha": "21103e61d8e99c9c69433ce07985175a0a329d99",
+            "commit_sha": "5558e1f3c5523f80c2ef3e880b66b9f9f00da4dd",
             "level": "located",
             "path": "pyproject.toml",
             "sha256": "0df84f73b33fc76cec8f38bd72e08b8ace53a75613bea1bcd582f4db46e05373",
             "source_kind": "manifest-present",
-            "url": "https://github.com/westkitty/Dex_Vox/blob/21103e61d8e99c9c69433ce07985175a0a329d99/pyproject.toml"
+            "url": "https://github.com/westkitty/Dex_Vox/blob/5558e1f3c5523f80c2ef3e880b66b9f9f00da4dd/pyproject.toml"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "8b6841ebccb4b0065fc9e2bf7fa55e89f829cd700d4eac74978e9c19c52410f9",
+      "metadata_sha256": "364a6d122e38f6e612c7c63c8718cdbef8354a6dd49988e5047656d7a84b407d",
       "name": "Dex_Vox",
-      "pushed_at": "2026-12-07T20:09:41Z",
+      "pushed_at": "2026-12-08T22:04:19Z",
       "topics": [],
       "updated_at": "2026-12-07T09:07:33Z",
       "url": "https://github.com/westkitty/Dex_Vox",
@@ -16576,7 +16585,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:01Z",
+        "inspected_at": "2026-12-08T22:26:56Z",
         "sources": {},
         "state": "partial"
       },
@@ -16598,8 +16607,10 @@
       "full_name": "westkitty/DexDictate_ChromeOS",
       "id": 1300405530,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "2df151067d58d7769cfe2849b0541a6d483fc8924789192ab3d9d523ef0e4f6e",
@@ -16730,8 +16741,10 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -17378,7 +17391,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:14Z",
+        "inspected_at": "2026-12-08T22:27:17Z",
         "sources": {},
         "state": "partial"
       },
@@ -17671,8 +17684,11 @@
       "full_name": "westkitty/Drakken_Field_Guide_to_Anatomy",
       "id": 1321255891,
       "inspection": {
-        "historical_commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
-        "state": "not-selected"
+        "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
+        "errors": [],
+        "inspected_at": "2026-12-08T22:27:25Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "",
       "metadata_sha256": "0b3524db98e0f3da21f4df7699d63142d725b2e149016dcb1845d0adfee4d0e0",
@@ -17945,6 +17961,7 @@
       "id": 1486055256,
       "inspection": {
         "commit_sha": "de33406042744217dbae2088135aef0e99794605",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:53Z",
         "sources": {
@@ -17971,7 +17988,7 @@
             "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "d51acead43460f59768d313e0a9c35b575e4412179c4672d5eb6f460b315c66e",
@@ -18511,7 +18528,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:18Z",
+        "inspected_at": "2026-12-08T22:27:23Z",
         "sources": {},
         "state": "partial"
       },
@@ -18589,8 +18606,10 @@
       "full_name": "westkitty/Game_Art_Director",
       "id": 1300529830,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "2c933db9e97d66761bc058d70f9f37a1ecabe357e4c60fd3b70ee9e117bbb178",
@@ -19094,7 +19113,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:17Z",
+        "inspected_at": "2026-12-08T22:27:22Z",
         "sources": {},
         "state": "partial"
       },
@@ -19672,6 +19691,7 @@
       "id": 1486474859,
       "inspection": {
         "commit_sha": "cd80f9be9acbe388d52166b642c06cc2976296ee",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:58Z",
         "sources": {
@@ -19686,7 +19706,7 @@
             "url": "https://github.com/westkitty/little_gods/blob/cd80f9be9acbe388d52166b642c06cc2976296ee/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "d145b41a8e979c7e29fba77998d34e072c51ba80c39b5d182b03c98feab85ee1",
@@ -20058,7 +20078,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:11Z",
+        "inspected_at": "2026-12-08T22:27:12Z",
         "sources": {},
         "state": "partial"
       },
@@ -20153,6 +20173,7 @@
       "id": 1340180608,
       "inspection": {
         "commit_sha": "6d5584588afbde5a06764b092b291e9e5612479b",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-05T19:20:09Z",
         "sources": {
@@ -20193,7 +20214,7 @@
             "url": "https://github.com/westkitty/museum-of-me-vnext/blob/6d5584588afbde5a06764b092b291e9e5612479b/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "ff756ddf2e7f4ea08fe6a5c2c2853ccb1efc914e2dfaba8c387f024f8b8b06a4",
@@ -20320,8 +20341,10 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -20584,6 +20607,7 @@
       "id": 1456641666,
       "inspection": {
         "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:54Z",
         "sources": {
@@ -20623,7 +20647,7 @@
             "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "bc13223952da7d61691e307e43c83a77fc8a2573f6379c09fe784588943e0b62",
@@ -20998,7 +21022,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:00Z",
+        "inspected_at": "2026-12-08T22:26:54Z",
         "sources": {},
         "state": "partial"
       },
@@ -21020,8 +21044,10 @@
       "full_name": "westkitty/Project_Forge",
       "id": 1268688565,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "1ba2ad193e3287d1ee4752104e426cf3407b2b49f0761757e537457104bbfab5",
@@ -21219,13 +21245,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "4093ed9958ba41a45e8115db939d0a509404a759",
+        "commit_sha": "0268ea07b6656494a2e83c832b64de0e9785d060",
         "errors": [],
-        "inspected_at": "2026-12-08T00:33:55Z",
+        "inspected_at": "2026-12-08T22:26:52Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "4093ed9958ba41a45e8115db939d0a509404a759",
+            "commit_sha": "0268ea07b6656494a2e83c832b64de0e9785d060",
             "formats": {
               "json": [
                 "export"
@@ -21235,15 +21261,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/4093ed9958ba41a45e8115db939d0a509404a759/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/0268ea07b6656494a2e83c832b64de0e9785d060/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "abd4d3e41db0af5d4e88c6993d1e32f8a08550dea080a87fb64b4cfbb81d8078",
+      "metadata_sha256": "876f18914b78b25817d20f860e1e469499fda6613146967b266e79f40d504f38",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-06T19:21:01Z",
+      "pushed_at": "2026-12-08T00:34:20Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21607,6 +21633,7 @@
       "id": 1486485129,
       "inspection": {
         "commit_sha": "73df483a78501a5b58c10d6205e37917b1cc9848",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:59Z",
         "sources": {
@@ -21621,7 +21648,7 @@
             "url": "https://github.com/westkitty/Smores_Republic/blob/73df483a78501a5b58c10d6205e37917b1cc9848/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "d7451effc79021fa36bae512aed954d2ee2e43b7bc986e7a8081d1329b036939",
@@ -21871,7 +21898,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:09Z",
+        "inspected_at": "2026-12-08T22:27:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -22034,6 +22061,7 @@
       "id": 1478606450,
       "inspection": {
         "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:49Z",
         "sources": {
@@ -22070,7 +22098,7 @@
             "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "304c8713663b77799fe2b726f25d3761618915b3d416b3c219ceb76a12676c8a",
@@ -22091,6 +22119,7 @@
       "id": 1342404525,
       "inspection": {
         "commit_sha": "a3f6a32dd86da46054d6dbd6334a6408e7398e84",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:51Z",
         "sources": {
@@ -22105,7 +22134,7 @@
             "url": "https://github.com/westkitty/Starsilk_Character_Dossier/blob/a3f6a32dd86da46054d6dbd6334a6408e7398e84/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Python",
       "metadata_sha256": "d30e8a218e75cf02a3984127f3eb479b22a5c10466f239a1972d4bcbc0f8d579",
@@ -22577,6 +22606,7 @@
       "id": 1485545770,
       "inspection": {
         "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-08T00:33:57Z",
         "sources": {
@@ -22609,7 +22639,7 @@
             "url": "https://github.com/westkitty/tenfold-realm/blob/edf3234b3b0c094dade35d97b0dcf76c8ba1fa86/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "ac525a9bac1547d2b082b89149a2498f1e5af06e63dfc6aec52a1b77cf0752b3",
@@ -23291,8 +23321,11 @@
       "full_name": "westkitty/welcome_to_vibe_coding",
       "id": 1258993482,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
+        "errors": [],
+        "inspected_at": "2026-12-08T22:27:27Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "d246e43b22db2c2b6d06039270acee3bcb120409f1d3cb9f413c162a66b3099c",
@@ -23370,27 +23403,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "08fe64bcda0dea61b56857573c483f3f721e8e22",
+        "commit_sha": "626bec377ca4fa21c41d7baff4ac30b76a61a0ee",
         "errors": [],
-        "inspected_at": "2026-12-08T00:33:52Z",
+        "inspected_at": "2026-12-08T22:26:51Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "08fe64bcda0dea61b56857573c483f3f721e8e22",
+            "commit_sha": "626bec377ca4fa21c41d7baff4ac30b76a61a0ee",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/08fe64bcda0dea61b56857573c483f3f721e8e22/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/626bec377ca4fa21c41d7baff4ac30b76a61a0ee/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "87326628c7ac5324efe8b11b09b31a9c8abc12db2d505a65705e5d6bcc8aee1d",
+      "metadata_sha256": "57e79175850c3ac78a6b2d4b9be016454334aa6472d5643b77611eed7de12d21",
       "name": "westkitty",
-      "pushed_at": "2026-12-07T05:59:12Z",
+      "pushed_at": "2026-12-08T01:10:55Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -23407,7 +23440,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:04Z",
+        "inspected_at": "2026-12-08T22:27:01Z",
         "sources": {},
         "state": "partial"
       },
@@ -23567,7 +23600,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-08T00:34:13Z",
+        "inspected_at": "2026-12-08T22:27:15Z",
         "sources": {},
         "state": "partial"
       },
