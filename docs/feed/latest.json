@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "b1729c827995057a51a485c5541641d9d2295704",
+        "commit_sha": "4093ed9958ba41a45e8115db939d0a509404a759",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/b1729c827995057a51a485c5541641d9d2295704/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/4093ed9958ba41a45e8115db939d0a509404a759/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -6450,20 +6450,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "147799ade32eb097a2",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+        "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
         "level": "located",
         "mechanism": "declared-package @vitejs/plugin-react",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
       },
       "statement": "Dependency manifest declares @vitejs/plugin-react",
       "token": "@vitejs/plugin-react"
@@ -6471,20 +6471,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "615a10282611418704",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+        "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
         "level": "located",
         "mechanism": "declared-package react",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
       },
       "statement": "Dependency manifest declares react",
       "token": "react"
@@ -6492,20 +6492,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "84f25a02b55254c53f",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+        "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -6513,20 +6513,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "9532c257c13a2988cc",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+        "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -6534,20 +6534,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "58c607ffadaa38ade9",
       "kind": "declared-package",
       "repository_id": 1456641666,
       "source": {
         "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+        "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Palimpsest",
         "repository_id": 1456641666,
         "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-        "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
+        "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7290,20 +7290,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "d20e55d5e822d69aeb",
       "kind": "declared-package",
       "repository_id": 1478606450,
       "source": {
-        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+        "blob_sha": "cb24f490963ad34cd2e15adf121979a58d4baf0c",
+        "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
-        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
+        "sha256": "b89ebc3e60389eac47b62b4f7c72c71af666f32053787dbe9e8971ef71e030a8",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -7311,20 +7311,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "db9e669f36535f73c1",
       "kind": "declared-package",
       "repository_id": 1478606450,
       "source": {
-        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+        "blob_sha": "cb24f490963ad34cd2e15adf121979a58d4baf0c",
+        "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
-        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
+        "sha256": "b89ebc3e60389eac47b62b4f7c72c71af666f32053787dbe9e8971ef71e030a8",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -7332,20 +7332,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "a7c2ae4d9800fed3a3",
       "kind": "declared-package",
       "repository_id": 1478606450,
       "source": {
-        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+        "blob_sha": "cb24f490963ad34cd2e15adf121979a58d4baf0c",
+        "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
-        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
+        "sha256": "b89ebc3e60389eac47b62b4f7c72c71af666f32053787dbe9e8971ef71e030a8",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7353,20 +7353,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "c294fa69604d7e633b",
       "kind": "declared-package",
       "repository_id": 1478606450,
       "source": {
-        "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+        "blob_sha": "cb24f490963ad34cd2e15adf121979a58d4baf0c",
+        "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "Starsilk-The-Living-All",
         "repository_id": 1478606450,
-        "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
+        "sha256": "b89ebc3e60389eac47b62b4f7c72c71af666f32053787dbe9e8971ef71e030a8",
+        "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -7416,7 +7416,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "7adf27b4dd34693abb",
       "kind": "declared-package",
       "repository_id": 1485403232,
@@ -7437,7 +7437,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "17a3c29ca7cf5d584a",
       "kind": "declared-package",
       "repository_id": 1485403232,
@@ -7458,7 +7458,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "ad448f130392c6cf23",
       "kind": "declared-package",
       "repository_id": 1485403232,
@@ -7480,6 +7480,48 @@
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
       "freshness": "sampled-head",
+      "id": "d6503200ddfddc6f38",
+      "kind": "declared-package",
+      "repository_id": 1485545770,
+      "source": {
+        "blob_sha": "1ff1cda6820fb9198c4adf5c79814d654e72af2a",
+        "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+        "level": "located",
+        "mechanism": "declared-package playwright",
+        "path": "package.json",
+        "repository": "tenfold-realm",
+        "repository_id": 1485545770,
+        "sha256": "099db7e4b988f744ba6879e37cd9a4780d90336f12457ae98e7fd5e501f226fc",
+        "url": "https://github.com/westkitty/tenfold-realm/blob/edf3234b3b0c094dade35d97b0dcf76c8ba1fa86/package.json"
+      },
+      "statement": "Dependency manifest declares playwright",
+      "token": "playwright"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "749b83087310095743",
+      "kind": "declared-package",
+      "repository_id": 1485545770,
+      "source": {
+        "blob_sha": "1ff1cda6820fb9198c4adf5c79814d654e72af2a",
+        "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "tenfold-realm",
+        "repository_id": 1485545770,
+        "sha256": "099db7e4b988f744ba6879e37cd9a4780d90336f12457ae98e7fd5e501f226fc",
+        "url": "https://github.com/westkitty/tenfold-realm/blob/edf3234b3b0c094dade35d97b0dcf76c8ba1fa86/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "historical",
       "id": "9bca82c3561ccdf2ca",
       "kind": "declared-package",
       "repository_id": 1485547326,
@@ -7500,7 +7542,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "bfc9d308380e90a0c2",
       "kind": "described-export",
       "repository_id": 1485547326,
@@ -7526,15 +7568,15 @@
       "kind": "declared-package",
       "repository_id": 1486055256,
       "source": {
-        "blob_sha": "174a78b346d6230bb8f686865cb9156fee46490a",
-        "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+        "blob_sha": "c055494e66adfd06e829bf7465fffc219ecb4f37",
+        "commit_sha": "de33406042744217dbae2088135aef0e99794605",
         "level": "located",
         "mechanism": "declared-package @vitejs/plugin-react",
         "path": "package.json",
         "repository": "Eternal_Neon_Arcade",
         "repository_id": 1486055256,
-        "sha256": "1dde28eccd794865b44b8aa7918594f5eff1371e33238c9a3f94c713a1e4fe6e",
-        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/807012b13297535d849253d89874ecc385710b57/package.json"
+        "sha256": "3e4e58d69c78820d681aeee857b0599cdbf2e2549204f9babd9d5e147ba81666",
+        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
       },
       "statement": "Dependency manifest declares @vitejs/plugin-react",
       "token": "@vitejs/plugin-react"
@@ -7547,15 +7589,15 @@
       "kind": "declared-package",
       "repository_id": 1486055256,
       "source": {
-        "blob_sha": "174a78b346d6230bb8f686865cb9156fee46490a",
-        "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+        "blob_sha": "c055494e66adfd06e829bf7465fffc219ecb4f37",
+        "commit_sha": "de33406042744217dbae2088135aef0e99794605",
         "level": "located",
         "mechanism": "declared-package react",
         "path": "package.json",
         "repository": "Eternal_Neon_Arcade",
         "repository_id": 1486055256,
-        "sha256": "1dde28eccd794865b44b8aa7918594f5eff1371e33238c9a3f94c713a1e4fe6e",
-        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/807012b13297535d849253d89874ecc385710b57/package.json"
+        "sha256": "3e4e58d69c78820d681aeee857b0599cdbf2e2549204f9babd9d5e147ba81666",
+        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
       },
       "statement": "Dependency manifest declares react",
       "token": "react"
@@ -7568,15 +7610,15 @@
       "kind": "declared-package",
       "repository_id": 1486055256,
       "source": {
-        "blob_sha": "174a78b346d6230bb8f686865cb9156fee46490a",
-        "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+        "blob_sha": "c055494e66adfd06e829bf7465fffc219ecb4f37",
+        "commit_sha": "de33406042744217dbae2088135aef0e99794605",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Eternal_Neon_Arcade",
         "repository_id": 1486055256,
-        "sha256": "1dde28eccd794865b44b8aa7918594f5eff1371e33238c9a3f94c713a1e4fe6e",
-        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/807012b13297535d849253d89874ecc385710b57/package.json"
+        "sha256": "3e4e58d69c78820d681aeee857b0599cdbf2e2549204f9babd9d5e147ba81666",
+        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -7589,35 +7631,38 @@
       "kind": "declared-package",
       "repository_id": 1486055256,
       "source": {
-        "blob_sha": "174a78b346d6230bb8f686865cb9156fee46490a",
-        "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+        "blob_sha": "c055494e66adfd06e829bf7465fffc219ecb4f37",
+        "commit_sha": "de33406042744217dbae2088135aef0e99794605",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Eternal_Neon_Arcade",
         "repository_id": 1486055256,
-        "sha256": "1dde28eccd794865b44b8aa7918594f5eff1371e33238c9a3f94c713a1e4fe6e",
-        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/807012b13297535d849253d89874ecc385710b57/package.json"
+        "sha256": "3e4e58d69c78820d681aeee857b0599cdbf2e2549204f9babd9d5e147ba81666",
+        "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
     }
   ],
-  "content_sha256": "60a9fcaf6463139ca7c2240dbb5dd9ff211ac0683a68c2eaaa4f92942db08465",
+  "content_sha256": "73f90c14e5b3ed3bb2bb523de4a8c81481bafbaf3dc0d2ee5ea93e90e2e11eca",
   "delta": {
     "archived": [],
     "changed": [
-      "DexCast",
+      "Eternal_Neon_Arcade",
       "museum-of-me-vnext",
-      "Parable",
+      "Palimpsest",
       "Repo_Dex",
+      "Starsilk-The-Living-All",
+      "Starsilk_Character_Dossier",
       "westkitty"
     ],
     "kind": "incremental",
     "new": [
-      "Eternal_Neon_Arcade",
-      "parable_pro",
-      "stomp-your-own-town"
+      "Dex_Vox",
+      "little_gods",
+      "Smores_Republic",
+      "tenfold-realm"
     ],
     "removed": [],
     "renamed": []
@@ -7629,13 +7674,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-06T19:20:59Z",
+  "generated_at": "2026-12-08T00:34:18Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 176,
-    "historical_cached_repositories": 168,
-    "inspected_repositories": 25,
-    "public_repositories": 235,
+    "cumulative_source_repositories": 180,
+    "historical_cached_repositories": 169,
+    "inspected_repositories": 27,
+    "public_repositories": 239,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -7661,18 +7706,6 @@
           "Branch unavailable"
         ],
         "repository": "DEX_Sovereignty"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "DexDictate_ChromeOS"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "Game_Art_Director"
       },
       {
         "errors": [
@@ -7717,9 +7750,10 @@
       "kind": "new",
       "message": "New public repositories",
       "repositories": [
-        "Eternal_Neon_Arcade",
-        "parable_pro",
-        "stomp-your-own-town"
+        "Dex_Vox",
+        "little_gods",
+        "Smores_Republic",
+        "tenfold-realm"
       ],
       "severity": "info"
     },
@@ -7727,10 +7761,12 @@
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "DexCast",
+        "Eternal_Neon_Arcade",
         "museum-of-me-vnext",
-        "Parable",
+        "Palimpsest",
         "Repo_Dex",
+        "Starsilk-The-Living-All",
+        "Starsilk_Character_Dossier",
         "westkitty"
       ],
       "severity": "info"
@@ -10683,15 +10719,15 @@
           "url": "https://github.com/westkitty/DEX_Voice_Monologue/blob/94da60e3f37c535d1e90d1448cc3e82dbe1fbfa8/package.json"
         },
         {
-          "blob_sha": "174a78b346d6230bb8f686865cb9156fee46490a",
-          "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+          "blob_sha": "c055494e66adfd06e829bf7465fffc219ecb4f37",
+          "commit_sha": "de33406042744217dbae2088135aef0e99794605",
           "level": "located",
           "mechanism": "package @vitejs/plugin-react",
           "path": "package.json",
           "repository": "Eternal_Neon_Arcade",
           "repository_id": 1486055256,
-          "sha256": "1dde28eccd794865b44b8aa7918594f5eff1371e33238c9a3f94c713a1e4fe6e",
-          "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/807012b13297535d849253d89874ecc385710b57/package.json"
+          "sha256": "3e4e58d69c78820d681aeee857b0599cdbf2e2549204f9babd9d5e147ba81666",
+          "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
         }
       ],
       "evidence_level": "located",
@@ -13704,6 +13740,30 @@
       "mechanism": "React",
       "status": "documented",
       "type": "shared-technology"
+    },
+    {
+      "a": 1485545770,
+      "b": 1326244138,
+      "evidence": [
+        {
+          "blob_sha": "14e676b972051981bf5d7cb145bbfd116a092051",
+          "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+          "level": "described",
+          "mechanism": "explicit GitHub repository URL",
+          "path": "README.md",
+          "repository": "tenfold-realm",
+          "repository_id": 1485545770,
+          "sha256": "8a4e059e67288cbb69d4542f3ba05f683149dd2bd3c405f7276ec04a529a3239",
+          "url": "https://github.com/westkitty/tenfold-realm/blob/edf3234b3b0c094dade35d97b0dcf76c8ba1fa86/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "explanation": "tenfold-realm README links to Life_Sim. A documentation link does not establish a software dependency or approved integration.",
+      "freshness": "sampled-head",
+      "id": "ff847b08eaa5f7d3cb",
+      "mechanism": "explicit repository URL",
+      "status": "documented",
+      "type": "readme-reference"
     }
   ],
   "repositories": [
@@ -14212,7 +14272,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:49Z",
+        "inspected_at": "2026-12-08T00:34:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -14793,7 +14853,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:48Z",
+        "inspected_at": "2026-12-08T00:34:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -14876,7 +14936,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:52Z",
+        "inspected_at": "2026-12-08T00:34:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -15015,7 +15075,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:50Z",
+        "inspected_at": "2026-12-08T00:34:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -15075,7 +15135,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:56Z",
+        "inspected_at": "2026-12-08T00:34:16Z",
         "sources": {},
         "state": "partial"
       },
@@ -15552,7 +15612,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:45Z",
+        "inspected_at": "2026-12-08T00:34:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -15574,7 +15634,7 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -16067,7 +16127,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:46Z",
+        "inspected_at": "2026-12-08T00:34:03Z",
         "sources": {},
         "state": "partial"
       },
@@ -16224,6 +16284,50 @@
       "aliases": [],
       "archived": false,
       "default_branch": "main",
+      "description": "Local-first voice conversation pilot for macOS",
+      "fork": false,
+      "full_name": "westkitty/Dex_Vox",
+      "id": 1486795319,
+      "inspection": {
+        "commit_sha": "21103e61d8e99c9c69433ce07985175a0a329d99",
+        "errors": [],
+        "inspected_at": "2026-12-08T00:33:56Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "ccabefcda57fd499ae013e3c09f281ec67d2d6dd",
+            "commit_sha": "21103e61d8e99c9c69433ce07985175a0a329d99",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "f221cdd1b8e3784d3a72c4b123bf42b74deebde4ad637d6ae857f1af7d5da986",
+            "url": "https://github.com/westkitty/Dex_Vox/blob/21103e61d8e99c9c69433ce07985175a0a329d99/README.md"
+          },
+          "pyproject.toml": {
+            "blob_sha": "ed491d01b75e5855c7e803d34aba44e3e74d1b3a",
+            "commit_sha": "21103e61d8e99c9c69433ce07985175a0a329d99",
+            "level": "located",
+            "path": "pyproject.toml",
+            "sha256": "0df84f73b33fc76cec8f38bd72e08b8ace53a75613bea1bcd582f4db46e05373",
+            "source_kind": "manifest-present",
+            "url": "https://github.com/westkitty/Dex_Vox/blob/21103e61d8e99c9c69433ce07985175a0a329d99/pyproject.toml"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "Python",
+      "metadata_sha256": "8b6841ebccb4b0065fc9e2bf7fa55e89f829cd700d4eac74978e9c19c52410f9",
+      "name": "Dex_Vox",
+      "pushed_at": "2026-12-07T20:09:41Z",
+      "topics": [],
+      "updated_at": "2026-12-07T09:07:33Z",
+      "url": "https://github.com/westkitty/Dex_Vox",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
       "description": "",
       "fork": false,
       "full_name": "westkitty/DEX_Wallpaper",
@@ -16304,6 +16408,7 @@
       "id": 1281658135,
       "inspection": {
         "commit_sha": "1fdd25692c02ba6074fdca9551edb39c44df57e2",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-06T19:20:39Z",
         "sources": {
@@ -16318,7 +16423,7 @@
             "url": "https://github.com/westkitty/DexCast/blob/1fdd25692c02ba6074fdca9551edb39c44df57e2/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Swift",
       "metadata_sha256": "22018bce2e7a09d773f4ee5fdd03e4e8317961f0307b53c767523a9ead0ad51a",
@@ -16471,7 +16576,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:45Z",
+        "inspected_at": "2026-12-08T00:34:01Z",
         "sources": {},
         "state": "partial"
       },
@@ -16493,10 +16598,8 @@
       "full_name": "westkitty/DexDictate_ChromeOS",
       "id": 1300405530,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "2df151067d58d7769cfe2849b0541a6d483fc8924789192ab3d9d523ef0e4f6e",
@@ -17275,7 +17378,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:55Z",
+        "inspected_at": "2026-12-08T00:34:14Z",
         "sources": {},
         "state": "partial"
       },
@@ -17568,11 +17671,8 @@
       "full_name": "westkitty/Drakken_Field_Guide_to_Anatomy",
       "id": 1321255891,
       "inspection": {
-        "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
-        "errors": [],
-        "inspected_at": "2026-12-06T19:20:59Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "0b3524db98e0f3da21f4df7699d63142d725b2e149016dcb1845d0adfee4d0e0",
@@ -17844,13 +17944,13 @@
       "full_name": "westkitty/Eternal_Neon_Arcade",
       "id": 1486055256,
       "inspection": {
-        "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+        "commit_sha": "de33406042744217dbae2088135aef0e99794605",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:41Z",
+        "inspected_at": "2026-12-08T00:33:53Z",
         "sources": {
           "package.json": {
-            "blob_sha": "174a78b346d6230bb8f686865cb9156fee46490a",
-            "commit_sha": "807012b13297535d849253d89874ecc385710b57",
+            "blob_sha": "c055494e66adfd06e829bf7465fffc219ecb4f37",
+            "commit_sha": "de33406042744217dbae2088135aef0e99794605",
             "level": "located",
             "packages": {
               "@vitejs/plugin-react": {
@@ -17867,16 +17967,16 @@
               }
             },
             "path": "package.json",
-            "sha256": "1dde28eccd794865b44b8aa7918594f5eff1371e33238c9a3f94c713a1e4fe6e",
-            "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/807012b13297535d849253d89874ecc385710b57/package.json"
+            "sha256": "3e4e58d69c78820d681aeee857b0599cdbf2e2549204f9babd9d5e147ba81666",
+            "url": "https://github.com/westkitty/Eternal_Neon_Arcade/blob/de33406042744217dbae2088135aef0e99794605/package.json"
           }
         },
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "f96bc8e240b012123699885fbe26e999109ee0c6871c682f05a0eb74ee57e345",
+      "metadata_sha256": "d51acead43460f59768d313e0a9c35b575e4412179c4672d5eb6f460b315c66e",
       "name": "Eternal_Neon_Arcade",
-      "pushed_at": "2026-12-06T17:53:47Z",
+      "pushed_at": "2026-12-07T04:47:56Z",
       "topics": [],
       "updated_at": "2026-12-06T17:53:50Z",
       "url": "https://github.com/westkitty/Eternal_Neon_Arcade",
@@ -18411,7 +18511,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:58Z",
+        "inspected_at": "2026-12-08T00:34:18Z",
         "sources": {},
         "state": "partial"
       },
@@ -18489,10 +18589,8 @@
       "full_name": "westkitty/Game_Art_Director",
       "id": 1300529830,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "2c933db9e97d66761bc058d70f9f37a1ecabe357e4c60fd3b70ee9e117bbb178",
@@ -18996,7 +19094,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:57Z",
+        "inspected_at": "2026-12-08T00:34:17Z",
         "sources": {},
         "state": "partial"
       },
@@ -19568,6 +19666,41 @@
       "aliases": [],
       "archived": false,
       "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/little_gods",
+      "id": 1486474859,
+      "inspection": {
+        "commit_sha": "cd80f9be9acbe388d52166b642c06cc2976296ee",
+        "errors": [],
+        "inspected_at": "2026-12-08T00:33:58Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "80c748298dea0c33bbc5025256d071a0260d57ae",
+            "commit_sha": "cd80f9be9acbe388d52166b642c06cc2976296ee",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "b5aaa392409f05fb5b13d0af4008d97b77ee72d47363122819e1e432eb8f2072",
+            "url": "https://github.com/westkitty/little_gods/blob/cd80f9be9acbe388d52166b642c06cc2976296ee/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "d145b41a8e979c7e29fba77998d34e072c51ba80c39b5d182b03c98feab85ee1",
+      "name": "little_gods",
+      "pushed_at": "2026-12-07T04:27:53Z",
+      "topics": [],
+      "updated_at": "2026-12-07T03:12:57Z",
+      "url": "https://github.com/westkitty/little_gods",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
       "description": "The Living Bestiary: a scroll-driven illuminated manuscript of 12 lesser-known creatures from world folklore and medieval bestiaries, with cited sources.",
       "fork": false,
       "full_name": "westkitty/living-bestiary",
@@ -19925,7 +20058,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:53Z",
+        "inspected_at": "2026-12-08T00:34:11Z",
         "sources": {},
         "state": "partial"
       },
@@ -20063,9 +20196,9 @@
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "405439dae7f97b14418d859e632a268bca3b6a06ee5471a752a20ce4cf49d55a",
+      "metadata_sha256": "ff756ddf2e7f4ea08fe6a5c2c2853ccb1efc914e2dfaba8c387f024f8b8b06a4",
       "name": "museum-of-me-vnext",
-      "pushed_at": "2026-12-06T07:39:06Z",
+      "pushed_at": "2026-12-07T01:39:17Z",
       "topics": [],
       "updated_at": "2026-11-12T02:27:01Z",
       "url": "https://github.com/westkitty/museum-of-me-vnext",
@@ -20450,24 +20583,23 @@
       "full_name": "westkitty/Palimpsest",
       "id": 1456641666,
       "inspection": {
-        "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
-        "current_head_verified": false,
+        "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:02Z",
+        "inspected_at": "2026-12-08T00:33:54Z",
         "sources": {
           "README.md": {
             "blob_sha": "4fb3ecf082ce7ae7fba35b42dc7754d069fb8031",
-            "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+            "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "9374d8207d12add942c9e0bf07cea90d3091491ff563b0a1678f761b0e8f4bd5",
-            "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/README.md"
+            "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/README.md"
           },
           "package.json": {
             "blob_sha": "c6660ee8f131bea6263e864372d62833d8625b36",
-            "commit_sha": "bd8b9a2533396ce81344f6ba01bef426fc829d69",
+            "commit_sha": "db3ad234c906986bc5cd51343e97e4f8e0bb0d91",
             "level": "located",
             "packages": {
               "@vitejs/plugin-react": {
@@ -20488,15 +20620,15 @@
             },
             "path": "package.json",
             "sha256": "490dcaef5c59d473157a26069049cb76dacd2c3948a7c1b96df9763ad4d95118",
-            "url": "https://github.com/westkitty/Palimpsest/blob/bd8b9a2533396ce81344f6ba01bef426fc829d69/package.json"
+            "url": "https://github.com/westkitty/Palimpsest/blob/db3ad234c906986bc5cd51343e97e4f8e0bb0d91/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "4dcf6ff51c6b43005d2979fc07a02fb4d66e8d71a0c49e8df59173d21af664ab",
+      "metadata_sha256": "bc13223952da7d61691e307e43c83a77fc8a2573f6379c09fe784588943e0b62",
       "name": "Palimpsest",
-      "pushed_at": "2026-11-29T19:59:16Z",
+      "pushed_at": "2026-12-07T01:33:15Z",
       "topics": [],
       "updated_at": "2026-11-13T13:36:46Z",
       "url": "https://github.com/westkitty/Palimpsest",
@@ -20548,6 +20680,7 @@
       "id": 1240965690,
       "inspection": {
         "commit_sha": "6c96ce7dd08e2a064dfe77ae59016bcc7d139e66",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-06T19:20:37Z",
         "sources": {
@@ -20571,7 +20704,7 @@
             "url": "https://github.com/westkitty/Parable/blob/6c96ce7dd08e2a064dfe77ae59016bcc7d139e66/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "8ee62a6f9e362103de76a482cfd0c2f81e8d722cd9b25895cdb901175005f498",
@@ -20592,6 +20725,7 @@
       "id": 1485547326,
       "inspection": {
         "commit_sha": "35f37b3db1e6c7fc017e3391687290efe268e110",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-06T19:20:43Z",
         "sources": {
@@ -20623,7 +20757,7 @@
             "url": "https://github.com/westkitty/parable_pro/blob/35f37b3db1e6c7fc017e3391687290efe268e110/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "ea4a4b16b30f6f02da58af4afb0caf8ad623d4daa20bbe4c64c9cfdc36f9a27c",
@@ -20864,7 +20998,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:44Z",
+        "inspected_at": "2026-12-08T00:34:00Z",
         "sources": {},
         "state": "partial"
       },
@@ -21085,13 +21219,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "b1729c827995057a51a485c5541641d9d2295704",
+        "commit_sha": "4093ed9958ba41a45e8115db939d0a509404a759",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:40Z",
+        "inspected_at": "2026-12-08T00:33:55Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "b1729c827995057a51a485c5541641d9d2295704",
+            "commit_sha": "4093ed9958ba41a45e8115db939d0a509404a759",
             "formats": {
               "json": [
                 "export"
@@ -21101,15 +21235,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/b1729c827995057a51a485c5541641d9d2295704/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/4093ed9958ba41a45e8115db939d0a509404a759/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "3c6443a9f55fd1e6996e3c44df42e89028cbfa073b4dc381f32a7cfcc95e3c29",
+      "metadata_sha256": "abd4d3e41db0af5d4e88c6993d1e32f8a08550dea080a87fb64b4cfbb81d8078",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-05T19:20:32Z",
+      "pushed_at": "2026-12-06T19:21:01Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -21467,6 +21601,41 @@
       "aliases": [],
       "archived": false,
       "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/Smores_Republic",
+      "id": 1486485129,
+      "inspection": {
+        "commit_sha": "73df483a78501a5b58c10d6205e37917b1cc9848",
+        "errors": [],
+        "inspected_at": "2026-12-08T00:33:59Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "d71b06603ccf6031ba1d940d0d85d5b55aa92c73",
+            "commit_sha": "73df483a78501a5b58c10d6205e37917b1cc9848",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "a832ee968f7a7822b11f923181df4e3527e81e6fb88ae388046aa3e7332bb58e",
+            "url": "https://github.com/westkitty/Smores_Republic/blob/73df483a78501a5b58c10d6205e37917b1cc9848/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "d7451effc79021fa36bae512aed954d2ee2e43b7bc986e7a8081d1329b036939",
+      "name": "Smores_Republic",
+      "pushed_at": "2026-12-07T03:45:21Z",
+      "topics": [],
+      "updated_at": "2026-12-07T03:22:43Z",
+      "url": "https://github.com/westkitty/Smores_Republic",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
       "description": "Dexter SNES-style platformer, standalone offline OMNI V cartridge",
       "fork": false,
       "full_name": "westkitty/SNES_Dex",
@@ -21702,7 +21871,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:51Z",
+        "inspected_at": "2026-12-08T00:34:09Z",
         "sources": {},
         "state": "partial"
       },
@@ -21864,24 +22033,23 @@
       "full_name": "westkitty/Starsilk-The-Living-All",
       "id": 1478606450,
       "inspection": {
-        "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
-        "current_head_verified": false,
+        "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
         "errors": [],
-        "inspected_at": "2026-12-03T13:32:32Z",
+        "inspected_at": "2026-12-08T00:33:49Z",
         "sources": {
           "README.md": {
             "blob_sha": "33e62b98d6108a81a8001940470da70fc3c93771",
-            "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+            "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "5682237d99a2c7b58778571defc5aed4b8c58bc4c2f18e360ba005378e1ee622",
-            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/README.md"
+            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/README.md"
           },
           "package.json": {
-            "blob_sha": "40705609aed597edc5aa72d94824644f336a1aaa",
-            "commit_sha": "8c4e3c831cd0cd391ae79705da457f488b494238",
+            "blob_sha": "cb24f490963ad34cd2e15adf121979a58d4baf0c",
+            "commit_sha": "eff7a04aa94de49079baf92ceade01fbf8cfa2a0",
             "level": "located",
             "packages": {
               "three": {
@@ -21898,16 +22066,16 @@
               }
             },
             "path": "package.json",
-            "sha256": "9a0a6aefff25f28c53dc70d65e4a8605e558e31176b80f2c4082aa2bab769a08",
-            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/8c4e3c831cd0cd391ae79705da457f488b494238/package.json"
+            "sha256": "b89ebc3e60389eac47b62b4f7c72c71af666f32053787dbe9e8971ef71e030a8",
+            "url": "https://github.com/westkitty/Starsilk-The-Living-All/blob/eff7a04aa94de49079baf92ceade01fbf8cfa2a0/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "1f92eaa2fcfbd1fee3217073ef8c662732ace095eab893116cbe356c8cbdae32",
+      "metadata_sha256": "304c8713663b77799fe2b726f25d3761618915b3d416b3c219ceb76a12676c8a",
       "name": "Starsilk-The-Living-All",
-      "pushed_at": "2026-12-02T09:21:09Z",
+      "pushed_at": "2026-12-07T18:48:03Z",
       "topics": [],
       "updated_at": "2026-12-01T00:23:16Z",
       "url": "https://github.com/westkitty/Starsilk-The-Living-All",
@@ -21923,9 +22091,8 @@
       "id": 1342404525,
       "inspection": {
         "commit_sha": "a3f6a32dd86da46054d6dbd6334a6408e7398e84",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-12-01T00:08:01Z",
+        "inspected_at": "2026-12-08T00:33:51Z",
         "sources": {
           "README.md": {
             "blob_sha": "c3e5100dd1593d54d3a7e07a86d3ea51f652070c",
@@ -21938,12 +22105,12 @@
             "url": "https://github.com/westkitty/Starsilk_Character_Dossier/blob/a3f6a32dd86da46054d6dbd6334a6408e7398e84/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "5f7f235019447b99d6483d158edcc3030d24cff3f118f5a792cfaced7e1acb01",
+      "metadata_sha256": "d30e8a218e75cf02a3984127f3eb479b22a5c10466f239a1972d4bcbc0f8d579",
       "name": "Starsilk_Character_Dossier",
-      "pushed_at": "2026-11-30T01:18:34Z",
+      "pushed_at": "2026-12-07T18:38:11Z",
       "topics": [],
       "updated_at": "2026-11-15T02:38:43Z",
       "url": "https://github.com/westkitty/Starsilk_Character_Dossier",
@@ -22334,6 +22501,7 @@
       "id": 1485403232,
       "inspection": {
         "commit_sha": "416bdf36bdd79a535449ec4dafe37b35b889b822",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-06T19:20:42Z",
         "sources": {
@@ -22367,7 +22535,7 @@
             "url": "https://github.com/westkitty/stomp-your-own-town/blob/416bdf36bdd79a535449ec4dafe37b35b889b822/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "af8834022dfeebb0c2f8839d6049d3dd0626039d078bf5a0ac47676159403033",
@@ -22397,6 +22565,59 @@
       "topics": [],
       "updated_at": "2025-12-26T02:38:43Z",
       "url": "https://github.com/westkitty/TCG_mechanics",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "The Tenfold Realm — an offline first-person fantasy RPG by Stinky Weasel Productions.",
+      "fork": false,
+      "full_name": "westkitty/tenfold-realm",
+      "id": 1485545770,
+      "inspection": {
+        "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+        "errors": [],
+        "inspected_at": "2026-12-08T00:33:57Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "14e676b972051981bf5d7cb145bbfd116a092051",
+            "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [
+              "Life_Sim"
+            ],
+            "sha256": "8a4e059e67288cbb69d4542f3ba05f683149dd2bd3c405f7276ec04a529a3239",
+            "url": "https://github.com/westkitty/tenfold-realm/blob/edf3234b3b0c094dade35d97b0dcf76c8ba1fa86/README.md"
+          },
+          "package.json": {
+            "blob_sha": "1ff1cda6820fb9198c4adf5c79814d654e72af2a",
+            "commit_sha": "edf3234b3b0c094dade35d97b0dcf76c8ba1fa86",
+            "level": "located",
+            "packages": {
+              "playwright": {
+                "section": "devDependencies"
+              },
+              "three": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "099db7e4b988f744ba6879e37cd9a4780d90336f12457ae98e7fd5e501f226fc",
+            "url": "https://github.com/westkitty/tenfold-realm/blob/edf3234b3b0c094dade35d97b0dcf76c8ba1fa86/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "JavaScript",
+      "metadata_sha256": "ac525a9bac1547d2b082b89149a2498f1e5af06e63dfc6aec52a1b77cf0752b3",
+      "name": "tenfold-realm",
+      "pushed_at": "2026-12-07T05:44:57Z",
+      "topics": [],
+      "updated_at": "2026-12-07T02:56:37Z",
+      "url": "https://github.com/westkitty/tenfold-realm",
       "visibility": "public"
     },
     {
@@ -23070,7 +23291,7 @@
       "full_name": "westkitty/welcome_to_vibe_coding",
       "id": 1258993482,
       "inspection": {
-        "historical_commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -23149,27 +23370,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "aef6c300eb0feb7376a92738faa02ee7b065e77b",
+        "commit_sha": "08fe64bcda0dea61b56857573c483f3f721e8e22",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:38Z",
+        "inspected_at": "2026-12-08T00:33:52Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "aef6c300eb0feb7376a92738faa02ee7b065e77b",
+            "commit_sha": "08fe64bcda0dea61b56857573c483f3f721e8e22",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/aef6c300eb0feb7376a92738faa02ee7b065e77b/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/08fe64bcda0dea61b56857573c483f3f721e8e22/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "ae8d2cc30fb62c14c0616b6018fd9d4470b93d0281489171a66c1b65fbe163e8",
+      "metadata_sha256": "87326628c7ac5324efe8b11b09b31a9c8abc12db2d505a65705e5d6bcc8aee1d",
       "name": "westkitty",
-      "pushed_at": "2026-12-06T05:38:36Z",
+      "pushed_at": "2026-12-07T05:59:12Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -23186,7 +23407,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:47Z",
+        "inspected_at": "2026-12-08T00:34:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -23346,7 +23567,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:54Z",
+        "inspected_at": "2026-12-08T00:34:13Z",
         "sources": {},
         "state": "partial"
       },
