@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "f917ed56efd043acdaa343fade8355a7d8fbc8b3",
+        "commit_sha": "ba8b58c3f63b0c89264e19c351af73652e07bde8",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/f917ed56efd043acdaa343fade8355a7d8fbc8b3/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/ba8b58c3f63b0c89264e19c351af73652e07bde8/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -7652,15 +7652,15 @@
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "50d991dbbefe44b72965100efde8a71977190ea1",
-        "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
+        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "f8e51008f32b489509504789b865af23895b28f9c1d80ba690513653bf4d5e88",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/101e7a02f4a7584ea2a79bf77db22a075b95496e/package.json"
+        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -7673,15 +7673,15 @@
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "50d991dbbefe44b72965100efde8a71977190ea1",
-        "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
+        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "f8e51008f32b489509504789b865af23895b28f9c1d80ba690513653bf4d5e88",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/101e7a02f4a7584ea2a79bf77db22a075b95496e/package.json"
+        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -7694,15 +7694,15 @@
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "50d991dbbefe44b72965100efde8a71977190ea1",
-        "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
+        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "f8e51008f32b489509504789b865af23895b28f9c1d80ba690513653bf4d5e88",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/101e7a02f4a7584ea2a79bf77db22a075b95496e/package.json"
+        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7715,15 +7715,15 @@
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "50d991dbbefe44b72965100efde8a71977190ea1",
-        "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
+        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "f8e51008f32b489509504789b865af23895b28f9c1d80ba690513653bf4d5e88",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/101e7a02f4a7584ea2a79bf77db22a075b95496e/package.json"
+        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -7773,7 +7773,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "035bc4fa493cb0e715",
       "kind": "declared-package",
       "repository_id": 1490580195,
@@ -7874,27 +7874,154 @@
       },
       "statement": "Dependency manifest declares playwright",
       "token": "playwright"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "a1cb3da964c9bfaad2",
+      "kind": "declared-package",
+      "repository_id": 1490655274,
+      "source": {
+        "blob_sha": "5c94a36147f1ed047a86f65a62ff2f432b9b772d",
+        "commit_sha": "66085cf39a0a3f528a3a805d20034facc324272e",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "STARSILK-WOVEN-IN-ONE-PIECE",
+        "repository_id": 1490655274,
+        "sha256": "75f81551fd178fd496011054565ba4f2ff1cb7ea9e268455627212392e614f85",
+        "url": "https://github.com/westkitty/STARSILK-WOVEN-IN-ONE-PIECE/blob/66085cf39a0a3f528a3a805d20034facc324272e/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "78817a9fabc79f6ad6",
+      "kind": "declared-package",
+      "repository_id": 1490725716,
+      "source": {
+        "blob_sha": "df00e1311e30b955f6704a3c183646edf92e25b0",
+        "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+        "level": "located",
+        "mechanism": "declared-package playwright",
+        "path": "package.json",
+        "repository": "recurring-bosses",
+        "repository_id": 1490725716,
+        "sha256": "81479d2d65f60a7a98cfe11f2c62da74a065f5b92f38cc68113d7a12717ca093",
+        "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/package.json"
+      },
+      "statement": "Dependency manifest declares playwright",
+      "token": "playwright"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "db4126f0c5bf9cbfbd",
+      "kind": "declared-package",
+      "repository_id": 1490725716,
+      "source": {
+        "blob_sha": "df00e1311e30b955f6704a3c183646edf92e25b0",
+        "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "recurring-bosses",
+        "repository_id": 1490725716,
+        "sha256": "81479d2d65f60a7a98cfe11f2c62da74a065f5b92f38cc68113d7a12717ca093",
+        "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "661a10f3b926219606",
+      "kind": "declared-package",
+      "repository_id": 1490725716,
+      "source": {
+        "blob_sha": "df00e1311e30b955f6704a3c183646edf92e25b0",
+        "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+        "level": "located",
+        "mechanism": "declared-package typescript",
+        "path": "package.json",
+        "repository": "recurring-bosses",
+        "repository_id": 1490725716,
+        "sha256": "81479d2d65f60a7a98cfe11f2c62da74a065f5b92f38cc68113d7a12717ca093",
+        "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/package.json"
+      },
+      "statement": "Dependency manifest declares typescript",
+      "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "c4e33a68bbb69e945d",
+      "kind": "declared-package",
+      "repository_id": 1490725716,
+      "source": {
+        "blob_sha": "df00e1311e30b955f6704a3c183646edf92e25b0",
+        "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+        "level": "located",
+        "mechanism": "declared-package vite",
+        "path": "package.json",
+        "repository": "recurring-bosses",
+        "repository_id": 1490725716,
+        "sha256": "81479d2d65f60a7a98cfe11f2c62da74a065f5b92f38cc68113d7a12717ca093",
+        "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/package.json"
+      },
+      "statement": "Dependency manifest declares vite",
+      "token": "vite"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "6305fc31bc89c465c2",
+      "kind": "declared-package",
+      "repository_id": 1490725716,
+      "source": {
+        "blob_sha": "df00e1311e30b955f6704a3c183646edf92e25b0",
+        "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+        "level": "located",
+        "mechanism": "declared-package vitest",
+        "path": "package.json",
+        "repository": "recurring-bosses",
+        "repository_id": 1490725716,
+        "sha256": "81479d2d65f60a7a98cfe11f2c62da74a065f5b92f38cc68113d7a12717ca093",
+        "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/package.json"
+      },
+      "statement": "Dependency manifest declares vitest",
+      "token": "vitest"
     }
   ],
-  "content_sha256": "e9cc356bec4d1dcaf74c94799d9a4c47e1cc466868d9d2bc411203705353e53d",
+  "content_sha256": "23f744bcc14b739b7be5defa367ec37575a9993c040bcb58e889c0a8f05583c7",
   "delta": {
     "archived": [],
     "changed": [
       "Dex_Vox",
+      "DexCast",
       "DexDictate_MacOS",
+      "Infinite_Room",
+      "Migration",
+      "Planet_In_Bloom",
       "Repo_Dex",
+      "Staged",
+      "Starsilk-War-Across-the-All",
+      "STARSILK-WOVEN-IN-ONE-PIECE",
       "westkitty"
     ],
     "kind": "incremental",
     "new": [
-      "heavens_war",
-      "Infinite_Room",
-      "Migration",
-      "Planet_In_Bloom",
-      "Project-Template",
-      "Staged",
-      "Starsilk-War-Across-the-All",
-      "STARSILK-WOVEN-IN-ONE-PIECE"
+      "-LAST-BROADCAST-BEFORE-DAWN",
+      "recurring-bosses"
     ],
     "removed": [],
     "renamed": []
@@ -7906,13 +8033,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-10T01:33:19Z",
+  "generated_at": "2026-12-11T04:28:11Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 188,
-    "historical_cached_repositories": 176,
+    "cumulative_source_repositories": 190,
+    "historical_cached_repositories": 177,
     "inspected_repositories": 27,
-    "public_repositories": 247,
+    "public_repositories": 249,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -7982,14 +8109,8 @@
       "kind": "new",
       "message": "New public repositories",
       "repositories": [
-        "heavens_war",
-        "Infinite_Room",
-        "Migration",
-        "Planet_In_Bloom",
-        "Project-Template",
-        "Staged",
-        "Starsilk-War-Across-the-All",
-        "STARSILK-WOVEN-IN-ONE-PIECE"
+        "-LAST-BROADCAST-BEFORE-DAWN",
+        "recurring-bosses"
       ],
       "severity": "info"
     },
@@ -7998,8 +8119,15 @@
       "message": "Repository metadata or push state changed",
       "repositories": [
         "Dex_Vox",
+        "DexCast",
         "DexDictate_MacOS",
+        "Infinite_Room",
+        "Migration",
+        "Planet_In_Bloom",
         "Repo_Dex",
+        "Staged",
+        "Starsilk-War-Across-the-All",
+        "STARSILK-WOVEN-IN-ONE-PIECE",
         "westkitty"
       ],
       "severity": "info"
@@ -11241,30 +11369,6 @@
       "type": "shared-technology"
     },
     {
-      "a": 1490655274,
-      "b": 1490246933,
-      "evidence": [
-        {
-          "blob_sha": "4cc96a27b0c0ea82d2124dd4cff581181faeba12",
-          "commit_sha": "2f47ecd04b2fdf553ed50cabcac65de2df8a44c5",
-          "level": "described",
-          "mechanism": "explicit GitHub repository URL",
-          "path": "README.md",
-          "repository": "STARSILK-WOVEN-IN-ONE-PIECE",
-          "repository_id": 1490655274,
-          "sha256": "3dbe12d4c1f6aa1454d48ec3e8b50ee55e91212a4833060c410db6914df68d86",
-          "url": "https://github.com/westkitty/STARSILK-WOVEN-IN-ONE-PIECE/blob/2f47ecd04b2fdf553ed50cabcac65de2df8a44c5/README.md"
-        }
-      ],
-      "evidence_level": "described",
-      "explanation": "STARSILK-WOVEN-IN-ONE-PIECE README links to Project-Template. A documentation link does not establish a software dependency or approved integration.",
-      "freshness": "sampled-head",
-      "id": "5c8eef21c31044ae7d",
-      "mechanism": "explicit repository URL",
-      "status": "documented",
-      "type": "readme-reference"
-    },
-    {
       "a": 1356807285,
       "b": 1429136689,
       "evidence": [
@@ -14030,6 +14134,41 @@
       "default_branch": "main",
       "description": "",
       "fork": false,
+      "full_name": "westkitty/-LAST-BROADCAST-BEFORE-DAWN",
+      "id": 1490669699,
+      "inspection": {
+        "commit_sha": "6720645e84cfe6e472a6e61760a676a9441f263f",
+        "errors": [],
+        "inspected_at": "2026-12-11T04:27:58Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "f636745d57c579482e2bbe05b0997f41c947a0d3",
+            "commit_sha": "6720645e84cfe6e472a6e61760a676a9441f263f",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "d4f1f14d336cbaa58845987fa6bf679f1b2003433b9c6a3fca6b2947a3652b5d",
+            "url": "https://github.com/westkitty/-LAST-BROADCAST-BEFORE-DAWN/blob/6720645e84cfe6e472a6e61760a676a9441f263f/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "JavaScript",
+      "metadata_sha256": "ebcd83bbcfa5778cebeb4156a96fffc435399d6f9dc577fbab7da42205c1955a",
+      "name": "-LAST-BROADCAST-BEFORE-DAWN",
+      "pushed_at": "2026-12-10T07:20:51Z",
+      "topics": [],
+      "updated_at": "2026-12-10T03:23:30Z",
+      "url": "https://github.com/westkitty/-LAST-BROADCAST-BEFORE-DAWN",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
       "full_name": "westkitty/2d_Game_Factory",
       "id": 1345619777,
       "inspection": {
@@ -14529,7 +14668,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:07Z",
+        "inspected_at": "2026-12-11T04:28:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -15110,7 +15249,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:06Z",
+        "inspected_at": "2026-12-11T04:28:03Z",
         "sources": {},
         "state": "partial"
       },
@@ -15193,7 +15332,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:11Z",
+        "inspected_at": "2026-12-11T04:28:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -15332,7 +15471,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:09Z",
+        "inspected_at": "2026-12-11T04:28:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -15392,7 +15531,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:18Z",
+        "inspected_at": "2026-12-11T04:28:11Z",
         "sources": {},
         "state": "partial"
       },
@@ -15869,7 +16008,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:02Z",
+        "inspected_at": "2026-12-11T04:28:01Z",
         "sources": {},
         "state": "partial"
       },
@@ -15891,7 +16030,7 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -16384,7 +16523,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:04Z",
+        "inspected_at": "2026-12-11T04:28:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -16546,36 +16685,36 @@
       "full_name": "westkitty/Dex_Vox",
       "id": 1486795319,
       "inspection": {
-        "commit_sha": "d50288f9379bdbe317d52c45b8c680429bd83cf5",
+        "commit_sha": "ff5453cfb7135d58e194273286f0028be3a5b365",
         "errors": [],
-        "inspected_at": "2026-12-10T01:32:45Z",
+        "inspected_at": "2026-12-11T04:27:52Z",
         "sources": {
           "README.md": {
             "blob_sha": "f4ec3665601a8db59a0277e0f1217cbc52b73c6c",
-            "commit_sha": "d50288f9379bdbe317d52c45b8c680429bd83cf5",
+            "commit_sha": "ff5453cfb7135d58e194273286f0028be3a5b365",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "b1e59e422899006bd503068fa1092370922a7a48de6ba3b3d69760ed1e725b88",
-            "url": "https://github.com/westkitty/Dex_Vox/blob/d50288f9379bdbe317d52c45b8c680429bd83cf5/README.md"
+            "url": "https://github.com/westkitty/Dex_Vox/blob/ff5453cfb7135d58e194273286f0028be3a5b365/README.md"
           },
           "pyproject.toml": {
             "blob_sha": "ed491d01b75e5855c7e803d34aba44e3e74d1b3a",
-            "commit_sha": "d50288f9379bdbe317d52c45b8c680429bd83cf5",
+            "commit_sha": "ff5453cfb7135d58e194273286f0028be3a5b365",
             "level": "located",
             "path": "pyproject.toml",
             "sha256": "0df84f73b33fc76cec8f38bd72e08b8ace53a75613bea1bcd582f4db46e05373",
             "source_kind": "manifest-present",
-            "url": "https://github.com/westkitty/Dex_Vox/blob/d50288f9379bdbe317d52c45b8c680429bd83cf5/pyproject.toml"
+            "url": "https://github.com/westkitty/Dex_Vox/blob/ff5453cfb7135d58e194273286f0028be3a5b365/pyproject.toml"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "81d1c9aa808f77c03d7f944595b77253ce1fd6875df944188d9f2a62128799f0",
+      "metadata_sha256": "d1a1086d3b3e286762a2618e3c9dddb8e25d047bb44ac5fa2bd3555f01036af2",
       "name": "Dex_Vox",
-      "pushed_at": "2026-12-10T00:03:56Z",
+      "pushed_at": "2026-12-11T02:03:45Z",
       "topics": [],
       "updated_at": "2026-12-07T09:07:33Z",
       "url": "https://github.com/westkitty/Dex_Vox",
@@ -16665,9 +16804,8 @@
       "id": 1281658135,
       "inspection": {
         "commit_sha": "1fdd25692c02ba6074fdca9551edb39c44df57e2",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-12-06T19:20:39Z",
+        "inspected_at": "2026-12-11T04:27:52Z",
         "sources": {
           "README.md": {
             "blob_sha": "1814d973a6a0d5a5f5d823c3e9a78e258b53113e",
@@ -16680,12 +16818,12 @@
             "url": "https://github.com/westkitty/DexCast/blob/1fdd25692c02ba6074fdca9551edb39c44df57e2/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "22018bce2e7a09d773f4ee5fdd03e4e8317961f0307b53c767523a9ead0ad51a",
+      "metadata_sha256": "667919abc9399efc1d6521eb9c0d0a9a9879c1bac040509f3f74b4c5f90bad93",
       "name": "DexCast",
-      "pushed_at": "2026-12-06T04:51:20Z",
+      "pushed_at": "2026-12-11T03:58:51Z",
       "topics": [],
       "updated_at": "2026-09-28T03:51:30Z",
       "url": "https://github.com/westkitty/DexCast",
@@ -16833,7 +16971,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:01Z",
+        "inspected_at": "2026-12-11T04:28:00Z",
         "sources": {},
         "state": "partial"
       },
@@ -16897,9 +17035,9 @@
         "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "25041a08b6fc6c6f8c861df281548a179834aebd147e37692701f578733c5c1d",
+      "metadata_sha256": "5bd82cd910fa31e4d940dc1d8eb96ee1ac3391064d39e59573e5dc4acd997863",
       "name": "DexDictate_MacOS",
-      "pushed_at": "2026-12-09T20:07:47Z",
+      "pushed_at": "2026-12-10T01:59:43Z",
       "topics": [
         "accessibility",
         "automation",
@@ -17634,7 +17772,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:16Z",
+        "inspected_at": "2026-12-11T04:28:09Z",
         "sources": {},
         "state": "partial"
       },
@@ -17927,7 +18065,7 @@
       "full_name": "westkitty/Drakken_Field_Guide_to_Anatomy",
       "id": 1321255891,
       "inspection": {
-        "historical_commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "",
@@ -18766,7 +18904,7 @@
       "full_name": "westkitty/Friday_Birthday",
       "id": 1342335202,
       "inspection": {
-        "historical_commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -19184,6 +19322,7 @@
       "id": 1490580195,
       "inspection": {
         "commit_sha": "457cdef68870b5d79edeb94c59570fa2e80a83e9",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-10T01:32:57Z",
         "sources": {
@@ -19211,7 +19350,7 @@
             "url": "https://github.com/westkitty/heavens_war/blob/457cdef68870b5d79edeb94c59570fa2e80a83e9/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "4e57f3435fe5aafc212ce0d5b2c65c46baa5ef181ad009ff2ba21c714a31ee19",
@@ -19394,11 +19533,8 @@
       "full_name": "westkitty/Heroes_Tactics_AIStudio",
       "id": 1350329513,
       "inspection": {
-        "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
-        "errors": [],
-        "inspected_at": "2026-12-10T01:33:19Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
+        "state": "not-selected"
       },
       "language": "Kotlin",
       "metadata_sha256": "55ffb55de7cd286cadcb62a844efb6647840a150259d9fc4e020a9cea0f5af1f",
@@ -19908,12 +20044,12 @@
         },
         "state": "inspected"
       },
-      "language": "Python",
-      "metadata_sha256": "34b3bc7dca53574951f5c834d83e9fcec24ce61b1f4f87dab5b246f2b57fb845",
+      "language": "JavaScript",
+      "metadata_sha256": "7aae67ea2f840b914be5c98c4e754c457eac5ef309bc762511aeb7402983f065",
       "name": "Infinite_Room",
       "pushed_at": "2026-12-10T00:49:40Z",
       "topics": [],
-      "updated_at": "2026-12-09T18:34:40Z",
+      "updated_at": "2026-12-10T01:49:45Z",
       "url": "https://github.com/westkitty/Infinite_Room",
       "visibility": "public"
     },
@@ -20307,12 +20443,12 @@
         },
         "state": "inspected"
       },
-      "language": "Python",
-      "metadata_sha256": "fb67c86146ee94b49b6d820d8f78757f9c3a01df22938bdc14e91806a67a7d0d",
+      "language": "JavaScript",
+      "metadata_sha256": "1790ccaf14f65620f1a6897de8809c586f4d2e4aefdbf203a4f674cff1a15e8a",
       "name": "Migration",
       "pushed_at": "2026-12-10T01:13:03Z",
       "topics": [],
-      "updated_at": "2026-12-10T01:07:29Z",
+      "updated_at": "2026-12-10T02:13:06Z",
       "url": "https://github.com/westkitty/Migration",
       "visibility": "public"
     },
@@ -20444,7 +20580,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:13Z",
+        "inspected_at": "2026-12-11T04:28:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -21254,12 +21390,12 @@
         },
         "state": "inspected"
       },
-      "language": "Python",
-      "metadata_sha256": "68b6042b2bcd062950a1e633de481a342b81e84f37cc659c0b33a6fe50c61c28",
+      "language": "JavaScript",
+      "metadata_sha256": "635d3477c4e4d2badfa2b60a6b4117b68f2630ae94ffb37375a379dc44a8d88a",
       "name": "Planet_In_Bloom",
       "pushed_at": "2026-12-10T01:10:40Z",
       "topics": [],
-      "updated_at": "2026-12-10T01:04:54Z",
+      "updated_at": "2026-12-10T02:10:44Z",
       "url": "https://github.com/westkitty/Planet_In_Bloom",
       "visibility": "public"
     },
@@ -21440,6 +21576,7 @@
       "id": 1490246933,
       "inspection": {
         "commit_sha": "6e7de46eec22f1f6c0aa5ff35aa2450a127e765d",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-10T01:32:59Z",
         "sources": {
@@ -21456,7 +21593,7 @@
             "url": "https://github.com/westkitty/Project-Template/blob/6e7de46eec22f1f6c0aa5ff35aa2450a127e765d/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Python",
       "metadata_sha256": "06140b3db3f96f2e993b70cd67eabbdfe24ef060f6a831d7d35c53f03a1a1e9a",
@@ -21485,7 +21622,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:00Z",
+        "inspected_at": "2026-12-11T04:27:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -21658,6 +21795,66 @@
       "default_branch": "main",
       "description": "",
       "fork": false,
+      "full_name": "westkitty/recurring-bosses",
+      "id": 1490725716,
+      "inspection": {
+        "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+        "errors": [],
+        "inspected_at": "2026-12-11T04:27:59Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "fb1191f250f3fae44b85a1458b260a53405447e8",
+            "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "56c86f9057e7fb0ce854df4866d11f6b23d2dc6be203c5814bde6d7c832497a4",
+            "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/README.md"
+          },
+          "package.json": {
+            "blob_sha": "df00e1311e30b955f6704a3c183646edf92e25b0",
+            "commit_sha": "6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b",
+            "level": "located",
+            "packages": {
+              "playwright": {
+                "section": "devDependencies"
+              },
+              "three": {
+                "section": "dependencies"
+              },
+              "typescript": {
+                "section": "devDependencies"
+              },
+              "vite": {
+                "section": "devDependencies"
+              },
+              "vitest": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "81479d2d65f60a7a98cfe11f2c62da74a065f5b92f38cc68113d7a12717ca093",
+            "url": "https://github.com/westkitty/recurring-bosses/blob/6fcbb6e627d9990e071f6df36ef9e25ef6c88b1b/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "TypeScript",
+      "metadata_sha256": "5d55a0f349d7da0a074762a612b076ebc7e24bb3b3c8d7337f7dc522767a459d",
+      "name": "recurring-bosses",
+      "pushed_at": "2026-12-10T05:52:45Z",
+      "topics": [],
+      "updated_at": "2026-12-10T06:05:43Z",
+      "url": "https://github.com/westkitty/recurring-bosses",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
       "full_name": "westkitty/Relay_Link",
       "id": 1263622243,
       "inspection": {
@@ -21706,13 +21903,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "f917ed56efd043acdaa343fade8355a7d8fbc8b3",
+        "commit_sha": "ba8b58c3f63b0c89264e19c351af73652e07bde8",
         "errors": [],
-        "inspected_at": "2026-12-10T01:32:49Z",
+        "inspected_at": "2026-12-11T04:27:56Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "f917ed56efd043acdaa343fade8355a7d8fbc8b3",
+            "commit_sha": "ba8b58c3f63b0c89264e19c351af73652e07bde8",
             "formats": {
               "json": [
                 "export"
@@ -21722,15 +21919,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/f917ed56efd043acdaa343fade8355a7d8fbc8b3/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/ba8b58c3f63b0c89264e19c351af73652e07bde8/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "c85fd72626e577c9184b08eca348c5ba0c37a5138d64cdf6742af39d777ff35e",
+      "metadata_sha256": "eecf48c2f381aac2349be19859f7a9374a3ed3a484551011d32c246ca3262551",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-08T22:27:32Z",
+      "pushed_at": "2026-12-10T01:33:21Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -22359,7 +22556,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:10Z",
+        "inspected_at": "2026-12-11T04:28:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -22415,12 +22612,12 @@
         },
         "state": "inspected"
       },
-      "language": "Python",
-      "metadata_sha256": "412da3f14a10c44b1d9f6df7c8c8efbc40c0b6632b9e55fd1a48f85d25d4feb8",
+      "language": "JavaScript",
+      "metadata_sha256": "c088afa911211a58fb038e3f07c0afd9281657d98a8c6117fbb3e228cde503b8",
       "name": "Staged",
       "pushed_at": "2026-12-10T00:44:54Z",
       "topics": [],
-      "updated_at": "2026-12-09T20:29:42Z",
+      "updated_at": "2026-12-10T01:44:58Z",
       "url": "https://github.com/westkitty/Staged",
       "visibility": "public"
     },
@@ -22631,23 +22828,23 @@
       "full_name": "westkitty/Starsilk-War-Across-the-All",
       "id": 1490207499,
       "inspection": {
-        "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
         "errors": [],
-        "inspected_at": "2026-12-10T01:32:51Z",
+        "inspected_at": "2026-12-11T04:27:53Z",
         "sources": {
           "README.md": {
-            "blob_sha": "6521526aada90fd30539a18e5fc89d8d96a8cd85",
-            "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+            "blob_sha": "998ebb55d4cbe8ff7c64f5642c8712dc7defb511",
+            "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
-            "sha256": "1c4f59b6e4449da4adce3d093d4757ca0fb7102d8bbab4ca4287668ca8a00d7b",
-            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/101e7a02f4a7584ea2a79bf77db22a075b95496e/README.md"
+            "sha256": "eff1b7d9f275fb060daf2ab9f74318564bb83a4c49e38a126752ba3462938723",
+            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/README.md"
           },
           "package.json": {
-            "blob_sha": "50d991dbbefe44b72965100efde8a71977190ea1",
-            "commit_sha": "101e7a02f4a7584ea2a79bf77db22a075b95496e",
+            "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
+            "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
             "level": "located",
             "packages": {
               "three": {
@@ -22664,16 +22861,16 @@
               }
             },
             "path": "package.json",
-            "sha256": "f8e51008f32b489509504789b865af23895b28f9c1d80ba690513653bf4d5e88",
-            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/101e7a02f4a7584ea2a79bf77db22a075b95496e/package.json"
+            "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
+            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
           }
         },
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "6038aecc16f6f314fecf103d35a0c6d3ac7bd9ce274c2a44209f8177be48377d",
+      "metadata_sha256": "82c67559d0b631512630f65f3e70bafbcff487ad69e6bbc208d7803f2059ca07",
       "name": "Starsilk-War-Across-the-All",
-      "pushed_at": "2026-12-10T01:25:05Z",
+      "pushed_at": "2026-12-10T05:23:28Z",
       "topics": [],
       "updated_at": "2026-12-09T22:08:28Z",
       "url": "https://github.com/westkitty/Starsilk-War-Across-the-All",
@@ -22688,31 +22885,44 @@
       "full_name": "westkitty/STARSILK-WOVEN-IN-ONE-PIECE",
       "id": 1490655274,
       "inspection": {
-        "commit_sha": "2f47ecd04b2fdf553ed50cabcac65de2df8a44c5",
+        "commit_sha": "66085cf39a0a3f528a3a805d20034facc324272e",
         "errors": [],
-        "inspected_at": "2026-12-10T01:32:50Z",
+        "inspected_at": "2026-12-11T04:27:54Z",
         "sources": {
           "README.md": {
-            "blob_sha": "4cc96a27b0c0ea82d2124dd4cff581181faeba12",
-            "commit_sha": "2f47ecd04b2fdf553ed50cabcac65de2df8a44c5",
+            "blob_sha": "799eaecfa3a713fcd404855183d0ed2433c38dc2",
+            "commit_sha": "66085cf39a0a3f528a3a805d20034facc324272e",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [
-              "Project-Template"
+              "STARSILK-WOVEN-IN-ONE-PIECE"
             ],
-            "sha256": "3dbe12d4c1f6aa1454d48ec3e8b50ee55e91212a4833060c410db6914df68d86",
-            "url": "https://github.com/westkitty/STARSILK-WOVEN-IN-ONE-PIECE/blob/2f47ecd04b2fdf553ed50cabcac65de2df8a44c5/README.md"
+            "sha256": "250b5c99ec28f9212eecaaefe2e8d96a591175527f1f93edcc8dc82da7bf2424",
+            "url": "https://github.com/westkitty/STARSILK-WOVEN-IN-ONE-PIECE/blob/66085cf39a0a3f528a3a805d20034facc324272e/README.md"
+          },
+          "package.json": {
+            "blob_sha": "5c94a36147f1ed047a86f65a62ff2f432b9b772d",
+            "commit_sha": "66085cf39a0a3f528a3a805d20034facc324272e",
+            "level": "located",
+            "packages": {
+              "three": {
+                "section": "dependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "75f81551fd178fd496011054565ba4f2ff1cb7ea9e268455627212392e614f85",
+            "url": "https://github.com/westkitty/STARSILK-WOVEN-IN-ONE-PIECE/blob/66085cf39a0a3f528a3a805d20034facc324272e/package.json"
           }
         },
         "state": "inspected"
       },
-      "language": "Python",
-      "metadata_sha256": "f0a7a30826f714e16428191ff9c841a544c8d51ecf51e56f0202087733f2128c",
+      "language": "JavaScript",
+      "metadata_sha256": "9d4dd8e99d01b411c0fe8651081ed9c14652fb9cb99dbbe3591ee54e93c1c755",
       "name": "STARSILK-WOVEN-IN-ONE-PIECE",
-      "pushed_at": "2026-12-10T01:32:06Z",
+      "pushed_at": "2026-12-10T04:24:45Z",
       "topics": [],
-      "updated_at": "2026-12-10T01:32:10Z",
+      "updated_at": "2026-12-10T03:22:19Z",
       "url": "https://github.com/westkitty/STARSILK-WOVEN-IN-ONE-PIECE",
       "visibility": "public"
     },
@@ -23928,7 +24138,7 @@
       "full_name": "westkitty/welcome_to_vibe_coding",
       "id": 1258993482,
       "inspection": {
-        "historical_commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -24007,27 +24217,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "6011eba3c5f627fc582c651d4168b14829fc9d11",
+        "commit_sha": "2d26913a1dad43b7b5977dc85f22569d2ddaa56c",
         "errors": [],
-        "inspected_at": "2026-12-10T01:32:48Z",
+        "inspected_at": "2026-12-11T04:27:55Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "6011eba3c5f627fc582c651d4168b14829fc9d11",
+            "commit_sha": "2d26913a1dad43b7b5977dc85f22569d2ddaa56c",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/6011eba3c5f627fc582c651d4168b14829fc9d11/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/2d26913a1dad43b7b5977dc85f22569d2ddaa56c/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "d9927c22d63f8584dcea657fb0ee2df4335eba4b2a7455d3a8e2ae199adb8a86",
+      "metadata_sha256": "b2c261561d2744f7652af412bbbaaa4dce915f0a0dbdba7f55389b1cd7a166a4",
       "name": "westkitty",
-      "pushed_at": "2026-12-09T09:25:00Z",
+      "pushed_at": "2026-12-10T02:18:50Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -24044,7 +24254,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:05Z",
+        "inspected_at": "2026-12-11T04:28:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -24204,7 +24414,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-10T01:33:14Z",
+        "inspected_at": "2026-12-11T04:28:08Z",
         "sources": {},
         "state": "partial"
       },
