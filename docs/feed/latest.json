@@ -1704,20 +1704,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "7e734a27d8b3aebece",
       "kind": "declared-package",
       "repository_id": 1333328042,
       "source": {
-        "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+        "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "level": "located",
         "mechanism": "declared-package @vitejs/plugin-react",
         "path": "package.json",
         "repository": "3js-VFX-platform",
         "repository_id": 1333328042,
-        "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-        "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+        "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
       },
       "statement": "Dependency manifest declares @vitejs/plugin-react",
       "token": "@vitejs/plugin-react"
@@ -1725,20 +1725,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "939cc1f49d14e0e2ba",
       "kind": "declared-package",
       "repository_id": 1333328042,
       "source": {
-        "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+        "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "level": "located",
         "mechanism": "declared-package playwright",
         "path": "package.json",
         "repository": "3js-VFX-platform",
         "repository_id": 1333328042,
-        "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-        "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+        "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
       },
       "statement": "Dependency manifest declares playwright",
       "token": "playwright"
@@ -1746,20 +1746,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "8df71c43fce8340e47",
       "kind": "declared-package",
       "repository_id": 1333328042,
       "source": {
-        "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+        "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "level": "located",
         "mechanism": "declared-package react",
         "path": "package.json",
         "repository": "3js-VFX-platform",
         "repository_id": 1333328042,
-        "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-        "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+        "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
       },
       "statement": "Dependency manifest declares react",
       "token": "react"
@@ -1767,20 +1767,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "0516bd8df312f36b41",
       "kind": "declared-package",
       "repository_id": 1333328042,
       "source": {
-        "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+        "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "3js-VFX-platform",
         "repository_id": 1333328042,
-        "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-        "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+        "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -1788,20 +1788,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "736fe4b33fbfdb6b18",
       "kind": "declared-package",
       "repository_id": 1333328042,
       "source": {
-        "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+        "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "3js-VFX-platform",
         "repository_id": 1333328042,
-        "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-        "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+        "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -1809,20 +1809,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "09abf547404438b01b",
       "kind": "declared-package",
       "repository_id": 1333328042,
       "source": {
-        "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+        "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "3js-VFX-platform",
         "repository_id": 1333328042,
-        "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-        "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+        "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+        "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -2256,14 +2256,14 @@
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+        "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -2277,14 +2277,14 @@
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+        "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -2298,14 +2298,14 @@
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+        "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -2319,14 +2319,14 @@
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-        "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+        "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/package.json"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -2340,14 +2340,14 @@
       "repository_id": 1340180608,
       "source": {
         "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
-        "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+        "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
         "level": "described",
         "mechanism": "described-import svg",
         "path": "README.md",
         "repository": "museum-of-me-vnext",
         "repository_id": 1340180608,
         "sha256": "4754c6d532698b4cdcdffe68c1871332d9db6a87f8ac6b97d2dd3c8207ebe154",
-        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/README.md"
+        "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/README.md"
       },
       "statement": "README describes import of svg",
       "token": "svg"
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "a9f677536744800d0a447b3dd4c37956ec1139c2",
+        "commit_sha": "2d62a73c20a7e69e54fa8326b0c9606bad11f58f",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/a9f677536744800d0a447b3dd4c37956ec1139c2/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/2d62a73c20a7e69e54fa8326b0c9606bad11f58f/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -6729,14 +6729,14 @@
       "repository_id": 1458515600,
       "source": {
         "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "level": "located",
         "mechanism": "declared-package fflate",
         "path": "package.json",
         "repository": "Dex_Sculpt",
         "repository_id": 1458515600,
         "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-        "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+        "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
       },
       "statement": "Dependency manifest declares fflate",
       "token": "fflate"
@@ -6750,14 +6750,14 @@
       "repository_id": 1458515600,
       "source": {
         "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Dex_Sculpt",
         "repository_id": 1458515600,
         "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-        "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+        "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -6771,14 +6771,14 @@
       "repository_id": 1458515600,
       "source": {
         "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Dex_Sculpt",
         "repository_id": 1458515600,
         "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-        "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+        "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -6792,14 +6792,14 @@
       "repository_id": 1458515600,
       "source": {
         "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Dex_Sculpt",
         "repository_id": 1458515600,
         "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-        "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+        "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -6813,14 +6813,14 @@
       "repository_id": 1458515600,
       "source": {
         "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "Dex_Sculpt",
         "repository_id": 1458515600,
         "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-        "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+        "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -6834,14 +6834,14 @@
       "repository_id": 1458515600,
       "source": {
         "blob_sha": "ab1a987333eb2e4824af8c92ea60bd8f8776224e",
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "level": "described",
         "mechanism": "described-export glb",
         "path": "README.md",
         "repository": "Dex_Sculpt",
         "repository_id": 1458515600,
         "sha256": "1e6057846c9139e6876cb862ee97a469a9687255b958556870f7229500f1b56e",
-        "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/README.md"
+        "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/README.md"
       },
       "statement": "README describes export of glb",
       "token": "glb"
@@ -7647,20 +7647,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "e096d03b725cacb25d",
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
-        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
+        "blob_sha": "b7aae404d17b5d457713e481ff7119f4900072d9",
+        "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
         "level": "located",
         "mechanism": "declared-package three",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
+        "sha256": "ce9cf257e4fe342e1ced07386d26f8a2eda4d66bcddd569e057c63a8f9390df5",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/162ac9671b3881e29f3f810a3e09e98cca7cb6db/package.json"
       },
       "statement": "Dependency manifest declares three",
       "token": "three"
@@ -7668,20 +7668,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "1c997ca4f3304ed937",
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
-        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
+        "blob_sha": "b7aae404d17b5d457713e481ff7119f4900072d9",
+        "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
         "level": "located",
         "mechanism": "declared-package typescript",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
+        "sha256": "ce9cf257e4fe342e1ced07386d26f8a2eda4d66bcddd569e057c63a8f9390df5",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/162ac9671b3881e29f3f810a3e09e98cca7cb6db/package.json"
       },
       "statement": "Dependency manifest declares typescript",
       "token": "typescript"
@@ -7689,20 +7689,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "697fd7aee72029bfae",
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
-        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
+        "blob_sha": "b7aae404d17b5d457713e481ff7119f4900072d9",
+        "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
         "level": "located",
         "mechanism": "declared-package vite",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
+        "sha256": "ce9cf257e4fe342e1ced07386d26f8a2eda4d66bcddd569e057c63a8f9390df5",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/162ac9671b3881e29f3f810a3e09e98cca7cb6db/package.json"
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
@@ -7710,20 +7710,20 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "279f1bc170ef8d8db9",
       "kind": "declared-package",
       "repository_id": 1490207499,
       "source": {
-        "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
-        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
+        "blob_sha": "b7aae404d17b5d457713e481ff7119f4900072d9",
+        "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
         "level": "located",
         "mechanism": "declared-package vitest",
         "path": "package.json",
         "repository": "Starsilk-War-Across-the-All",
         "repository_id": 1490207499,
-        "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
-        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
+        "sha256": "ce9cf257e4fe342e1ced07386d26f8a2eda4d66bcddd569e057c63a8f9390df5",
+        "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/162ac9671b3881e29f3f810a3e09e98cca7cb6db/package.json"
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
@@ -8000,18 +8000,47 @@
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "7a30a0c9141c6f8644",
+      "kind": "declared-package",
+      "repository_id": 1497069238,
+      "source": {
+        "blob_sha": "93dac4a95b10c656038cc45a57bbef2ec351dcc0",
+        "commit_sha": "3628b611ce34ced5b65092338779e46622135c76",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "drakken_zoo",
+        "repository_id": 1497069238,
+        "sha256": "bf406123c381ff332791c71a5ac48c3739144c4db5cf3e37bd7a9d955ba70f91",
+        "url": "https://github.com/westkitty/drakken_zoo/blob/3628b611ce34ced5b65092338779e46622135c76/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
     }
   ],
-  "content_sha256": "f669dbc3c4d83f00d25fb18ee721fe3417e71fead8626d28979c2f7b3299a3e7",
+  "content_sha256": "37cd2fdbf43b3cc94b9a63ecdb0a46e3efd9a7c6ddc4bd6637880f1d10090c26",
   "delta": {
     "archived": [],
     "changed": [
+      "3js-VFX-platform",
       "Dex_Sculpt",
+      "DexCast",
       "museum-of-me-vnext",
-      "Repo_Dex"
+      "Repo_Dex",
+      "Starsilk-War-Across-the-All",
+      "westkitty"
     ],
     "kind": "incremental",
-    "new": [],
+    "new": [
+      "drakken_zoo",
+      "Greyson_Tomagatchi",
+      "sunbreaker"
+    ],
     "removed": [],
     "renamed": []
   },
@@ -8022,13 +8051,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-14T02:31:41Z",
+  "generated_at": "2026-12-15T08:43:51Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 190,
-    "historical_cached_repositories": 187,
-    "inspected_repositories": 22,
-    "public_repositories": 249,
+    "cumulative_source_repositories": 193,
+    "historical_cached_repositories": 183,
+    "inspected_repositories": 27,
+    "public_repositories": 252,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -8059,24 +8088,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "DexDictate_ChromeOS"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "DexDraw_Redux"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "Game_Art_Director"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "gsun_ai"
       },
       {
@@ -8101,18 +8112,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "OffGrid"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "Project_Forge"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "Sprite_Foundry"
       }
     ]
@@ -8125,12 +8124,26 @@
   ],
   "observations": [
     {
+      "kind": "new",
+      "message": "New public repositories",
+      "repositories": [
+        "drakken_zoo",
+        "Greyson_Tomagatchi",
+        "sunbreaker"
+      ],
+      "severity": "info"
+    },
+    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
+        "3js-VFX-platform",
         "Dex_Sculpt",
+        "DexCast",
         "museum-of-me-vnext",
-        "Repo_Dex"
+        "Repo_Dex",
+        "Starsilk-War-Across-the-All",
+        "westkitty"
       ],
       "severity": "info"
     }
@@ -9657,14 +9670,14 @@
         },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package vitest",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         }
       ],
       "evidence_level": "located",
@@ -9960,15 +9973,15 @@
       "b": 1467237802,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package three",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "0292b120b1be8ee9895cdf18a6b82d0673c09c3b",
@@ -10334,15 +10347,15 @@
       "b": 1477380430,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package three",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "31623d83b73e0e756a8071001fa28b3e695ded85",
@@ -10404,15 +10417,15 @@
       "b": 1411116658,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "db5286600a5eedf5162ee6d25599f89eae93adae",
@@ -10803,14 +10816,14 @@
       "evidence": [
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package fflate",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         },
         {
           "blob_sha": "f0b476ab223c80f85bcdb91c66be41fe9a6f479a",
@@ -10872,15 +10885,15 @@
       "b": 1359522603,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "95e360dccc37e7a773080d5a9b215bb41815c87f",
@@ -10908,14 +10921,14 @@
       "evidence": [
         {
           "blob_sha": "ab1a987333eb2e4824af8c92ea60bd8f8776224e",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "described",
           "mechanism": "explicit GitHub repository URL",
           "path": "README.md",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "1e6057846c9139e6876cb862ee97a469a9687255b958556870f7229500f1b56e",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/README.md"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/README.md"
         }
       ],
       "evidence_level": "described",
@@ -11001,15 +11014,15 @@
       "b": 1453618290,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package three",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "eac49a50839238b9ec3a7d94864cbdf103111e60",
@@ -11153,14 +11166,14 @@
         },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package vitest",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         }
       ],
       "evidence_level": "located",
@@ -11177,14 +11190,14 @@
       "evidence": [
         {
           "blob_sha": "ab1a987333eb2e4824af8c92ea60bd8f8776224e",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "described",
           "mechanism": "explicit GitHub repository URL",
           "path": "README.md",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "1e6057846c9139e6876cb862ee97a469a9687255b958556870f7229500f1b56e",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/README.md"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/README.md"
         }
       ],
       "evidence_level": "described",
@@ -11410,15 +11423,15 @@
       "b": 1359549512,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "61605cc40a25d663d3be0301a21efc576fd276fb",
@@ -11725,15 +11738,15 @@
       "b": 1301342142,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "9495adecc78966ee2cac221ee4a1f8159aca141b",
@@ -11787,6 +11800,41 @@
       "freshness": "historical",
       "id": "8b31613b57e14b05a3",
       "mechanism": "TypeScript",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1356807285,
+      "b": 1497069238,
+      "evidence": [
+        {
+          "blob_sha": "bb66366918e1035201864d35f453a0c8b035a34b",
+          "commit_sha": "a2ca2a7b915c9bd8d32a1409aebaf04414ea4475",
+          "level": "located",
+          "mechanism": "package three",
+          "path": "package.json",
+          "repository": "3.8flashtest",
+          "repository_id": 1356807285,
+          "sha256": "a64907b838289d4ce4e526947d82fbeee108fa951c9549a8b4a251a6de733131",
+          "url": "https://github.com/westkitty/3.8flashtest/blob/a2ca2a7b915c9bd8d32a1409aebaf04414ea4475/package.json"
+        },
+        {
+          "blob_sha": "93dac4a95b10c656038cc45a57bbef2ec351dcc0",
+          "commit_sha": "3628b611ce34ced5b65092338779e46622135c76",
+          "level": "located",
+          "mechanism": "package three",
+          "path": "package.json",
+          "repository": "drakken_zoo",
+          "repository_id": 1497069238,
+          "sha256": "bf406123c381ff332791c71a5ac48c3739144c4db5cf3e37bd7a9d955ba70f91",
+          "url": "https://github.com/westkitty/drakken_zoo/blob/3628b611ce34ced5b65092338779e46622135c76/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare three. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "8c7ec43cebb33c9ff2",
+      "mechanism": "Three.js",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -11912,14 +11960,14 @@
         },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package vitest",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         }
       ],
       "evidence_level": "located",
@@ -12141,6 +12189,30 @@
       "type": "shared-technology"
     },
     {
+      "a": 1497104904,
+      "b": 1490246933,
+      "evidence": [
+        {
+          "blob_sha": "8f3b0aaa7dc91267746996b3e6947e7f2b59e92c",
+          "commit_sha": "9672621fe70d833505dbdda322a8bf47eb82d75a",
+          "level": "described",
+          "mechanism": "explicit GitHub repository URL",
+          "path": "README.md",
+          "repository": "Greyson_Tomagatchi",
+          "repository_id": 1497104904,
+          "sha256": "e8e020891edffbca62feb1166013df3c045de7133399e2e46d4801f20e3948c9",
+          "url": "https://github.com/westkitty/Greyson_Tomagatchi/blob/9672621fe70d833505dbdda322a8bf47eb82d75a/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "explanation": "Greyson_Tomagatchi README links to Project-Template. A documentation link does not establish a software dependency or approved integration.",
+      "freshness": "sampled-head",
+      "id": "ab51f1e8f6af73f515",
+      "mechanism": "explicit repository URL",
+      "status": "documented",
+      "type": "readme-reference"
+    },
+    {
       "a": 1345619777,
       "b": 1367714746,
       "evidence": [
@@ -12192,14 +12264,14 @@
         },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package three",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         }
       ],
       "evidence_level": "located",
@@ -12507,14 +12579,14 @@
         },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package vite",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         }
       ],
       "evidence_level": "located",
@@ -12729,15 +12801,15 @@
       "b": 1305269701,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "d164d1bae56ebee904c2bbc7f12397595f24c931",
@@ -12834,15 +12906,15 @@
       "b": 1467237802,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "0292b120b1be8ee9895cdf18a6b82d0673c09c3b",
@@ -12894,14 +12966,14 @@
       "evidence": [
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package fflate",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         },
         {
           "blob_sha": "eeb4b54286ddb812ad43820cc468ba7cf019d511",
@@ -13197,15 +13269,15 @@
       "b": 1359919659,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "5766e47f7d8d94f2b8560abd490f44aff5b45893",
@@ -13243,15 +13315,15 @@
           "url": "https://github.com/westkitty/3.8flashtest/blob/a2ca2a7b915c9bd8d32a1409aebaf04414ea4475/package.json"
         },
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package three",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         }
       ],
       "evidence_level": "located",
@@ -13314,14 +13386,14 @@
         },
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package vitest",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         }
       ],
       "evidence_level": "located",
@@ -13373,14 +13445,14 @@
       "evidence": [
         {
           "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "located",
           "mechanism": "package fflate",
           "path": "package.json",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
         },
         {
           "blob_sha": "968bda7d0885c53ea2bd8b42ff5c308dd6bb4a36",
@@ -13677,14 +13749,14 @@
       "evidence": [
         {
           "blob_sha": "ab1a987333eb2e4824af8c92ea60bd8f8776224e",
-          "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+          "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
           "level": "described",
           "mechanism": "explicit GitHub repository URL",
           "path": "README.md",
           "repository": "Dex_Sculpt",
           "repository_id": 1458515600,
           "sha256": "1e6057846c9139e6876cb862ee97a469a9687255b958556870f7229500f1b56e",
-          "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/README.md"
+          "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/README.md"
         }
       ],
       "evidence_level": "described",
@@ -13906,41 +13978,6 @@
       "type": "shared-technology"
     },
     {
-      "a": 1356807285,
-      "b": 1429011915,
-      "evidence": [
-        {
-          "blob_sha": "bb66366918e1035201864d35f453a0c8b035a34b",
-          "commit_sha": "a2ca2a7b915c9bd8d32a1409aebaf04414ea4475",
-          "level": "located",
-          "mechanism": "package three",
-          "path": "package.json",
-          "repository": "3.8flashtest",
-          "repository_id": 1356807285,
-          "sha256": "a64907b838289d4ce4e526947d82fbeee108fa951c9549a8b4a251a6de733131",
-          "url": "https://github.com/westkitty/3.8flashtest/blob/a2ca2a7b915c9bd8d32a1409aebaf04414ea4475/package.json"
-        },
-        {
-          "blob_sha": "eeb4b54286ddb812ad43820cc468ba7cf019d511",
-          "commit_sha": "b0d50cabcf106eff0171a1c6c3edbf57b7512a89",
-          "level": "located",
-          "mechanism": "package three",
-          "path": "package.json",
-          "repository": "Form_Engine_CC",
-          "repository_id": 1429011915,
-          "sha256": "08536148cc00a6cc8cd78231661bfa57591f57402aaf24a9b3c012bf6f1c62cf",
-          "url": "https://github.com/westkitty/Form_Engine_CC/blob/b0d50cabcf106eff0171a1c6c3edbf57b7512a89/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare three. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "f9f20bebc1fbefe539",
-      "mechanism": "Three.js",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
       "a": 1411116658,
       "b": 1359522603,
       "evidence": [
@@ -14074,15 +14111,15 @@
       "b": 1443660930,
       "evidence": [
         {
-          "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-          "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+          "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+          "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
           "level": "located",
           "mechanism": "package react",
           "path": "package.json",
           "repository": "3js-VFX-platform",
           "repository_id": 1333328042,
-          "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-          "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+          "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+          "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
         },
         {
           "blob_sha": "03d9f54a2e5622f120aaf5a5c2b5b7bff32eefef",
@@ -14290,26 +14327,23 @@
       "full_name": "westkitty/3js-VFX-platform",
       "id": 1333328042,
       "inspection": {
-        "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
-        "current_head_verified": false,
+        "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
         "errors": [],
-        "inspected_at": "2026-12-13T02:58:57Z",
+        "inspected_at": "2026-12-15T08:43:19Z",
         "sources": {
           "README.md": {
-            "blob_sha": "b4644399687de75d259edbbe80b597ba6c7cf1d4",
-            "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+            "blob_sha": "31d864861bd4e29d2c9a787aa52bdeffefda5ecf",
+            "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
             "formats": {},
             "level": "described",
             "path": "README.md",
-            "referenced_repositories": [
-              "3js-VFX-platform.git"
-            ],
-            "sha256": "4b29cce3cc41a55b4123f7f720da600d5ab344435e1add09c1fe587978f5b501",
-            "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/README.md"
+            "referenced_repositories": [],
+            "sha256": "b57b736ad052aae1d1987ab0d5d0043bf6f92647dc51f6f4c1c094a4dea85194",
+            "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/README.md"
           },
           "package.json": {
-            "blob_sha": "2d07bc7f6a824df03cef2b364372c1d8eae6aa83",
-            "commit_sha": "674d8523292a13aef843133db8d71fa6a6fe4d94",
+            "blob_sha": "d0ad7d65076c175f75b23578837864bc3eff7d59",
+            "commit_sha": "d6f2c53fc160f8399788cca0e1a01c208fb168a2",
             "level": "located",
             "packages": {
               "@vitejs/plugin-react": {
@@ -14332,16 +14366,16 @@
               }
             },
             "path": "package.json",
-            "sha256": "efe60e569d66a608132463ddf9d8767670c2bae76fb86d122b51376acb67a9fa",
-            "url": "https://github.com/westkitty/3js-VFX-platform/blob/674d8523292a13aef843133db8d71fa6a6fe4d94/package.json"
+            "sha256": "e966fef6a337533e6fa21cdd70d551140f9aa0da7d51bf0f266aad386c5caea0",
+            "url": "https://github.com/westkitty/3js-VFX-platform/blob/d6f2c53fc160f8399788cca0e1a01c208fb168a2/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "2f981b54453984d01df16645403ab494740aa98dee7f4eb6850a883c5acae4a8",
+      "metadata_sha256": "0680f58b385d3047d133f4957980cf25d7f426bf23f9baf936cf941908942d66",
       "name": "3js-VFX-platform",
-      "pushed_at": "2026-12-13T01:26:20Z",
+      "pushed_at": "2026-12-14T03:16:03Z",
       "topics": [],
       "updated_at": "2026-09-18T18:57:46Z",
       "url": "https://github.com/westkitty/3js-VFX-platform",
@@ -14671,7 +14705,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:22Z",
+        "inspected_at": "2026-12-15T08:43:35Z",
         "sources": {},
         "state": "partial"
       },
@@ -15252,7 +15286,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:21Z",
+        "inspected_at": "2026-12-15T08:43:34Z",
         "sources": {},
         "state": "partial"
       },
@@ -15335,7 +15369,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:27Z",
+        "inspected_at": "2026-12-15T08:43:40Z",
         "sources": {},
         "state": "partial"
       },
@@ -15474,7 +15508,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:24Z",
+        "inspected_at": "2026-12-15T08:43:37Z",
         "sources": {},
         "state": "partial"
       },
@@ -15534,7 +15568,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:34Z",
+        "inspected_at": "2026-12-15T08:43:47Z",
         "sources": {},
         "state": "partial"
       },
@@ -16011,7 +16045,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:18Z",
+        "inspected_at": "2026-12-15T08:43:30Z",
         "sources": {},
         "state": "partial"
       },
@@ -16033,11 +16067,8 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
-        "errors": [],
-        "inspected_at": "2026-12-14T02:31:41Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -16529,7 +16560,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:19Z",
+        "inspected_at": "2026-12-15T08:43:31Z",
         "sources": {},
         "state": "partial"
       },
@@ -16551,13 +16582,13 @@
       "full_name": "westkitty/Dex_Sculpt",
       "id": 1458515600,
       "inspection": {
-        "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+        "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:13Z",
+        "inspected_at": "2026-12-15T08:43:16Z",
         "sources": {
           "README.md": {
             "blob_sha": "ab1a987333eb2e4824af8c92ea60bd8f8776224e",
-            "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+            "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
             "formats": {
               "glb": [
                 "export"
@@ -16571,11 +16602,11 @@
               "modern_3d_browser_game_toolkit"
             ],
             "sha256": "1e6057846c9139e6876cb862ee97a469a9687255b958556870f7229500f1b56e",
-            "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/README.md"
+            "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/README.md"
           },
           "package.json": {
             "blob_sha": "2e703af153b78bfd08b8492ffb5bb1206a335725",
-            "commit_sha": "5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6",
+            "commit_sha": "a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88",
             "level": "located",
             "packages": {
               "fflate": {
@@ -16596,15 +16627,15 @@
             },
             "path": "package.json",
             "sha256": "cbf3fdab4fd42be823cd1468a4a7f44df60b32ef4c745a12b8ea9edf5e0eb2d6",
-            "url": "https://github.com/westkitty/Dex_Sculpt/blob/5e4ff85569c222266ca7c58b5a4e9aa02a6c20d6/package.json"
+            "url": "https://github.com/westkitty/Dex_Sculpt/blob/a7cb79c73e3a04d1d95500ccb306de9ad0a0ca88/package.json"
           }
         },
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "18208f5629aa52471fc31e71541adbd4414eecce228df589ca1f92dff51b97a9",
+      "metadata_sha256": "63ffac9d58283622441ae29cefe9a0ab78b69864605c3c80de7e7b66e6451db5",
       "name": "Dex_Sculpt",
-      "pushed_at": "2026-12-14T01:33:52Z",
+      "pushed_at": "2026-12-15T03:11:39Z",
       "topics": [],
       "updated_at": "2026-11-17T21:18:57Z",
       "url": "https://github.com/westkitty/Dex_Sculpt",
@@ -16809,28 +16840,27 @@
       "full_name": "westkitty/DexCast",
       "id": 1281658135,
       "inspection": {
-        "commit_sha": "1fdd25692c02ba6074fdca9551edb39c44df57e2",
-        "current_head_verified": false,
+        "commit_sha": "2afb0cc116c941edcdfc47e9eac0bb62dfa38a86",
         "errors": [],
-        "inspected_at": "2026-12-11T04:27:52Z",
+        "inspected_at": "2026-12-15T08:43:15Z",
         "sources": {
           "README.md": {
-            "blob_sha": "1814d973a6a0d5a5f5d823c3e9a78e258b53113e",
-            "commit_sha": "1fdd25692c02ba6074fdca9551edb39c44df57e2",
+            "blob_sha": "8b00a75542ea2d47d0db2674b96c4d4beadc6305",
+            "commit_sha": "2afb0cc116c941edcdfc47e9eac0bb62dfa38a86",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
-            "sha256": "fcd85b31e8cc5b90e6146f082c759e82f61c3ebd33f161d421dcd2773f37dccc",
-            "url": "https://github.com/westkitty/DexCast/blob/1fdd25692c02ba6074fdca9551edb39c44df57e2/README.md"
+            "sha256": "3470855a978fc787f6f3b11ff90322cad5abc976facae22220f298b24ed08c13",
+            "url": "https://github.com/westkitty/DexCast/blob/2afb0cc116c941edcdfc47e9eac0bb62dfa38a86/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "d17d9f2bddc9df2ddaa69f5ca478d79032c8643a294e5099a951f69f1fa3cba9",
+      "metadata_sha256": "eb40151c2da000a833a03af31ccc2f483bd9c011844453e826a53eb73951a2cf",
       "name": "DexCast",
-      "pushed_at": "2026-12-11T20:56:58Z",
+      "pushed_at": "2026-12-15T07:41:51Z",
       "topics": [],
       "updated_at": "2026-09-28T03:51:30Z",
       "url": "https://github.com/westkitty/DexCast",
@@ -16978,7 +17008,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:16Z",
+        "inspected_at": "2026-12-15T08:43:28Z",
         "sources": {},
         "state": "partial"
       },
@@ -17000,10 +17030,8 @@
       "full_name": "westkitty/DexDictate_ChromeOS",
       "id": 1300405530,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "2df151067d58d7769cfe2849b0541a6d483fc8924789192ab3d9d523ef0e4f6e",
@@ -17134,10 +17162,8 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -17784,7 +17810,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:31Z",
+        "inspected_at": "2026-12-15T08:43:44Z",
         "sources": {},
         "state": "partial"
       },
@@ -18079,7 +18105,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:37Z",
+        "inspected_at": "2026-12-15T08:43:51Z",
         "sources": {},
         "state": "partial"
       },
@@ -18139,6 +18165,54 @@
       "topics": [],
       "updated_at": "2026-09-21T21:55:24Z",
       "url": "https://github.com/westkitty/Drakken_Lineage",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/drakken_zoo",
+      "id": 1497069238,
+      "inspection": {
+        "commit_sha": "3628b611ce34ced5b65092338779e46622135c76",
+        "errors": [],
+        "inspected_at": "2026-12-15T08:43:24Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "bc34a6b2f687ac6de6eed249bf343bded1cab250",
+            "commit_sha": "3628b611ce34ced5b65092338779e46622135c76",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "c34811bbb4503e1aed4eaf5b9cbdc0bacd8ad74e4f7502a7ec33628d79aab2cb",
+            "url": "https://github.com/westkitty/drakken_zoo/blob/3628b611ce34ced5b65092338779e46622135c76/README.md"
+          },
+          "package.json": {
+            "blob_sha": "93dac4a95b10c656038cc45a57bbef2ec351dcc0",
+            "commit_sha": "3628b611ce34ced5b65092338779e46622135c76",
+            "level": "located",
+            "packages": {
+              "three": {
+                "section": "dependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "bf406123c381ff332791c71a5ac48c3739144c4db5cf3e37bd7a9d955ba70f91",
+            "url": "https://github.com/westkitty/drakken_zoo/blob/3628b611ce34ced5b65092338779e46622135c76/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "JavaScript",
+      "metadata_sha256": "bba65e52e5ef1d194ae5a404b8ddca9ff9ac9690294498bdbaa540db31b37c84",
+      "name": "drakken_zoo",
+      "pushed_at": "2026-12-15T03:25:13Z",
+      "topics": [],
+      "updated_at": "2026-12-15T02:04:13Z",
+      "url": "https://github.com/westkitty/drakken_zoo",
       "visibility": "public"
     },
     {
@@ -18921,7 +18995,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:36Z",
+        "inspected_at": "2026-12-15T08:43:49Z",
         "sources": {},
         "state": "partial"
       },
@@ -18999,10 +19073,8 @@
       "full_name": "westkitty/Game_Art_Director",
       "id": 1300529830,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "2c933db9e97d66761bc058d70f9f37a1ecabe357e4c60fd3b70ee9e117bbb178",
@@ -19194,6 +19266,43 @@
       "topics": [],
       "updated_at": "2026-07-29T16:09:39Z",
       "url": "https://github.com/westkitty/get_smudged",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/Greyson_Tomagatchi",
+      "id": 1497104904,
+      "inspection": {
+        "commit_sha": "9672621fe70d833505dbdda322a8bf47eb82d75a",
+        "errors": [],
+        "inspected_at": "2026-12-15T08:43:25Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "8f3b0aaa7dc91267746996b3e6947e7f2b59e92c",
+            "commit_sha": "9672621fe70d833505dbdda322a8bf47eb82d75a",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [
+              "Project-Template"
+            ],
+            "sha256": "e8e020891edffbca62feb1166013df3c045de7133399e2e46d4801f20e3948c9",
+            "url": "https://github.com/westkitty/Greyson_Tomagatchi/blob/9672621fe70d833505dbdda322a8bf47eb82d75a/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "8654c9cefb9ab4f47ac16f5ea30ae1edad308e589c3f4f6051b9c2cc7ab6fbc1",
+      "name": "Greyson_Tomagatchi",
+      "pushed_at": "2026-12-15T01:39:58Z",
+      "topics": [],
+      "updated_at": "2026-12-15T02:33:59Z",
+      "url": "https://github.com/westkitty/Greyson_Tomagatchi",
       "visibility": "public"
     },
     {
@@ -19555,7 +19664,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:35Z",
+        "inspected_at": "2026-12-15T08:43:48Z",
         "sources": {},
         "state": "partial"
       },
@@ -20605,7 +20714,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:28Z",
+        "inspected_at": "2026-12-15T08:43:41Z",
         "sources": {},
         "state": "partial"
       },
@@ -20699,13 +20808,13 @@
       "full_name": "westkitty/museum-of-me-vnext",
       "id": 1340180608,
       "inspection": {
-        "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+        "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:11Z",
+        "inspected_at": "2026-12-15T08:43:14Z",
         "sources": {
           "README.md": {
             "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
-            "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+            "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
             "formats": {
               "svg": [
                 "import"
@@ -20715,11 +20824,11 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "4754c6d532698b4cdcdffe68c1871332d9db6a87f8ac6b97d2dd3c8207ebe154",
-            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/README.md"
+            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/README.md"
           },
           "package.json": {
             "blob_sha": "720651ebc866bf6906e4cec0770cec9c500e6cfb",
-            "commit_sha": "06583a64e4ed9b28a5f5f378308d9421a7dd0bdf",
+            "commit_sha": "0341e1a63e8a88149ea823c625e13ff9aa4028b8",
             "level": "located",
             "packages": {
               "three": {
@@ -20737,15 +20846,15 @@
             },
             "path": "package.json",
             "sha256": "851674841e9b7a53be448188c484eaa1c388feca6efd9a74dc9d759e60d90e0c",
-            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/06583a64e4ed9b28a5f5f378308d9421a7dd0bdf/package.json"
+            "url": "https://github.com/westkitty/museum-of-me-vnext/blob/0341e1a63e8a88149ea823c625e13ff9aa4028b8/package.json"
           }
         },
         "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "5b46e70615175535277f8e222feeea96dc1b34f782117a587be45241964967b7",
+      "metadata_sha256": "5bd51efc92b2d34ee98839f8d6a342df90ee2520a971d2e5c3d82b5313523029",
       "name": "museum-of-me-vnext",
-      "pushed_at": "2026-12-14T02:12:12Z",
+      "pushed_at": "2026-12-15T07:47:13Z",
       "topics": [],
       "updated_at": "2026-11-12T02:27:01Z",
       "url": "https://github.com/westkitty/museum-of-me-vnext",
@@ -20867,10 +20976,8 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -21649,7 +21756,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:15Z",
+        "inspected_at": "2026-12-15T08:43:27Z",
         "sources": {},
         "state": "partial"
       },
@@ -21671,10 +21778,8 @@
       "full_name": "westkitty/Project_Forge",
       "id": 1268688565,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "1ba2ad193e3287d1ee4752104e426cf3407b2b49f0761757e537457104bbfab5",
@@ -21933,13 +22038,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "a9f677536744800d0a447b3dd4c37956ec1139c2",
+        "commit_sha": "2d62a73c20a7e69e54fa8326b0c9606bad11f58f",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:14Z",
+        "inspected_at": "2026-12-15T08:43:22Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "a9f677536744800d0a447b3dd4c37956ec1139c2",
+            "commit_sha": "2d62a73c20a7e69e54fa8326b0c9606bad11f58f",
             "formats": {
               "json": [
                 "export"
@@ -21949,15 +22054,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/a9f677536744800d0a447b3dd4c37956ec1139c2/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/2d62a73c20a7e69e54fa8326b0c9606bad11f58f/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "39e58f7ac79b1ee685252b49e1f1a9fb73b36bb840044a6c8c8cb4a42748fa1d",
+      "metadata_sha256": "a4f08b9e2226f7219916c9c3023c99154bd0c0a8f4ccc45084c7650c1e6d7c38",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-13T02:59:20Z",
+      "pushed_at": "2026-12-14T02:31:42Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -22586,7 +22691,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:25Z",
+        "inspected_at": "2026-12-15T08:43:38Z",
         "sources": {},
         "state": "partial"
       },
@@ -22859,24 +22964,23 @@
       "full_name": "westkitty/Starsilk-War-Across-the-All",
       "id": 1490207499,
       "inspection": {
-        "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
-        "current_head_verified": false,
+        "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
         "errors": [],
-        "inspected_at": "2026-12-13T02:58:58Z",
+        "inspected_at": "2026-12-15T08:43:18Z",
         "sources": {
           "README.md": {
-            "blob_sha": "998ebb55d4cbe8ff7c64f5642c8712dc7defb511",
-            "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
+            "blob_sha": "11a0971edea51abb67233e3e9fd5e79528a52197",
+            "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
-            "sha256": "eff1b7d9f275fb060daf2ab9f74318564bb83a4c49e38a126752ba3462938723",
-            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/README.md"
+            "sha256": "f7daf976f64c062a4c0f10d6864acc103692459a6e5454c8082fbad67bf15626",
+            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/162ac9671b3881e29f3f810a3e09e98cca7cb6db/README.md"
           },
           "package.json": {
-            "blob_sha": "bb814d43607d26d9342a1390187cd5b7a4d8c40b",
-            "commit_sha": "59f607c255950598ce1b95b147749b9bf021d4ed",
+            "blob_sha": "b7aae404d17b5d457713e481ff7119f4900072d9",
+            "commit_sha": "162ac9671b3881e29f3f810a3e09e98cca7cb6db",
             "level": "located",
             "packages": {
               "three": {
@@ -22893,16 +22997,16 @@
               }
             },
             "path": "package.json",
-            "sha256": "31c5e3a2e2aa7b2979eb2e3a7f1c2cbb4ff70d70d1bc24cde12faf1c20dee8e7",
-            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/59f607c255950598ce1b95b147749b9bf021d4ed/package.json"
+            "sha256": "ce9cf257e4fe342e1ced07386d26f8a2eda4d66bcddd569e057c63a8f9390df5",
+            "url": "https://github.com/westkitty/Starsilk-War-Across-the-All/blob/162ac9671b3881e29f3f810a3e09e98cca7cb6db/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "b4576ce44fc189bc8a8be19884a6c026a8eee54b71a21ff21654ed82d87ea6b2",
+      "metadata_sha256": "ef779090fc62d196b5666fb55bcd4dbea505b6440d6c20285d8b7e94f54638b3",
       "name": "Starsilk-War-Across-the-All",
-      "pushed_at": "2026-12-13T01:18:51Z",
+      "pushed_at": "2026-12-14T03:17:01Z",
       "topics": [],
       "updated_at": "2026-12-09T22:08:28Z",
       "url": "https://github.com/westkitty/Starsilk-War-Across-the-All",
@@ -23423,6 +23527,41 @@
       "topics": [],
       "updated_at": "2026-12-06T04:58:00Z",
       "url": "https://github.com/westkitty/stomp-your-own-town",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/sunbreaker",
+      "id": 1497289431,
+      "inspection": {
+        "commit_sha": "718c9624b1970ab6a5d8d76c0e486ea6bf68658a",
+        "errors": [],
+        "inspected_at": "2026-12-15T08:43:23Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "d7beb376ffb4ae45f3d9e3a92620908b22ce69db",
+            "commit_sha": "718c9624b1970ab6a5d8d76c0e486ea6bf68658a",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "0a35ad7a9c82a4abe3d9fad20a2fcafb92569ffd105276b30acceafd59920cd8",
+            "url": "https://github.com/westkitty/sunbreaker/blob/718c9624b1970ab6a5d8d76c0e486ea6bf68658a/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "ac1ec83d4c34d474b36f75b7d6c165d6ecb3d61dcf83a0e37a12c8197e015945",
+      "name": "sunbreaker",
+      "pushed_at": "2026-12-15T08:42:43Z",
+      "topics": [],
+      "updated_at": "2026-12-15T06:08:28Z",
+      "url": "https://github.com/westkitty/sunbreaker",
       "visibility": "public"
     },
     {
@@ -24171,11 +24310,8 @@
       "full_name": "westkitty/welcome_to_vibe_coding",
       "id": 1258993482,
       "inspection": {
-        "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
-        "errors": [],
-        "inspected_at": "2026-12-14T02:31:39Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "d246e43b22db2c2b6d06039270acee3bcb120409f1d3cb9f413c162a66b3099c",
@@ -24253,28 +24389,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "6b97ae049fcab96b3b5628f3132e7fd2c9bfa630",
-        "current_head_verified": false,
+        "commit_sha": "6d373e48ade641b2fadd81b80877b7a10b586027",
         "errors": [],
-        "inspected_at": "2026-12-13T02:58:59Z",
+        "inspected_at": "2026-12-15T08:43:20Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "6b97ae049fcab96b3b5628f3132e7fd2c9bfa630",
+            "commit_sha": "6d373e48ade641b2fadd81b80877b7a10b586027",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/6b97ae049fcab96b3b5628f3132e7fd2c9bfa630/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/6d373e48ade641b2fadd81b80877b7a10b586027/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "73db32430c34458022a7d8a6ef2c78f3a53d49fe41175a6611bdc159ae7055c8",
+      "metadata_sha256": "529aefe176edd465c66bab06ea0b3e6d4f6438048ab010769c224bb00978b5e6",
       "name": "westkitty",
-      "pushed_at": "2026-12-12T05:01:02Z",
+      "pushed_at": "2026-12-14T03:09:12Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -24291,7 +24426,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:20Z",
+        "inspected_at": "2026-12-15T08:43:32Z",
         "sources": {},
         "state": "partial"
       },
@@ -24451,7 +24586,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-14T02:31:30Z",
+        "inspected_at": "2026-12-15T08:43:43Z",
         "sources": {},
         "state": "partial"
       },
