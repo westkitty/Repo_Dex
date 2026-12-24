@@ -2250,7 +2250,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2271,7 +2271,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2292,7 +2292,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2313,7 +2313,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2334,7 +2334,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "820edf86a959457ef5e8913f90032a581411cf54",
+        "commit_sha": "b443ffd11bd0fd7a5fb41cacf263d87aac564409",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/820edf86a959457ef5e8913f90032a581411cf54/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/b443ffd11bd0fd7a5fb41cacf263d87aac564409/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -8088,7 +8088,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "fb996034e983a352cf",
       "kind": "declared-package",
       "repository_id": 1508610033,
@@ -8109,7 +8109,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "2c718031f5c2e604bf",
       "kind": "declared-package",
       "repository_id": 1508610033,
@@ -8130,7 +8130,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "8d5c798a5200879025",
       "kind": "declared-package",
       "repository_id": 1508610033,
@@ -8151,7 +8151,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "01cea4af0465e1087b",
       "kind": "declared-package",
       "repository_id": 1508625439,
@@ -8172,7 +8172,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d9490929b0d8f74365",
       "kind": "declared-package",
       "repository_id": 1508625439,
@@ -8193,7 +8193,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "08adfd3a5b621f97a6",
       "kind": "declared-package",
       "repository_id": 1508625439,
@@ -8214,7 +8214,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "8b77da4be501f5b4e4",
       "kind": "declared-package",
       "repository_id": 1508625439,
@@ -8235,7 +8235,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "6529670ae6d91445ba",
       "kind": "declared-package",
       "repository_id": 1508627713,
@@ -8256,7 +8256,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "02341e3e2f3ea95bc9",
       "kind": "declared-package",
       "repository_id": 1508627713,
@@ -8277,7 +8277,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c264a7948658aac0d9",
       "kind": "declared-package",
       "repository_id": 1508627713,
@@ -8298,7 +8298,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "f472f6ce53361f12c9",
       "kind": "declared-package",
       "repository_id": 1508627713,
@@ -8319,7 +8319,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "0e4f88a68e0216215d",
       "kind": "declared-package",
       "repository_id": 1508634197,
@@ -8340,7 +8340,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "75fb1259cf02d1e375",
       "kind": "declared-package",
       "repository_id": 1508634197,
@@ -8361,7 +8361,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "2f680a00f3f95ce52c",
       "kind": "declared-package",
       "repository_id": 1508634197,
@@ -8382,7 +8382,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "24d5514a71f0fde814",
       "kind": "described-export",
       "repository_id": 1508634197,
@@ -8403,7 +8403,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "43c646e3b11ba1424b",
       "kind": "declared-package",
       "repository_id": 1508637099,
@@ -8424,7 +8424,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "6185d7c706a1dfd99d",
       "kind": "declared-package",
       "repository_id": 1508637099,
@@ -8445,7 +8445,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d7da7c7f73c62ac7e3",
       "kind": "declared-package",
       "repository_id": 1508637099,
@@ -8466,7 +8466,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "847b5199b399b505b9",
       "kind": "declared-package",
       "repository_id": 1508637099,
@@ -8487,7 +8487,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "59bf70ab6661c4cb51",
       "kind": "declared-package",
       "repository_id": 1508641347,
@@ -8508,7 +8508,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "803fff217946d75403",
       "kind": "declared-package",
       "repository_id": 1508641347,
@@ -8529,7 +8529,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "993908d57bd3e5b371",
       "kind": "declared-package",
       "repository_id": 1508641347,
@@ -8550,7 +8550,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "f77c9bc68e11c619a0",
       "kind": "declared-package",
       "repository_id": 1508641347,
@@ -8571,7 +8571,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "50eaa2bfe2091c4f3d",
       "kind": "declared-package",
       "repository_id": 1508646863,
@@ -8592,7 +8592,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "defe8bdf389df09e4c",
       "kind": "declared-package",
       "repository_id": 1508646863,
@@ -8613,7 +8613,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "6324faabea6e58ffe8",
       "kind": "declared-package",
       "repository_id": 1508646863,
@@ -8634,7 +8634,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "989283508fa23e7e48",
       "kind": "declared-package",
       "repository_id": 1508646863,
@@ -8655,7 +8655,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "46afe19a84f918a924",
       "kind": "declared-package",
       "repository_id": 1508676144,
@@ -8676,7 +8676,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "04900627f46eb2890d",
       "kind": "declared-package",
       "repository_id": 1508676144,
@@ -8697,7 +8697,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "c5ef4e51e16e3de22a",
       "kind": "declared-package",
       "repository_id": 1508676144,
@@ -8718,7 +8718,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "f0bbc60ad5c412af0c",
       "kind": "declared-package",
       "repository_id": 1508676144,
@@ -8737,27 +8737,16 @@
       "token": "vite"
     }
   ],
-  "content_sha256": "532979f60423d4466698678c8ab247f7114e9ddc1a046f8bd977956d5425c332",
+  "content_sha256": "4cd1d67f18ba9f0826d428ba8413ea3edec1e4c1d63fe93281ceeec2c0ccf023",
   "delta": {
     "archived": [],
     "changed": [
-      "DexDictate_MacOS",
-      "museum-of-me-vnext",
       "Repo_Dex",
       "Westcat_Goes_East",
       "westkitty"
     ],
     "kind": "incremental",
-    "new": [
-      "absurd-vending-machine",
-      "choir-and-furnace",
-      "deep-time-address-machine",
-      "fracture-age-continent",
-      "living-cathedral-of-coral",
-      "living-comic-page",
-      "shattered-sky-isles",
-      "tsunami-island-tank"
-    ],
+    "new": [],
     "removed": [],
     "renamed": []
   },
@@ -8768,12 +8757,12 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-23T17:55:43Z",
+  "generated_at": "2026-12-24T17:48:24Z",
   "inventory": {
     "complete": true,
     "cumulative_source_repositories": 203,
-    "historical_cached_repositories": 190,
-    "inspected_repositories": 27,
+    "historical_cached_repositories": 200,
+    "inspected_repositories": 22,
     "public_repositories": 262,
     "sampling_limit": 36,
     "source_errors": [
@@ -8805,6 +8794,24 @@
         "errors": [
           "Branch unavailable"
         ],
+        "repository": "DexDictate_ChromeOS"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "DexDraw_Redux"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "Game_Art_Director"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
         "repository": "gsun_ai"
       },
       {
@@ -8829,6 +8836,18 @@
         "errors": [
           "Branch unavailable"
         ],
+        "repository": "OffGrid"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "Project_Forge"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
         "repository": "Sprite_Foundry"
       }
     ]
@@ -8841,26 +8860,9 @@
   ],
   "observations": [
     {
-      "kind": "new",
-      "message": "New public repositories",
-      "repositories": [
-        "absurd-vending-machine",
-        "choir-and-furnace",
-        "deep-time-address-machine",
-        "fracture-age-continent",
-        "living-cathedral-of-coral",
-        "living-comic-page",
-        "shattered-sky-isles",
-        "tsunami-island-tank"
-      ],
-      "severity": "info"
-    },
-    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "DexDictate_MacOS",
-        "museum-of-me-vnext",
         "Repo_Dex",
         "Westcat_Goes_East",
         "westkitty"
@@ -13230,7 +13232,7 @@
       ],
       "evidence_level": "located",
       "explanation": "Both pinned package.json manifests declare playwright. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "b85ece003c9f537ece",
       "mechanism": "Playwright",
       "status": "documented",
@@ -13534,7 +13536,7 @@
       ],
       "evidence_level": "located",
       "explanation": "Both pinned package.json manifests declare typescript. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "cb4ba0436c5afd5d81",
       "mechanism": "TypeScript",
       "status": "documented",
@@ -15241,6 +15243,7 @@
       "id": 1508627713,
       "inspection": {
         "commit_sha": "af7688c6a82f28add460c170dc4ed0c844192242",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:27Z",
         "sources": {
@@ -15277,7 +15280,7 @@
             "url": "https://github.com/westkitty/absurd-vending-machine/blob/af7688c6a82f28add460c170dc4ed0c844192242/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "cc751873b81ac28690a4cb15b2682296711e9b01ade5a47e6bb67318a1cfefc0",
@@ -15612,7 +15615,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:35Z",
+        "inspected_at": "2026-12-24T17:48:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -16192,6 +16195,7 @@
       "id": 1508646863,
       "inspection": {
         "commit_sha": "cbe6d13979c1557e01cd2da754286e1d8f34a51e",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:23Z",
         "sources": {
@@ -16228,7 +16232,7 @@
             "url": "https://github.com/westkitty/choir-and-furnace/blob/cbe6d13979c1557e01cd2da754286e1d8f34a51e/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "edc37a2e08971bdb03088f353e3a32498d7be32d1aa578ee8c05f9c7d7bcebb8",
@@ -16250,7 +16254,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:34Z",
+        "inspected_at": "2026-12-24T17:48:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -16333,7 +16337,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:38Z",
+        "inspected_at": "2026-12-24T17:48:11Z",
         "sources": {},
         "state": "partial"
       },
@@ -16472,7 +16476,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:36Z",
+        "inspected_at": "2026-12-24T17:48:09Z",
         "sources": {},
         "state": "partial"
       },
@@ -16532,7 +16536,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:43Z",
+        "inspected_at": "2026-12-24T17:48:18Z",
         "sources": {},
         "state": "partial"
       },
@@ -16731,6 +16735,7 @@
       "id": 1508625439,
       "inspection": {
         "commit_sha": "95daac32e072bb888725b4c117af0282b1de95fb",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:28Z",
         "sources": {
@@ -16767,7 +16772,7 @@
             "url": "https://github.com/westkitty/deep-time-address-machine/blob/95daac32e072bb888725b4c117af0282b1de95fb/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "b892f394d50a128154313e8f3e9ba0a8e130442ea0c3dfd6ea58112fe226d432",
@@ -17066,7 +17071,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:31Z",
+        "inspected_at": "2026-12-24T17:48:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -17088,8 +17093,11 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "errors": [],
+        "inspected_at": "2026-12-24T17:48:24Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -17581,7 +17589,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:32Z",
+        "inspected_at": "2026-12-24T17:48:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -18082,7 +18090,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:30Z",
+        "inspected_at": "2026-12-24T17:48:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -18104,8 +18112,10 @@
       "full_name": "westkitty/DexDictate_ChromeOS",
       "id": 1300405530,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "2df151067d58d7769cfe2849b0541a6d483fc8924789192ab3d9d523ef0e4f6e",
@@ -18126,6 +18136,7 @@
       "id": 1140132780,
       "inspection": {
         "commit_sha": "df8a026338b83a03bb6bea52980d6d2a46c49c25",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-22T17:59:32Z",
         "sources": {
@@ -18143,7 +18154,7 @@
             "url": "https://github.com/westkitty/DexDictate_MacOS/blob/df8a026338b83a03bb6bea52980d6d2a46c49c25/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Swift",
       "metadata_sha256": "4b37d6af9f7c2f8ab79f9d8fb83a91e4bf1113b53ee7a4155fc60e2f0f0cc6e3",
@@ -18235,8 +18246,10 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -18883,7 +18896,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:41Z",
+        "inspected_at": "2026-12-24T17:48:15Z",
         "sources": {},
         "state": "partial"
       },
@@ -19176,8 +19189,11 @@
       "full_name": "westkitty/Drakken_Field_Guide_to_Anatomy",
       "id": 1321255891,
       "inspection": {
-        "historical_commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
-        "state": "not-selected"
+        "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
+        "errors": [],
+        "inspected_at": "2026-12-24T17:48:21Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "",
       "metadata_sha256": "0b3524db98e0f3da21f4df7699d63142d725b2e149016dcb1845d0adfee4d0e0",
@@ -20072,6 +20088,7 @@
       "id": 1508634197,
       "inspection": {
         "commit_sha": "e6c35a7da474294c05318e556dabb06cadd94759",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:26Z",
         "sources": {
@@ -20109,7 +20126,7 @@
             "url": "https://github.com/westkitty/fracture-age-continent/blob/e6c35a7da474294c05318e556dabb06cadd94759/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "802c57b41507fd2180294590abd85b9382cc2a97d8eed62ce6d1b3ca5f62580e",
@@ -20129,8 +20146,11 @@
       "full_name": "westkitty/Friday_Birthday",
       "id": 1342335202,
       "inspection": {
-        "historical_commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
-        "state": "not-selected"
+        "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
+        "errors": [],
+        "inspected_at": "2026-12-24T17:48:20Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "12825ee0fb391be8df674df68be4c62c0b7858c7f133fe58793f3aa87f3767fb",
@@ -20206,8 +20226,10 @@
       "full_name": "westkitty/Game_Art_Director",
       "id": 1300529830,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "2c933db9e97d66761bc058d70f9f37a1ecabe357e4c60fd3b70ee9e117bbb178",
@@ -20796,8 +20818,11 @@
       "full_name": "westkitty/Heroes_Tactics_AIStudio",
       "id": 1350329513,
       "inspection": {
-        "historical_commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
-        "state": "not-selected"
+        "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
+        "errors": [],
+        "inspected_at": "2026-12-24T17:48:19Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "Kotlin",
       "metadata_sha256": "55ffb55de7cd286cadcb62a844efb6647840a150259d9fc4e020a9cea0f5af1f",
@@ -21494,6 +21519,7 @@
       "id": 1508641347,
       "inspection": {
         "commit_sha": "36ce080b6061bfc69d9974a4aba260da8cc13c8e",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:24Z",
         "sources": {
@@ -21530,7 +21556,7 @@
             "url": "https://github.com/westkitty/living-cathedral-of-coral/blob/36ce080b6061bfc69d9974a4aba260da8cc13c8e/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "a0ec4675e321bc291ebbf1159cdb6abc153cb79c9518bb9be5c61e9957fcff93",
@@ -21551,6 +21577,7 @@
       "id": 1508610033,
       "inspection": {
         "commit_sha": "8d6b573ce894a6aedd6fe866a1eaaaad4a9a1d20",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:29Z",
         "sources": {
@@ -21584,7 +21611,7 @@
             "url": "https://github.com/westkitty/living-comic-page/blob/8d6b573ce894a6aedd6fe866a1eaaaad4a9a1d20/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "9aad9cef7fdc5c7cc147903998ff9e8f95fecd1f11b55fa4ca5faf729073efec",
@@ -21956,7 +21983,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:39Z",
+        "inspected_at": "2026-12-24T17:48:13Z",
         "sources": {},
         "state": "partial"
       },
@@ -22051,6 +22078,7 @@
       "id": 1340180608,
       "inspection": {
         "commit_sha": "de274b5b3c376f59831d7a507a371b3e85b89445",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:18Z",
         "sources": {
@@ -22091,7 +22119,7 @@
             "url": "https://github.com/westkitty/museum-of-me-vnext/blob/de274b5b3c376f59831d7a507a371b3e85b89445/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "4094161eb8e7962d869eb2a5d166cab4809c92d5e99a684649da34deb3f16f47",
@@ -22218,8 +22246,10 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -22998,7 +23028,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:30Z",
+        "inspected_at": "2026-12-24T17:48:01Z",
         "sources": {},
         "state": "partial"
       },
@@ -23020,8 +23050,10 @@
       "full_name": "westkitty/Project_Forge",
       "id": 1268688565,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "1ba2ad193e3287d1ee4752104e426cf3407b2b49f0761757e537457104bbfab5",
@@ -23280,13 +23312,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "820edf86a959457ef5e8913f90032a581411cf54",
+        "commit_sha": "b443ffd11bd0fd7a5fb41cacf263d87aac564409",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:21Z",
+        "inspected_at": "2026-12-24T17:48:00Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "820edf86a959457ef5e8913f90032a581411cf54",
+            "commit_sha": "b443ffd11bd0fd7a5fb41cacf263d87aac564409",
             "formats": {
               "json": [
                 "export"
@@ -23296,15 +23328,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/820edf86a959457ef5e8913f90032a581411cf54/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/b443ffd11bd0fd7a5fb41cacf263d87aac564409/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "ad7abb0cb581fc0363d9aabf87963f99a391c7fe01067a10c79fe956f7feed83",
+      "metadata_sha256": "20730bc8bb365d3917998dfd807adef6f8294d30b2dfcd24892d2aa4ac4e7280",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-22T17:59:58Z",
+      "pushed_at": "2026-12-23T17:55:44Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -23587,6 +23619,7 @@
       "id": 1508676144,
       "inspection": {
         "commit_sha": "ae0c1aa82592072e74e038db0efc97d8d09256a5",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:22Z",
         "sources": {
@@ -23613,7 +23646,7 @@
             "url": "https://github.com/westkitty/shattered-sky-isles/blob/ae0c1aa82592072e74e038db0efc97d8d09256a5/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "1143e2e5ededf43ab0444ccdb54a9e7ea84abbcd6cbd9dd984e64848ee8a0724",
@@ -23980,7 +24013,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:36Z",
+        "inspected_at": "2026-12-24T17:48:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -25459,6 +25492,7 @@
       "id": 1508637099,
       "inspection": {
         "commit_sha": "b16fde5f120186eac9afbd5d1baea2bea1c7d3af",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-23T17:55:25Z",
         "sources": {
@@ -25495,7 +25529,7 @@
             "url": "https://github.com/westkitty/tsunami-island-tank/blob/b16fde5f120186eac9afbd5d1baea2bea1c7d3af/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "3543d60465dedd3a70b00b5eb622d31253d2356ea1e0cb759b5b163e048cfda8",
@@ -25658,8 +25692,11 @@
       "full_name": "westkitty/welcome_to_vibe_coding",
       "id": 1258993482,
       "inspection": {
-        "historical_commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
-        "state": "not-selected"
+        "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
+        "errors": [],
+        "inspected_at": "2026-12-24T17:48:22Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "d246e43b22db2c2b6d06039270acee3bcb120409f1d3cb9f413c162a66b3099c",
@@ -25739,27 +25776,27 @@
       "full_name": "westkitty/Westcat_Goes_East",
       "id": 1500937658,
       "inspection": {
-        "commit_sha": "1f42986ae346d705e9d8580bcffefec5ef6224d9",
+        "commit_sha": "e36e743435fa88b99be62f68b0a6b1692a6007f7",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:19Z",
+        "inspected_at": "2026-12-24T17:47:58Z",
         "sources": {
           "README.md": {
-            "blob_sha": "10e489702254f85fa6482159b629f172b2d77149",
-            "commit_sha": "1f42986ae346d705e9d8580bcffefec5ef6224d9",
+            "blob_sha": "fb42151786e7d9b599cf6cb5f26cee030255189f",
+            "commit_sha": "e36e743435fa88b99be62f68b0a6b1692a6007f7",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
-            "sha256": "22aaa1ef13d3810ed6d18aceb1b7214f0e0785bbff5ddf49ceb9e22c74111e8f",
-            "url": "https://github.com/westkitty/Westcat_Goes_East/blob/1f42986ae346d705e9d8580bcffefec5ef6224d9/README.md"
+            "sha256": "5c32728d3525e796c13acf28d4b3547a9f38930b8815eab1baabed2d0bc885a3",
+            "url": "https://github.com/westkitty/Westcat_Goes_East/blob/e36e743435fa88b99be62f68b0a6b1692a6007f7/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "JavaScript",
-      "metadata_sha256": "6c0e4c9fdff60c60f22202c048ca74adb3fa48ddf8bd46b2b79b370016251b65",
+      "metadata_sha256": "722f4253359eaf26d095fbc2f3bd6466f3f16f9782b3e9b2ae999f9b7fd40e59",
       "name": "Westcat_Goes_East",
-      "pushed_at": "2026-12-23T15:14:45Z",
+      "pushed_at": "2026-12-24T15:22:54Z",
       "topics": [],
       "updated_at": "2026-12-17T19:07:16Z",
       "url": "https://github.com/westkitty/Westcat_Goes_East",
@@ -25774,27 +25811,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "0b3559a625733fc4e6a3ab760e6ba067d1d9b05c",
+        "commit_sha": "599b501f305d5f942158b5af7cf33118beaaaacc",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:20Z",
+        "inspected_at": "2026-12-24T17:47:59Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "0b3559a625733fc4e6a3ab760e6ba067d1d9b05c",
+            "commit_sha": "599b501f305d5f942158b5af7cf33118beaaaacc",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/0b3559a625733fc4e6a3ab760e6ba067d1d9b05c/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/599b501f305d5f942158b5af7cf33118beaaaacc/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "3beb7228ce6849debc2a25b8c454cd50b07daaddc253c4b3cb70edcc46bee5b2",
+      "metadata_sha256": "acecb35519b66696ffb486618abcb60910d7cc8521e404223e3a51fd78a02cc1",
       "name": "westkitty",
-      "pushed_at": "2026-12-23T04:40:11Z",
+      "pushed_at": "2026-12-23T18:37:48Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -25811,7 +25848,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:33Z",
+        "inspected_at": "2026-12-24T17:48:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -25971,7 +26008,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:40Z",
+        "inspected_at": "2026-12-24T17:48:14Z",
         "sources": {},
         "state": "partial"
       },
