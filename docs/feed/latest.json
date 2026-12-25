@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "b443ffd11bd0fd7a5fb41cacf263d87aac564409",
+        "commit_sha": "e0b91f92b42926c5ce916aa3a27a27ed6785f6da",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/b443ffd11bd0fd7a5fb41cacf263d87aac564409/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/e0b91f92b42926c5ce916aa3a27a27ed6785f6da/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -8735,19 +8735,193 @@
       },
       "statement": "Dependency manifest declares vite",
       "token": "vite"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "d4f7d9c9e11206d61d",
+      "kind": "declared-package",
+      "repository_id": 1511022172,
+      "source": {
+        "blob_sha": "1d65d688e631359d40a7be096b2b665aac8ee1d6",
+        "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "LoTR_Explorer",
+        "repository_id": 1511022172,
+        "sha256": "69fe536e659e4395a94127f5233e5f584b520a17fa1fd6cbfc85b74565acc3ad",
+        "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "0c48078768e56f446b",
+      "kind": "declared-package",
+      "repository_id": 1511022172,
+      "source": {
+        "blob_sha": "1d65d688e631359d40a7be096b2b665aac8ee1d6",
+        "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+        "level": "located",
+        "mechanism": "declared-package typescript",
+        "path": "package.json",
+        "repository": "LoTR_Explorer",
+        "repository_id": 1511022172,
+        "sha256": "69fe536e659e4395a94127f5233e5f584b520a17fa1fd6cbfc85b74565acc3ad",
+        "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/package.json"
+      },
+      "statement": "Dependency manifest declares typescript",
+      "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "cd951c000959e23cfa",
+      "kind": "declared-package",
+      "repository_id": 1511022172,
+      "source": {
+        "blob_sha": "1d65d688e631359d40a7be096b2b665aac8ee1d6",
+        "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+        "level": "located",
+        "mechanism": "declared-package vite",
+        "path": "package.json",
+        "repository": "LoTR_Explorer",
+        "repository_id": 1511022172,
+        "sha256": "69fe536e659e4395a94127f5233e5f584b520a17fa1fd6cbfc85b74565acc3ad",
+        "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/package.json"
+      },
+      "statement": "Dependency manifest declares vite",
+      "token": "vite"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "00337a80b0f6fe47ff",
+      "kind": "declared-package",
+      "repository_id": 1511022172,
+      "source": {
+        "blob_sha": "1d65d688e631359d40a7be096b2b665aac8ee1d6",
+        "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+        "level": "located",
+        "mechanism": "declared-package vitest",
+        "path": "package.json",
+        "repository": "LoTR_Explorer",
+        "repository_id": 1511022172,
+        "sha256": "69fe536e659e4395a94127f5233e5f584b520a17fa1fd6cbfc85b74565acc3ad",
+        "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/package.json"
+      },
+      "statement": "Dependency manifest declares vitest",
+      "token": "vitest"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "cf5c63de1e19a443ca",
+      "kind": "declared-package",
+      "repository_id": 1511026515,
+      "source": {
+        "blob_sha": "254812db4661faab71e91306150aef64cc4ad1c8",
+        "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+        "level": "located",
+        "mechanism": "declared-package three",
+        "path": "package.json",
+        "repository": "WoT_Explorer",
+        "repository_id": 1511026515,
+        "sha256": "d83f887cbca3a2afe11513171b9d0a8a6a8a181b275580fee8166181d8dd7117",
+        "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/package.json"
+      },
+      "statement": "Dependency manifest declares three",
+      "token": "three"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "246cc6eedd884eea5f",
+      "kind": "declared-package",
+      "repository_id": 1511026515,
+      "source": {
+        "blob_sha": "254812db4661faab71e91306150aef64cc4ad1c8",
+        "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+        "level": "located",
+        "mechanism": "declared-package typescript",
+        "path": "package.json",
+        "repository": "WoT_Explorer",
+        "repository_id": 1511026515,
+        "sha256": "d83f887cbca3a2afe11513171b9d0a8a6a8a181b275580fee8166181d8dd7117",
+        "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/package.json"
+      },
+      "statement": "Dependency manifest declares typescript",
+      "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "5714737214a2c39d97",
+      "kind": "declared-package",
+      "repository_id": 1511026515,
+      "source": {
+        "blob_sha": "254812db4661faab71e91306150aef64cc4ad1c8",
+        "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+        "level": "located",
+        "mechanism": "declared-package vite",
+        "path": "package.json",
+        "repository": "WoT_Explorer",
+        "repository_id": 1511026515,
+        "sha256": "d83f887cbca3a2afe11513171b9d0a8a6a8a181b275580fee8166181d8dd7117",
+        "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/package.json"
+      },
+      "statement": "Dependency manifest declares vite",
+      "token": "vite"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "ee30c57d600d7b919c",
+      "kind": "declared-package",
+      "repository_id": 1511026515,
+      "source": {
+        "blob_sha": "254812db4661faab71e91306150aef64cc4ad1c8",
+        "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+        "level": "located",
+        "mechanism": "declared-package vitest",
+        "path": "package.json",
+        "repository": "WoT_Explorer",
+        "repository_id": 1511026515,
+        "sha256": "d83f887cbca3a2afe11513171b9d0a8a6a8a181b275580fee8166181d8dd7117",
+        "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/package.json"
+      },
+      "statement": "Dependency manifest declares vitest",
+      "token": "vitest"
     }
   ],
-  "content_sha256": "4cd1d67f18ba9f0826d428ba8413ea3edec1e4c1d63fe93281ceeec2c0ccf023",
+  "content_sha256": "13e40be7caddf72848b218e37da56e2eea6e94ec314f132937961c6b5eba5648",
   "delta": {
     "archived": [],
     "changed": [
+      "DexDictate_MacOS",
       "Repo_Dex",
-      "Westcat_Goes_East",
       "westkitty"
     ],
     "kind": "incremental",
-    "new": [],
-    "removed": [],
+    "new": [
+      "dexter-express",
+      "LoTR_Explorer",
+      "WoT_Explorer"
+    ],
+    "removed": [
+      "Westcat_Goes_East"
+    ],
     "renamed": []
   },
   "evidence_ladder": [
@@ -8757,13 +8931,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-24T17:48:24Z",
+  "generated_at": "2026-12-25T17:49:21Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 203,
-    "historical_cached_repositories": 200,
-    "inspected_repositories": 22,
-    "public_repositories": 262,
+    "cumulative_source_repositories": 205,
+    "historical_cached_repositories": 199,
+    "inspected_repositories": 24,
+    "public_repositories": 264,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -8800,12 +8974,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "DexDraw_Redux"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "Game_Art_Director"
       },
       {
@@ -8836,12 +9004,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "OffGrid"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "Project_Forge"
       },
       {
@@ -8860,11 +9022,29 @@
   ],
   "observations": [
     {
+      "kind": "new",
+      "message": "New public repositories",
+      "repositories": [
+        "dexter-express",
+        "LoTR_Explorer",
+        "WoT_Explorer"
+      ],
+      "severity": "info"
+    },
+    {
+      "kind": "removed",
+      "message": "No longer in public inventory",
+      "repositories": [
+        "Westcat_Goes_East"
+      ],
+      "severity": "review"
+    },
+    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
+        "DexDictate_MacOS",
         "Repo_Dex",
-        "Westcat_Goes_East",
         "westkitty"
       ],
       "severity": "info"
@@ -15615,7 +15795,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:08Z",
+        "inspected_at": "2026-12-25T17:49:09Z",
         "sources": {},
         "state": "partial"
       },
@@ -16254,7 +16434,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:07Z",
+        "inspected_at": "2026-12-25T17:49:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -16337,7 +16517,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:11Z",
+        "inspected_at": "2026-12-25T17:49:12Z",
         "sources": {},
         "state": "partial"
       },
@@ -16476,7 +16656,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:09Z",
+        "inspected_at": "2026-12-25T17:49:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -16536,7 +16716,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:18Z",
+        "inspected_at": "2026-12-25T17:49:17Z",
         "sources": {},
         "state": "partial"
       },
@@ -17071,7 +17251,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:04Z",
+        "inspected_at": "2026-12-25T17:49:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -17093,11 +17273,8 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
-        "errors": [],
-        "inspected_at": "2026-12-24T17:48:24Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -17589,7 +17766,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:05Z",
+        "inspected_at": "2026-12-25T17:49:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -18090,7 +18267,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:02Z",
+        "inspected_at": "2026-12-25T17:49:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -18136,9 +18313,8 @@
       "id": 1140132780,
       "inspection": {
         "commit_sha": "df8a026338b83a03bb6bea52980d6d2a46c49c25",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-12-22T17:59:32Z",
+        "inspected_at": "2026-12-25T17:49:00Z",
         "sources": {
           "README.md": {
             "blob_sha": "ca6c1b9761fd3f4cc9d24817c901f3c02b627932",
@@ -18154,12 +18330,12 @@
             "url": "https://github.com/westkitty/DexDictate_MacOS/blob/df8a026338b83a03bb6bea52980d6d2a46c49c25/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "4b37d6af9f7c2f8ab79f9d8fb83a91e4bf1113b53ee7a4155fc60e2f0f0cc6e3",
+      "metadata_sha256": "d37907aacf1b5d8fa5d4f39bb6a5ff94d0210dc68a8023ad593a54ab3b0b6c3b",
       "name": "DexDictate_MacOS",
-      "pushed_at": "2026-12-23T04:31:53Z",
+      "pushed_at": "2026-12-25T17:29:47Z",
       "topics": [
         "accessibility",
         "automation",
@@ -18246,10 +18422,8 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -18842,6 +19016,41 @@
       "aliases": [],
       "archived": false,
       "default_branch": "main",
+      "description": "The Dexter Express — Offline WebGL2 Christmas Eve 3D World & Animated Short",
+      "fork": false,
+      "full_name": "westkitty/dexter-express",
+      "id": 1511374047,
+      "inspection": {
+        "commit_sha": "523ef430574e6ee5d751310daba16b2de3a0c50b",
+        "errors": [],
+        "inspected_at": "2026-12-25T17:49:02Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "912913f45c632349b21216b317e141bb60286a8b",
+            "commit_sha": "523ef430574e6ee5d751310daba16b2de3a0c50b",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "3b66f1c6d88119a40210f8d14e85d7015c76263f09e9cbeac432092e4f3d710d",
+            "url": "https://github.com/westkitty/dexter-express/blob/523ef430574e6ee5d751310daba16b2de3a0c50b/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "JavaScript",
+      "metadata_sha256": "28ddf0b870ccfa06f60d0e69087c38b131e6ff83cf76f191f2a798af66c47627",
+      "name": "dexter-express",
+      "pushed_at": "2026-12-25T13:36:04Z",
+      "topics": [],
+      "updated_at": "2026-12-25T12:53:10Z",
+      "url": "https://github.com/westkitty/dexter-express",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
       "description": "Dexter Desk Familiar - a privacy-first, offline pixel desk companion",
       "fork": false,
       "full_name": "westkitty/Dexter_Desk_Familiar",
@@ -18896,7 +19105,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:15Z",
+        "inspected_at": "2026-12-25T17:49:15Z",
         "sources": {},
         "state": "partial"
       },
@@ -19191,7 +19400,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:21Z",
+        "inspected_at": "2026-12-25T17:49:19Z",
         "sources": {},
         "state": "partial"
       },
@@ -20148,7 +20357,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:20Z",
+        "inspected_at": "2026-12-25T17:49:18Z",
         "sources": {},
         "state": "partial"
       },
@@ -20820,7 +21029,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:19Z",
+        "inspected_at": "2026-12-25T17:49:18Z",
         "sources": {},
         "state": "partial"
       },
@@ -21709,6 +21918,63 @@
       "archived": false,
       "default_branch": "main",
       "description": "",
+      "fork": false,
+      "full_name": "westkitty/LoTR_Explorer",
+      "id": 1511022172,
+      "inspection": {
+        "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+        "errors": [],
+        "inspected_at": "2026-12-25T17:49:04Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "d9f96d10a7aee6298c0572bf5aa5cb68875f7e97",
+            "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "93cfa4bf15aafe0e4c44d88afec0fac00491301f0c066efc2cf2cc0034a92685",
+            "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/README.md"
+          },
+          "package.json": {
+            "blob_sha": "1d65d688e631359d40a7be096b2b665aac8ee1d6",
+            "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+            "level": "located",
+            "packages": {
+              "three": {
+                "section": "dependencies"
+              },
+              "typescript": {
+                "section": "devDependencies"
+              },
+              "vite": {
+                "section": "devDependencies"
+              },
+              "vitest": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "69fe536e659e4395a94127f5233e5f584b520a17fa1fd6cbfc85b74565acc3ad",
+            "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "d5f3de18d02980919ac370ad12c8c83f9b3c151c78ea0d9ae452fd9feaa56f25",
+      "name": "LoTR_Explorer",
+      "pushed_at": "2026-12-25T07:19:45Z",
+      "topics": [],
+      "updated_at": "2026-12-25T06:36:34Z",
+      "url": "https://github.com/westkitty/LoTR_Explorer",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
       "fork": true,
       "full_name": "westkitty/media-getter",
       "id": 1218144075,
@@ -21983,7 +22249,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:13Z",
+        "inspected_at": "2026-12-25T17:49:13Z",
         "sources": {},
         "state": "partial"
       },
@@ -22246,10 +22512,8 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -23028,7 +23292,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:01Z",
+        "inspected_at": "2026-12-25T17:49:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -23312,13 +23576,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "b443ffd11bd0fd7a5fb41cacf263d87aac564409",
+        "commit_sha": "e0b91f92b42926c5ce916aa3a27a27ed6785f6da",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:00Z",
+        "inspected_at": "2026-12-25T17:49:02Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "b443ffd11bd0fd7a5fb41cacf263d87aac564409",
+            "commit_sha": "e0b91f92b42926c5ce916aa3a27a27ed6785f6da",
             "formats": {
               "json": [
                 "export"
@@ -23328,15 +23592,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/b443ffd11bd0fd7a5fb41cacf263d87aac564409/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/e0b91f92b42926c5ce916aa3a27a27ed6785f6da/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "20730bc8bb365d3917998dfd807adef6f8294d30b2dfcd24892d2aa4ac4e7280",
+      "metadata_sha256": "aeb41f50c04aed3dbaa641b9eec4bf50fd7d5dffdee2ca0dfe6cc889d2441a66",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-23T17:55:44Z",
+      "pushed_at": "2026-12-24T17:48:26Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -24013,7 +24277,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:10Z",
+        "inspected_at": "2026-12-25T17:49:11Z",
         "sources": {},
         "state": "partial"
       },
@@ -25694,7 +25958,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:22Z",
+        "inspected_at": "2026-12-25T17:49:21Z",
         "sources": {},
         "state": "partial"
       },
@@ -25766,43 +26030,6 @@
       "visibility": "public"
     },
     {
-      "aliases": [
-        "Weatcat_Goes_East"
-      ],
-      "archived": false,
-      "default_branch": "main",
-      "description": "",
-      "fork": false,
-      "full_name": "westkitty/Westcat_Goes_East",
-      "id": 1500937658,
-      "inspection": {
-        "commit_sha": "e36e743435fa88b99be62f68b0a6b1692a6007f7",
-        "errors": [],
-        "inspected_at": "2026-12-24T17:47:58Z",
-        "sources": {
-          "README.md": {
-            "blob_sha": "fb42151786e7d9b599cf6cb5f26cee030255189f",
-            "commit_sha": "e36e743435fa88b99be62f68b0a6b1692a6007f7",
-            "formats": {},
-            "level": "described",
-            "path": "README.md",
-            "referenced_repositories": [],
-            "sha256": "5c32728d3525e796c13acf28d4b3547a9f38930b8815eab1baabed2d0bc885a3",
-            "url": "https://github.com/westkitty/Westcat_Goes_East/blob/e36e743435fa88b99be62f68b0a6b1692a6007f7/README.md"
-          }
-        },
-        "state": "inspected"
-      },
-      "language": "JavaScript",
-      "metadata_sha256": "722f4253359eaf26d095fbc2f3bd6466f3f16f9782b3e9b2ae999f9b7fd40e59",
-      "name": "Westcat_Goes_East",
-      "pushed_at": "2026-12-24T15:22:54Z",
-      "topics": [],
-      "updated_at": "2026-12-17T19:07:16Z",
-      "url": "https://github.com/westkitty/Westcat_Goes_East",
-      "visibility": "public"
-    },
-    {
       "aliases": [],
       "archived": false,
       "default_branch": "main",
@@ -25811,27 +26038,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "599b501f305d5f942158b5af7cf33118beaaaacc",
+        "commit_sha": "944bc86d10213b0da2fa31fdf59a81f8570d8cf9",
         "errors": [],
-        "inspected_at": "2026-12-24T17:47:59Z",
+        "inspected_at": "2026-12-25T17:49:01Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "599b501f305d5f942158b5af7cf33118beaaaacc",
+            "commit_sha": "944bc86d10213b0da2fa31fdf59a81f8570d8cf9",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/599b501f305d5f942158b5af7cf33118beaaaacc/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/944bc86d10213b0da2fa31fdf59a81f8570d8cf9/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "acecb35519b66696ffb486618abcb60910d7cc8521e404223e3a51fd78a02cc1",
+      "metadata_sha256": "b6cfd376e7dd68dc221677383366683ad943ee6edb694923276bc8ea1f68b3d2",
       "name": "westkitty",
-      "pushed_at": "2026-12-23T18:37:48Z",
+      "pushed_at": "2026-12-25T04:29:30Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -25848,7 +26075,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:06Z",
+        "inspected_at": "2026-12-25T17:49:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -26008,7 +26235,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-24T17:48:14Z",
+        "inspected_at": "2026-12-25T17:49:14Z",
         "sources": {},
         "state": "partial"
       },
@@ -26132,6 +26359,63 @@
       "topics": [],
       "updated_at": "2026-09-18T17:05:06Z",
       "url": "https://github.com/westkitty/Worldwalker",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/WoT_Explorer",
+      "id": 1511026515,
+      "inspection": {
+        "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+        "errors": [],
+        "inspected_at": "2026-12-25T17:49:03Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "8765a0e72709c8d349dd15121be9a9fd28c5541c",
+            "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "da39b25c9dcf07eff8ce2c88af30a7615d719dc911b43417cacb86d33c39d3ba",
+            "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/README.md"
+          },
+          "package.json": {
+            "blob_sha": "254812db4661faab71e91306150aef64cc4ad1c8",
+            "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+            "level": "located",
+            "packages": {
+              "three": {
+                "section": "dependencies"
+              },
+              "typescript": {
+                "section": "devDependencies"
+              },
+              "vite": {
+                "section": "devDependencies"
+              },
+              "vitest": {
+                "section": "devDependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "d83f887cbca3a2afe11513171b9d0a8a6a8a181b275580fee8166181d8dd7117",
+            "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "8f6d4167d156ed35b8206623122e186e928dd4a3996f59ec8d870b87c1bf247b",
+      "name": "WoT_Explorer",
+      "pushed_at": "2026-12-25T07:21:54Z",
+      "topics": [],
+      "updated_at": "2026-12-25T07:35:28Z",
+      "url": "https://github.com/westkitty/WoT_Explorer",
       "visibility": "public"
     }
   ],
