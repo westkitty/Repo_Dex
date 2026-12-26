@@ -1,14 +1,14 @@
 {
-  "cumulative_source_repositories": 205,
+  "cumulative_source_repositories": 207,
   "evidence_changed": true,
-  "feed_generated_at": "2026-12-25T17:49:21Z",
-  "last_successful_scan": "2026-12-25T17:49:21Z",
-  "latest_feed_digest": "13e40be7caddf72848b218e37da56e2eea6e94ec314f132937961c6b5eba5648",
+  "feed_generated_at": "2026-12-26T16:53:06Z",
+  "last_successful_scan": "2026-12-26T16:53:06Z",
+  "latest_feed_digest": "80a7200635aa4035fa77076a987dda591190d7de31effd9bc4e12e47d9a3b247",
   "owner": "westkitty",
-  "public_repositories": 264,
-  "run_id": "51824436571",
-  "run_url": "https://github.com/westkitty/Repo_Dex/actions/runs/51824436571",
+  "public_repositories": 266,
+  "run_id": "51978271012",
+  "run_url": "https://github.com/westkitty/Repo_Dex/actions/runs/51978271012",
   "schema": "repo-dex-scan-status/v1",
-  "source_inspected_this_run": 24,
+  "source_inspected_this_run": 23,
   "state": "success"
 }

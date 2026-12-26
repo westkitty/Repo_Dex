@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "e0b91f92b42926c5ce916aa3a27a27ed6785f6da",
+        "commit_sha": "2734a670ff30c88eccf70c32a056e61e11cd0217",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/e0b91f92b42926c5ce916aa3a27a27ed6785f6da/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/2734a670ff30c88eccf70c32a056e61e11cd0217/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -8739,7 +8739,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "d4f7d9c9e11206d61d",
       "kind": "declared-package",
       "repository_id": 1511022172,
@@ -8760,7 +8760,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "0c48078768e56f446b",
       "kind": "declared-package",
       "repository_id": 1511022172,
@@ -8781,7 +8781,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "cd951c000959e23cfa",
       "kind": "declared-package",
       "repository_id": 1511022172,
@@ -8802,7 +8802,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "00337a80b0f6fe47ff",
       "kind": "declared-package",
       "repository_id": 1511022172,
@@ -8823,7 +8823,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "cf5c63de1e19a443ca",
       "kind": "declared-package",
       "repository_id": 1511026515,
@@ -8844,7 +8844,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "246cc6eedd884eea5f",
       "kind": "declared-package",
       "repository_id": 1511026515,
@@ -8865,7 +8865,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "5714737214a2c39d97",
       "kind": "declared-package",
       "repository_id": 1511026515,
@@ -8886,7 +8886,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "ee30c57d600d7b919c",
       "kind": "declared-package",
       "repository_id": 1511026515,
@@ -8903,9 +8903,72 @@
       },
       "statement": "Dependency manifest declares vitest",
       "token": "vitest"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "0bc1d57db0a9afd348",
+      "kind": "declared-package",
+      "repository_id": 1511875102,
+      "source": {
+        "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+        "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+        "level": "located",
+        "mechanism": "declared-package typescript",
+        "path": "package.json",
+        "repository": "DexPose",
+        "repository_id": 1511875102,
+        "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+        "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+      },
+      "statement": "Dependency manifest declares typescript",
+      "token": "typescript"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "located",
+      "freshness": "sampled-head",
+      "id": "bb45f62a4715150103",
+      "kind": "declared-package",
+      "repository_id": 1511875102,
+      "source": {
+        "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+        "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+        "level": "located",
+        "mechanism": "declared-package zod",
+        "path": "package.json",
+        "repository": "DexPose",
+        "repository_id": 1511875102,
+        "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+        "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+      },
+      "statement": "Dependency manifest declares zod",
+      "token": "zod"
+    },
+    {
+      "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
+      "evidence_level": "described",
+      "freshness": "sampled-head",
+      "id": "84f7068fdc60d3e110",
+      "kind": "described-export",
+      "repository_id": 1511875102,
+      "source": {
+        "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+        "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+        "level": "described",
+        "mechanism": "described-export json",
+        "path": "README.md",
+        "repository": "DexPose",
+        "repository_id": 1511875102,
+        "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+        "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+      },
+      "statement": "README describes export of json",
+      "token": "json"
     }
   ],
-  "content_sha256": "13e40be7caddf72848b218e37da56e2eea6e94ec314f132937961c6b5eba5648",
+  "content_sha256": "80a7200635aa4035fa77076a987dda591190d7de31effd9bc4e12e47d9a3b247",
   "delta": {
     "archived": [],
     "changed": [
@@ -8915,13 +8978,10 @@
     ],
     "kind": "incremental",
     "new": [
-      "dexter-express",
-      "LoTR_Explorer",
-      "WoT_Explorer"
+      "DexPose",
+      "m_d_xmas26"
     ],
-    "removed": [
-      "Westcat_Goes_East"
-    ],
+    "removed": [],
     "renamed": []
   },
   "evidence_ladder": [
@@ -8931,13 +8991,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-25T17:49:21Z",
+  "generated_at": "2026-12-26T16:53:06Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 205,
-    "historical_cached_repositories": 199,
-    "inspected_repositories": 24,
-    "public_repositories": 264,
+    "cumulative_source_repositories": 207,
+    "historical_cached_repositories": 202,
+    "inspected_repositories": 23,
+    "public_repositories": 266,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -9004,6 +9064,12 @@
         "errors": [
           "Branch unavailable"
         ],
+        "repository": "OffGrid"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
         "repository": "Project_Forge"
       },
       {
@@ -9025,19 +9091,10 @@
       "kind": "new",
       "message": "New public repositories",
       "repositories": [
-        "dexter-express",
-        "LoTR_Explorer",
-        "WoT_Explorer"
+        "DexPose",
+        "m_d_xmas26"
       ],
       "severity": "info"
-    },
-    {
-      "kind": "removed",
-      "message": "No longer in public inventory",
-      "repositories": [
-        "Westcat_Goes_East"
-      ],
-      "severity": "review"
     },
     {
       "kind": "changed",
@@ -9154,6 +9211,56 @@
     {
       "evidence": [
         {
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "described",
+          "mechanism": "README mentions json export",
+          "path": "README.md",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+        },
+        {
+          "blob_sha": "3492a1623930da895a5b51b11ab7c60c579df847",
+          "commit_sha": "555befc50c35169878abcd325c0186c83800626f",
+          "level": "described",
+          "mechanism": "README mentions json import",
+          "path": "README.md",
+          "repository": "DEX-REACH",
+          "repository_id": 1372212296,
+          "sha256": "89e81d7f50ce623a4abe8abbf7e0d41a49e15c4db070a9ae17c84d63b6dcc404",
+          "url": "https://github.com/westkitty/DEX-REACH/blob/555befc50c35169878abcd325c0186c83800626f/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into DEX-REACH; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
+      "format": "json",
+      "freshness": "historical",
+      "id": "080572a8af92a424c4",
+      "importer": 1372212296,
+      "review": {
+        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
+        "beneficiary_repository_id": 1372212296,
+        "confidence": "untested-hypothesis",
+        "rank": 2,
+        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
+        "skeptical_counterpoints": [
+          "At least one README statement has not been rechecked against current HEAD.",
+          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
+          "No controlled transfer, license or security-compatibility test has been run."
+        ],
+        "tier": "refresh-evidence"
+      },
+      "status": "hypothesis",
+      "title": "Test JSON exchange: DexPose → DEX-REACH",
+      "type": "data-exchange-opportunity",
+      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
+    },
+    {
+      "evidence": [
+        {
           "blob_sha": "4b72f4f74247b1c3ed655bb21ac071c1c04a8180",
           "commit_sha": "45f3da6b629ebd594aa791c5f4e2338a3fdd492b",
           "level": "described",
@@ -9204,38 +9311,38 @@
     {
       "evidence": [
         {
-          "blob_sha": "4b72f4f74247b1c3ed655bb21ac071c1c04a8180",
-          "commit_sha": "45f3da6b629ebd594aa791c5f4e2338a3fdd492b",
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
           "level": "described",
           "mechanism": "README mentions json export",
           "path": "README.md",
-          "repository": "DexStitch",
-          "repository_id": 1154003775,
-          "sha256": "c24f4383cec3122a4787fb71f6a59df979576d4025ee6c7e1a16457f1880af54",
-          "url": "https://github.com/westkitty/DexStitch/blob/45f3da6b629ebd594aa791c5f4e2338a3fdd492b/README.md"
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
         },
         {
-          "blob_sha": "ab689085aecba94179f507dbd4839bc3831dc4a8",
-          "commit_sha": "cb0618693284486c3324b3d972109f07d0fb7339",
+          "blob_sha": "02395ef901f7ee0d4d185166d1cfd68b78cf8250",
+          "commit_sha": "f6a4d8ca4124215ec516ec0038b076cd023a38b4",
           "level": "described",
           "mechanism": "README mentions json import",
           "path": "README.md",
-          "repository": "century_engine",
-          "repository_id": 1389490904,
-          "sha256": "0cb083f4f568d21996cc84801cfa2e6817941391db24133408744a9badbfe6e7",
-          "url": "https://github.com/westkitty/century_engine/blob/cb0618693284486c3324b3d972109f07d0fb7339/README.md"
+          "repository": "Planet_Killer",
+          "repository_id": 1331679207,
+          "sha256": "dabce44371ab5454c9cf2ebaa2fc9d65028ad5e688bc4246d00d316b552658cc",
+          "url": "https://github.com/westkitty/Planet_Killer/blob/f6a4d8ca4124215ec516ec0038b076cd023a38b4/README.md"
         }
       ],
       "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from DexStitch; import it into century_engine; compare expected content and error handling without changing production data.",
-      "exporter": 1154003775,
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into Planet_Killer; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
       "format": "json",
       "freshness": "historical",
-      "id": "207dfca8e541a491f3",
-      "importer": 1389490904,
+      "id": "24dd929ce5f437eaa2",
+      "importer": 1331679207,
       "review": {
         "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1389490904,
+        "beneficiary_repository_id": 1331679207,
         "confidence": "untested-hypothesis",
         "rank": 2,
         "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
@@ -9247,7 +9354,57 @@
         "tier": "refresh-evidence"
       },
       "status": "hypothesis",
-      "title": "Test JSON exchange: DexStitch → century_engine",
+      "title": "Test JSON exchange: DexPose → Planet_Killer",
+      "type": "data-exchange-opportunity",
+      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
+    },
+    {
+      "evidence": [
+        {
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "described",
+          "mechanism": "README mentions json export",
+          "path": "README.md",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+        },
+        {
+          "blob_sha": "7eec55361f1d3eabcb03c38a619bbf95f66f6bd4",
+          "commit_sha": "54d1dcf79c6d947a32fc461ca135de862fdf9a80",
+          "level": "described",
+          "mechanism": "README mentions json import",
+          "path": "README.md",
+          "repository": "EndlessGrok",
+          "repository_id": 1270793728,
+          "sha256": "17dcd993007ffbe3e85b1b2b4dca0ef981cfc3d416853c4380efd6862562763b",
+          "url": "https://github.com/westkitty/EndlessGrok/blob/54d1dcf79c6d947a32fc461ca135de862fdf9a80/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into EndlessGrok; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
+      "format": "json",
+      "freshness": "historical",
+      "id": "2a55c98ac8aaa39b19",
+      "importer": 1270793728,
+      "review": {
+        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
+        "beneficiary_repository_id": 1270793728,
+        "confidence": "untested-hypothesis",
+        "rank": 2,
+        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
+        "skeptical_counterpoints": [
+          "At least one README statement has not been rechecked against current HEAD.",
+          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
+          "No controlled transfer, license or security-compatibility test has been run."
+        ],
+        "tier": "refresh-evidence"
+      },
+      "status": "hypothesis",
+      "title": "Test JSON exchange: DexPose → EndlessGrok",
       "type": "data-exchange-opportunity",
       "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
     },
@@ -9354,65 +9511,15 @@
     {
       "evidence": [
         {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
           "level": "described",
           "mechanism": "README mentions json export",
           "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
-        },
-        {
-          "blob_sha": "010931240478a0360c2c96dcc13545b06f5f2823",
-          "commit_sha": "f776e6182a7fc0fe27ef9e573be83eaa1ca0bbd3",
-          "level": "described",
-          "mechanism": "README mentions json import",
-          "path": "README.md",
-          "repository": "Starsilk_Map_of_the_All",
-          "repository_id": 1423870988,
-          "sha256": "8056d9c155b4d078d5f3b28f527d93939014723041c53dff36ec39547b552684",
-          "url": "https://github.com/westkitty/Starsilk_Map_of_the_All/blob/f776e6182a7fc0fe27ef9e573be83eaa1ca0bbd3/README.md"
-        }
-      ],
-      "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into Starsilk_Map_of_the_All; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
-      "format": "json",
-      "freshness": "historical",
-      "id": "47a296d6e7de75e767",
-      "importer": 1423870988,
-      "review": {
-        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1423870988,
-        "confidence": "untested-hypothesis",
-        "rank": 2,
-        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
-        "skeptical_counterpoints": [
-          "At least one README statement has not been rechecked against current HEAD.",
-          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
-          "No controlled transfer, license or security-compatibility test has been run."
-        ],
-        "tier": "refresh-evidence"
-      },
-      "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → Starsilk_Map_of_the_All",
-      "type": "data-exchange-opportunity",
-      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
-    },
-    {
-      "evidence": [
-        {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
-          "level": "described",
-          "mechanism": "README mentions json export",
-          "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
         },
         {
           "blob_sha": "a8fe9c626593fd016863b23d1c44ed15ea2568b9",
@@ -9427,11 +9534,11 @@
         }
       ],
       "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into Weaselworks; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into Weaselworks; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
       "format": "json",
       "freshness": "historical",
-      "id": "5aa95972775e9488e9",
+      "id": "42fe5a5038378b6ff4",
       "importer": 1370002247,
       "review": {
         "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
@@ -9447,7 +9554,7 @@
         "tier": "refresh-evidence"
       },
       "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → Weaselworks",
+      "title": "Test JSON exchange: DexPose → Weaselworks",
       "type": "data-exchange-opportunity",
       "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
     },
@@ -9854,56 +9961,6 @@
     {
       "evidence": [
         {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
-          "level": "described",
-          "mechanism": "README mentions json export",
-          "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
-        },
-        {
-          "blob_sha": "fc229ed92a5e46b0bb2b7f7df523d6323c76f505",
-          "commit_sha": "3acd1e7bd74826132fd68324c8afa30fd501217a",
-          "level": "described",
-          "mechanism": "README mentions json import",
-          "path": "README.md",
-          "repository": "Genex_Plugins",
-          "repository_id": 1414017527,
-          "sha256": "dc06146e70f863445a9e438724544e821c7c0ba5c938a8c74de513f187400985",
-          "url": "https://github.com/westkitty/Genex_Plugins/blob/3acd1e7bd74826132fd68324c8afa30fd501217a/README.md"
-        }
-      ],
-      "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into Genex_Plugins; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
-      "format": "json",
-      "freshness": "historical",
-      "id": "92dd974093aa7189e1",
-      "importer": 1414017527,
-      "review": {
-        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1414017527,
-        "confidence": "untested-hypothesis",
-        "rank": 2,
-        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
-        "skeptical_counterpoints": [
-          "At least one README statement has not been rechecked against current HEAD.",
-          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
-          "No controlled transfer, license or security-compatibility test has been run."
-        ],
-        "tier": "refresh-evidence"
-      },
-      "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → Genex_Plugins",
-      "type": "data-exchange-opportunity",
-      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
-    },
-    {
-      "evidence": [
-        {
           "blob_sha": "3492a1623930da895a5b51b11ab7c60c579df847",
           "commit_sha": "555befc50c35169878abcd325c0186c83800626f",
           "level": "described",
@@ -9954,38 +10011,38 @@
     {
       "evidence": [
         {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
           "level": "described",
           "mechanism": "README mentions json export",
           "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
         },
         {
-          "blob_sha": "3492a1623930da895a5b51b11ab7c60c579df847",
-          "commit_sha": "555befc50c35169878abcd325c0186c83800626f",
+          "blob_sha": "fc229ed92a5e46b0bb2b7f7df523d6323c76f505",
+          "commit_sha": "3acd1e7bd74826132fd68324c8afa30fd501217a",
           "level": "described",
           "mechanism": "README mentions json import",
           "path": "README.md",
-          "repository": "DEX-REACH",
-          "repository_id": 1372212296,
-          "sha256": "89e81d7f50ce623a4abe8abbf7e0d41a49e15c4db070a9ae17c84d63b6dcc404",
-          "url": "https://github.com/westkitty/DEX-REACH/blob/555befc50c35169878abcd325c0186c83800626f/README.md"
+          "repository": "Genex_Plugins",
+          "repository_id": 1414017527,
+          "sha256": "dc06146e70f863445a9e438724544e821c7c0ba5c938a8c74de513f187400985",
+          "url": "https://github.com/westkitty/Genex_Plugins/blob/3acd1e7bd74826132fd68324c8afa30fd501217a/README.md"
         }
       ],
       "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into DEX-REACH; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into Genex_Plugins; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
       "format": "json",
       "freshness": "historical",
-      "id": "a282ac5c77ac950d9a",
-      "importer": 1372212296,
+      "id": "a04096729f7c9edc87",
+      "importer": 1414017527,
       "review": {
         "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1372212296,
+        "beneficiary_repository_id": 1414017527,
         "confidence": "untested-hypothesis",
         "rank": 2,
         "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
@@ -9997,7 +10054,7 @@
         "tier": "refresh-evidence"
       },
       "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → DEX-REACH",
+      "title": "Test JSON exchange: DexPose → Genex_Plugins",
       "type": "data-exchange-opportunity",
       "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
     },
@@ -10054,56 +10111,6 @@
     {
       "evidence": [
         {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
-          "level": "described",
-          "mechanism": "README mentions json export",
-          "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
-        },
-        {
-          "blob_sha": "7eec55361f1d3eabcb03c38a619bbf95f66f6bd4",
-          "commit_sha": "54d1dcf79c6d947a32fc461ca135de862fdf9a80",
-          "level": "described",
-          "mechanism": "README mentions json import",
-          "path": "README.md",
-          "repository": "EndlessGrok",
-          "repository_id": 1270793728,
-          "sha256": "17dcd993007ffbe3e85b1b2b4dca0ef981cfc3d416853c4380efd6862562763b",
-          "url": "https://github.com/westkitty/EndlessGrok/blob/54d1dcf79c6d947a32fc461ca135de862fdf9a80/README.md"
-        }
-      ],
-      "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into EndlessGrok; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
-      "format": "json",
-      "freshness": "historical",
-      "id": "ab122d57b335b1be78",
-      "importer": 1270793728,
-      "review": {
-        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1270793728,
-        "confidence": "untested-hypothesis",
-        "rank": 2,
-        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
-        "skeptical_counterpoints": [
-          "At least one README statement has not been rechecked against current HEAD.",
-          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
-          "No controlled transfer, license or security-compatibility test has been run."
-        ],
-        "tier": "refresh-evidence"
-      },
-      "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → EndlessGrok",
-      "type": "data-exchange-opportunity",
-      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
-    },
-    {
-      "evidence": [
-        {
           "blob_sha": "3492a1623930da895a5b51b11ab7c60c579df847",
           "commit_sha": "555befc50c35169878abcd325c0186c83800626f",
           "level": "described",
@@ -10154,56 +10161,6 @@
     {
       "evidence": [
         {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
-          "level": "described",
-          "mechanism": "README mentions json export",
-          "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
-        },
-        {
-          "blob_sha": "02395ef901f7ee0d4d185166d1cfd68b78cf8250",
-          "commit_sha": "f6a4d8ca4124215ec516ec0038b076cd023a38b4",
-          "level": "described",
-          "mechanism": "README mentions json import",
-          "path": "README.md",
-          "repository": "Planet_Killer",
-          "repository_id": 1331679207,
-          "sha256": "dabce44371ab5454c9cf2ebaa2fc9d65028ad5e688bc4246d00d316b552658cc",
-          "url": "https://github.com/westkitty/Planet_Killer/blob/f6a4d8ca4124215ec516ec0038b076cd023a38b4/README.md"
-        }
-      ],
-      "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into Planet_Killer; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
-      "format": "json",
-      "freshness": "historical",
-      "id": "ad3a25c244686be7f0",
-      "importer": 1331679207,
-      "review": {
-        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1331679207,
-        "confidence": "untested-hypothesis",
-        "rank": 2,
-        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
-        "skeptical_counterpoints": [
-          "At least one README statement has not been rechecked against current HEAD.",
-          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
-          "No controlled transfer, license or security-compatibility test has been run."
-        ],
-        "tier": "refresh-evidence"
-      },
-      "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → Planet_Killer",
-      "type": "data-exchange-opportunity",
-      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
-    },
-    {
-      "evidence": [
-        {
           "blob_sha": "e61272103ef23e34b07ab81d953762dc04e26c4b",
           "commit_sha": "03ae3257c8bf727e856b39511f15478375f47c92",
           "level": "described",
@@ -10248,6 +10205,56 @@
       },
       "status": "hypothesis",
       "title": "Test JSON exchange: DEX_Meme_Factory → Planet_Killer",
+      "type": "data-exchange-opportunity",
+      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
+    },
+    {
+      "evidence": [
+        {
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "described",
+          "mechanism": "README mentions json export",
+          "path": "README.md",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+        },
+        {
+          "blob_sha": "010931240478a0360c2c96dcc13545b06f5f2823",
+          "commit_sha": "f776e6182a7fc0fe27ef9e573be83eaa1ca0bbd3",
+          "level": "described",
+          "mechanism": "README mentions json import",
+          "path": "README.md",
+          "repository": "Starsilk_Map_of_the_All",
+          "repository_id": 1423870988,
+          "sha256": "8056d9c155b4d078d5f3b28f527d93939014723041c53dff36ec39547b552684",
+          "url": "https://github.com/westkitty/Starsilk_Map_of_the_All/blob/f776e6182a7fc0fe27ef9e573be83eaa1ca0bbd3/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into Starsilk_Map_of_the_All; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
+      "format": "json",
+      "freshness": "historical",
+      "id": "c25b90bdb76693e18c",
+      "importer": 1423870988,
+      "review": {
+        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
+        "beneficiary_repository_id": 1423870988,
+        "confidence": "untested-hypothesis",
+        "rank": 2,
+        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
+        "skeptical_counterpoints": [
+          "At least one README statement has not been rechecked against current HEAD.",
+          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
+          "No controlled transfer, license or security-compatibility test has been run."
+        ],
+        "tier": "refresh-evidence"
+      },
+      "status": "hypothesis",
+      "title": "Test JSON exchange: DexPose → Starsilk_Map_of_the_All",
       "type": "data-exchange-opportunity",
       "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
     },
@@ -10354,56 +10361,6 @@
     {
       "evidence": [
         {
-          "blob_sha": "efa52a4220842cc89ce60ea2e2c73ebd3b20f008",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
-          "level": "described",
-          "mechanism": "README mentions json export",
-          "path": "README.md",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "f6ca302c3bbc1d171656a0f57190c3e82384a3a0d804ecd6bf67a76ff0c2d225",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/README.md"
-        },
-        {
-          "blob_sha": "9dfadc4b6a549bdea1ec453bbc2b0b6fcdffd517",
-          "commit_sha": "62dd4b645312181f2a63832097a3d77cb6e39d0a",
-          "level": "described",
-          "mechanism": "README mentions json import",
-          "path": "README.md",
-          "repository": "DexEnhance",
-          "repository_id": 1172182936,
-          "sha256": "ad64abfbc8c4a3778a4d7a1d3a796c1af6cfaba9f887e0917c356e288e282528",
-          "url": "https://github.com/westkitty/DexEnhance/blob/62dd4b645312181f2a63832097a3d77cb6e39d0a/README.md"
-        }
-      ],
-      "evidence_level": "described",
-      "experiment": "Export a non-sensitive example JSON from Dex_Parse; import it into DexEnhance; compare expected content and error handling without changing production data.",
-      "exporter": 1443660930,
-      "format": "json",
-      "freshness": "historical",
-      "id": "d4061883f0aa6a4730",
-      "importer": 1172182936,
-      "review": {
-        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
-        "beneficiary_repository_id": 1172182936,
-        "confidence": "untested-hypothesis",
-        "rank": 2,
-        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
-        "skeptical_counterpoints": [
-          "At least one README statement has not been rechecked against current HEAD.",
-          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
-          "No controlled transfer, license or security-compatibility test has been run."
-        ],
-        "tier": "refresh-evidence"
-      },
-      "status": "hypothesis",
-      "title": "Test JSON exchange: Dex_Parse → DexEnhance",
-      "type": "data-exchange-opportunity",
-      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
-    },
-    {
-      "evidence": [
-        {
           "blob_sha": "4b72f4f74247b1c3ed655bb21ac071c1c04a8180",
           "commit_sha": "45f3da6b629ebd594aa791c5f4e2338a3fdd492b",
           "level": "described",
@@ -10454,6 +10411,56 @@
     {
       "evidence": [
         {
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "described",
+          "mechanism": "README mentions json export",
+          "path": "README.md",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+        },
+        {
+          "blob_sha": "ab689085aecba94179f507dbd4839bc3831dc4a8",
+          "commit_sha": "cb0618693284486c3324b3d972109f07d0fb7339",
+          "level": "described",
+          "mechanism": "README mentions json import",
+          "path": "README.md",
+          "repository": "century_engine",
+          "repository_id": 1389490904,
+          "sha256": "0cb083f4f568d21996cc84801cfa2e6817941391db24133408744a9badbfe6e7",
+          "url": "https://github.com/westkitty/century_engine/blob/cb0618693284486c3324b3d972109f07d0fb7339/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into century_engine; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
+      "format": "json",
+      "freshness": "historical",
+      "id": "e5afd98eaad67b6c04",
+      "importer": 1389490904,
+      "review": {
+        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
+        "beneficiary_repository_id": 1389490904,
+        "confidence": "untested-hypothesis",
+        "rank": 2,
+        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
+        "skeptical_counterpoints": [
+          "At least one README statement has not been rechecked against current HEAD.",
+          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
+          "No controlled transfer, license or security-compatibility test has been run."
+        ],
+        "tier": "refresh-evidence"
+      },
+      "status": "hypothesis",
+      "title": "Test JSON exchange: DexPose → century_engine",
+      "type": "data-exchange-opportunity",
+      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
+    },
+    {
+      "evidence": [
+        {
           "blob_sha": "e61272103ef23e34b07ab81d953762dc04e26c4b",
           "commit_sha": "03ae3257c8bf727e856b39511f15478375f47c92",
           "level": "described",
@@ -10498,6 +10505,56 @@
       },
       "status": "hypothesis",
       "title": "Test JSON exchange: DEX_Meme_Factory → EndlessGrok",
+      "type": "data-exchange-opportunity",
+      "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
+    },
+    {
+      "evidence": [
+        {
+          "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "described",
+          "mechanism": "README mentions json export",
+          "path": "README.md",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+        },
+        {
+          "blob_sha": "9dfadc4b6a549bdea1ec453bbc2b0b6fcdffd517",
+          "commit_sha": "62dd4b645312181f2a63832097a3d77cb6e39d0a",
+          "level": "described",
+          "mechanism": "README mentions json import",
+          "path": "README.md",
+          "repository": "DexEnhance",
+          "repository_id": 1172182936,
+          "sha256": "ad64abfbc8c4a3778a4d7a1d3a796c1af6cfaba9f887e0917c356e288e282528",
+          "url": "https://github.com/westkitty/DexEnhance/blob/62dd4b645312181f2a63832097a3d77cb6e39d0a/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "experiment": "Export a non-sensitive example JSON from DexPose; import it into DexEnhance; compare expected content and error handling without changing production data.",
+      "exporter": 1511875102,
+      "format": "json",
+      "freshness": "historical",
+      "id": "ef89b592d691b82233",
+      "importer": 1172182936,
+      "review": {
+        "acceptance_test": "Export a disposable, non-sensitive fixture; import into an isolated target; verify round-trip semantics, reject unsafe content and record exact versions.",
+        "beneficiary_repository_id": 1172182936,
+        "confidence": "untested-hypothesis",
+        "rank": 2,
+        "rejection_criterion": "Reject reuse if formats only share a name or the import loses required structure.",
+        "skeptical_counterpoints": [
+          "At least one README statement has not been rechecked against current HEAD.",
+          "Matching format words do not prove matching schemas, semantics, units or binary encoding.",
+          "No controlled transfer, license or security-compatibility test has been run."
+        ],
+        "tier": "refresh-evidence"
+      },
+      "status": "hypothesis",
+      "title": "Test JSON exchange: DexPose → DexEnhance",
       "type": "data-exchange-opportunity",
       "why": "The two READMEs mention JSON export and import respectively. These are textual claims only. Actual input/output semantics, implementation, licensing and compatibility are unverified."
     },
@@ -10895,6 +10952,41 @@
       "type": "readme-reference"
     },
     {
+      "a": 1359522603,
+      "b": 1511875102,
+      "evidence": [
+        {
+          "blob_sha": "95e360dccc37e7a773080d5a9b215bb41815c87f",
+          "commit_sha": "9279fc91bc9f5a0aec3c1a505b27fd06dae4456c",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "dash_ledger_grok",
+          "repository_id": 1359522603,
+          "sha256": "fbfc3a0edc80a05e881d15c93e1431000b9ec68e48ee91f5971b53546db1b977",
+          "url": "https://github.com/westkitty/dash_ledger_grok/blob/9279fc91bc9f5a0aec3c1a505b27fd06dae4456c/package.json"
+        },
+        {
+          "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare zod. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "11388d1c7ff7d8c57b",
+      "mechanism": "Zod",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1305269701,
       "b": 1443660930,
       "evidence": [
@@ -11101,6 +11193,41 @@
       "freshness": "historical",
       "id": "1a3c54c60992c074e1",
       "mechanism": "React",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1443660930,
+      "b": 1511875102,
+      "evidence": [
+        {
+          "blob_sha": "03d9f54a2e5622f120aaf5a5c2b5b7bff32eefef",
+          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "Dex_Parse",
+          "repository_id": 1443660930,
+          "sha256": "242f0d6378a0509d5db2657cc6ef7a50b29fa41f839282c7dbe74e7016da74cc",
+          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/package.json"
+        },
+        {
+          "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare zod. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "1e8610a5f2c98041c3",
+      "mechanism": "Zod",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -11971,6 +12098,76 @@
       "type": "shared-technology"
     },
     {
+      "a": 1511875102,
+      "b": 1228949715,
+      "evidence": [
+        {
+          "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+        },
+        {
+          "blob_sha": "1dc4299f46ce16a9827c1546bdadd64931670f14",
+          "commit_sha": "b90a314d51aa75d9619f4070855463b3d4023ccb",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "https-github.com-westkitty-DexDraw_Redux",
+          "repository_id": 1228949715,
+          "sha256": "0a15513863cadb47b0a54216b3bae85e60bf18ed1888be4c38ecc0e3c7e29d64",
+          "url": "https://github.com/westkitty/https-github.com-westkitty-DexDraw_Redux/blob/b90a314d51aa75d9619f4070855463b3d4023ccb/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare zod. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "4fc688d8b1ae81a3d2",
+      "mechanism": "Zod",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1411117169,
+      "b": 1228371565,
+      "evidence": [
+        {
+          "blob_sha": "8567d16b13e7535faa02b261d0c9548997dd6a53",
+          "commit_sha": "94da60e3f37c535d1e90d1448cc3e82dbe1fbfa8",
+          "level": "located",
+          "mechanism": "package @vitejs/plugin-react",
+          "path": "package.json",
+          "repository": "DEX_Voice_Monologue",
+          "repository_id": 1411117169,
+          "sha256": "a08978696c4d5aae0f87900ec6d654a63ca665389b509238dc25f99d9bc2411c",
+          "url": "https://github.com/westkitty/DEX_Voice_Monologue/blob/94da60e3f37c535d1e90d1448cc3e82dbe1fbfa8/package.json"
+        },
+        {
+          "blob_sha": "bf4117872227a4083ae1517729723a39468b3a36",
+          "commit_sha": "19991832d4b7d7dc244e47081f62eb71d2994096",
+          "level": "located",
+          "mechanism": "package @vitejs/plugin-react",
+          "path": "package.json",
+          "repository": "DnDex_Redux",
+          "repository_id": 1228371565,
+          "sha256": "32a78ea91bc25a8cd14fbf2f2800c96b0906fd31b3f12977d9cc213dfbaedb43",
+          "url": "https://github.com/westkitty/DnDex_Redux/blob/19991832d4b7d7dc244e47081f62eb71d2994096/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare @vitejs/plugin-react. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "5254600608b95b7db6",
+      "mechanism": "Vite React plugin",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
       "a": 1389490904,
       "b": 1215328628,
       "evidence": [
@@ -12282,6 +12479,41 @@
       "freshness": "historical",
       "id": "7cb8eca5f04a57e9be",
       "mechanism": "Playwright",
+      "status": "documented",
+      "type": "shared-technology"
+    },
+    {
+      "a": 1372212296,
+      "b": 1511875102,
+      "evidence": [
+        {
+          "blob_sha": "9ac54c84f06adcceafd78fa71453cb4b466b1aac",
+          "commit_sha": "555befc50c35169878abcd325c0186c83800626f",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "DEX-REACH",
+          "repository_id": 1372212296,
+          "sha256": "0bc77341da974225d333fbda413f9e02162ff5ed527b328f81ecc5a4e36262f5",
+          "url": "https://github.com/westkitty/DEX-REACH/blob/555befc50c35169878abcd325c0186c83800626f/package.json"
+        },
+        {
+          "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+          "level": "located",
+          "mechanism": "package zod",
+          "path": "package.json",
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+        }
+      ],
+      "evidence_level": "located",
+      "explanation": "Both pinned package.json manifests declare zod. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
+      "freshness": "historical",
+      "id": "7ee4c62fe8154f06a1",
+      "mechanism": "Zod",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -12765,36 +12997,36 @@
       "type": "shared-technology"
     },
     {
-      "a": 1359522603,
-      "b": 1228949715,
+      "a": 1511875102,
+      "b": 1414040676,
       "evidence": [
         {
-          "blob_sha": "95e360dccc37e7a773080d5a9b215bb41815c87f",
-          "commit_sha": "9279fc91bc9f5a0aec3c1a505b27fd06dae4456c",
+          "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+          "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
           "level": "located",
           "mechanism": "package zod",
           "path": "package.json",
-          "repository": "dash_ledger_grok",
-          "repository_id": 1359522603,
-          "sha256": "fbfc3a0edc80a05e881d15c93e1431000b9ec68e48ee91f5971b53546db1b977",
-          "url": "https://github.com/westkitty/dash_ledger_grok/blob/9279fc91bc9f5a0aec3c1a505b27fd06dae4456c/package.json"
+          "repository": "DexPose",
+          "repository_id": 1511875102,
+          "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+          "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
         },
         {
-          "blob_sha": "1dc4299f46ce16a9827c1546bdadd64931670f14",
-          "commit_sha": "b90a314d51aa75d9619f4070855463b3d4023ccb",
+          "blob_sha": "f0b476ab223c80f85bcdb91c66be41fe9a6f479a",
+          "commit_sha": "b3454bfd735406c4d6ae9aafe612ff4a6f93ab2d",
           "level": "located",
           "mechanism": "package zod",
           "path": "package.json",
-          "repository": "https-github.com-westkitty-DexDraw_Redux",
-          "repository_id": 1228949715,
-          "sha256": "0a15513863cadb47b0a54216b3bae85e60bf18ed1888be4c38ecc0e3c7e29d64",
-          "url": "https://github.com/westkitty/https-github.com-westkitty-DexDraw_Redux/blob/b90a314d51aa75d9619f4070855463b3d4023ccb/package.json"
+          "repository": "Multiverse_Simulator",
+          "repository_id": 1414040676,
+          "sha256": "641995ab0b5010b615c80cc7a02c6d10986cd9a27957914e1f8d27afbb092cb4",
+          "url": "https://github.com/westkitty/Multiverse_Simulator/blob/b3454bfd735406c4d6ae9aafe612ff4a6f93ab2d/package.json"
         }
       ],
       "evidence_level": "located",
       "explanation": "Both pinned package.json manifests declare zod. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
       "freshness": "historical",
-      "id": "9f9d089960a93cb25f",
+      "id": "9dee323686186cb75b",
       "mechanism": "Zod",
       "status": "documented",
       "type": "shared-technology"
@@ -12938,6 +13170,30 @@
       "mechanism": "Three.js",
       "status": "documented",
       "type": "shared-technology"
+    },
+    {
+      "a": 1511671749,
+      "b": 1490246933,
+      "evidence": [
+        {
+          "blob_sha": "4cc96a27b0c0ea82d2124dd4cff581181faeba12",
+          "commit_sha": "153675fcd870ad5b52eece2e5f8af067b73dc849",
+          "level": "described",
+          "mechanism": "explicit GitHub repository URL",
+          "path": "README.md",
+          "repository": "m_d_xmas26",
+          "repository_id": 1511671749,
+          "sha256": "3dbe12d4c1f6aa1454d48ec3e8b50ee55e91212a4833060c410db6914df68d86",
+          "url": "https://github.com/westkitty/m_d_xmas26/blob/153675fcd870ad5b52eece2e5f8af067b73dc849/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "explanation": "m_d_xmas26 README links to Project-Template. A documentation link does not establish a software dependency or approved integration.",
+      "freshness": "sampled-head",
+      "id": "a3a13a820112914476",
+      "mechanism": "explicit repository URL",
+      "status": "documented",
+      "type": "readme-reference"
     },
     {
       "a": 1508627713,
@@ -13614,41 +13870,6 @@
       "freshness": "historical",
       "id": "c427c24f1686d4f7cc",
       "mechanism": "Playwright",
-      "status": "documented",
-      "type": "shared-technology"
-    },
-    {
-      "a": 1443660930,
-      "b": 1215328628,
-      "evidence": [
-        {
-          "blob_sha": "03d9f54a2e5622f120aaf5a5c2b5b7bff32eefef",
-          "commit_sha": "39fe4079ddda4efd8ac2800ecb2c328c8fc17466",
-          "level": "located",
-          "mechanism": "package @vitejs/plugin-react",
-          "path": "package.json",
-          "repository": "Dex_Parse",
-          "repository_id": 1443660930,
-          "sha256": "242f0d6378a0509d5db2657cc6ef7a50b29fa41f839282c7dbe74e7016da74cc",
-          "url": "https://github.com/westkitty/Dex_Parse/blob/39fe4079ddda4efd8ac2800ecb2c328c8fc17466/package.json"
-        },
-        {
-          "blob_sha": "bf4117872227a4083ae1517729723a39468b3a36",
-          "commit_sha": "cdc8ba17e67e70b029182e1ada7fa4ad3a7839b8",
-          "level": "located",
-          "mechanism": "package @vitejs/plugin-react",
-          "path": "package.json",
-          "repository": "DnDex",
-          "repository_id": 1215328628,
-          "sha256": "32a78ea91bc25a8cd14fbf2f2800c96b0906fd31b3f12977d9cc213dfbaedb43",
-          "url": "https://github.com/westkitty/DnDex/blob/cdc8ba17e67e70b029182e1ada7fa4ad3a7839b8/package.json"
-        }
-      ],
-      "evidence_level": "located",
-      "explanation": "Both pinned package.json manifests declare @vitejs/plugin-react. This proves a shared package name, not code reuse, compatibility or a dependency between these projects. A historical-marked edge has at least one source whose current HEAD was not rechecked.",
-      "freshness": "historical",
-      "id": "c6110fbc68056d6932",
-      "mechanism": "Vite React plugin",
       "status": "documented",
       "type": "shared-technology"
     },
@@ -15795,7 +16016,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:09Z",
+        "inspected_at": "2026-12-26T16:52:55Z",
         "sources": {},
         "state": "partial"
       },
@@ -16434,7 +16655,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:08Z",
+        "inspected_at": "2026-12-26T16:52:55Z",
         "sources": {},
         "state": "partial"
       },
@@ -16517,7 +16738,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:12Z",
+        "inspected_at": "2026-12-26T16:52:58Z",
         "sources": {},
         "state": "partial"
       },
@@ -16656,7 +16877,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:10Z",
+        "inspected_at": "2026-12-26T16:52:56Z",
         "sources": {},
         "state": "partial"
       },
@@ -16716,7 +16937,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:17Z",
+        "inspected_at": "2026-12-26T16:53:02Z",
         "sources": {},
         "state": "partial"
       },
@@ -17251,7 +17472,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:06Z",
+        "inspected_at": "2026-12-26T16:52:52Z",
         "sources": {},
         "state": "partial"
       },
@@ -17273,7 +17494,7 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "historical_commit_sha": "",
         "state": "not-selected"
       },
       "language": "HTML",
@@ -17766,7 +17987,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:07Z",
+        "inspected_at": "2026-12-26T16:52:53Z",
         "sources": {},
         "state": "partial"
       },
@@ -18267,7 +18488,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:05Z",
+        "inspected_at": "2026-12-26T16:52:52Z",
         "sources": {},
         "state": "partial"
       },
@@ -18333,9 +18554,9 @@
         "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "d37907aacf1b5d8fa5d4f39bb6a5ff94d0210dc68a8023ad593a54ab3b0b6c3b",
+      "metadata_sha256": "88256919961024721c66cf4de907a453df04a3965bdd2ef9dc91e049574da160",
       "name": "DexDictate_MacOS",
-      "pushed_at": "2026-12-25T17:29:47Z",
+      "pushed_at": "2026-12-26T07:15:50Z",
       "topics": [
         "accessibility",
         "automation",
@@ -18824,6 +19045,61 @@
       "default_branch": "main",
       "description": "",
       "fork": false,
+      "full_name": "westkitty/DexPose",
+      "id": 1511875102,
+      "inspection": {
+        "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+        "errors": [],
+        "inspected_at": "2026-12-26T16:52:49Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "cb3767e0cdeb2bb5d06f089832476d74c00bbe9d",
+            "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+            "formats": {
+              "json": [
+                "export"
+              ]
+            },
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "9a2c07911a11f9409d472d8ea9bfe430141d46f00c148aa2ad5896d05e0f9dbc",
+            "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/README.md"
+          },
+          "package.json": {
+            "blob_sha": "ef5ffc154f1025128515f3aeba843e58145c29c7",
+            "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+            "level": "located",
+            "packages": {
+              "typescript": {
+                "section": "devDependencies"
+              },
+              "zod": {
+                "section": "dependencies"
+              }
+            },
+            "path": "package.json",
+            "sha256": "894906824ea0640a544a464693e16efed65edbb911264864aaa40f6be618aec0",
+            "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "TypeScript",
+      "metadata_sha256": "a03d2507ffdb14cc52a506af882b7701171405e77b3557b35e17f1c20974eda2",
+      "name": "DexPose",
+      "pushed_at": "2026-12-26T07:31:36Z",
+      "topics": [],
+      "updated_at": "2026-12-26T08:22:34Z",
+      "url": "https://github.com/westkitty/DexPose",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
       "full_name": "westkitty/DexSort",
       "id": 1268812306,
       "inspection": {
@@ -19022,6 +19298,7 @@
       "id": 1511374047,
       "inspection": {
         "commit_sha": "523ef430574e6ee5d751310daba16b2de3a0c50b",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-25T17:49:02Z",
         "sources": {
@@ -19036,7 +19313,7 @@
             "url": "https://github.com/westkitty/dexter-express/blob/523ef430574e6ee5d751310daba16b2de3a0c50b/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "JavaScript",
       "metadata_sha256": "28ddf0b870ccfa06f60d0e69087c38b131e6ff83cf76f191f2a798af66c47627",
@@ -19105,7 +19382,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:15Z",
+        "inspected_at": "2026-12-26T16:53:01Z",
         "sources": {},
         "state": "partial"
       },
@@ -19400,7 +19677,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:19Z",
+        "inspected_at": "2026-12-26T16:53:05Z",
         "sources": {},
         "state": "partial"
       },
@@ -20357,7 +20634,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:18Z",
+        "inspected_at": "2026-12-26T16:53:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -21029,7 +21306,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:18Z",
+        "inspected_at": "2026-12-26T16:53:03Z",
         "sources": {},
         "state": "partial"
       },
@@ -21923,6 +22200,7 @@
       "id": 1511022172,
       "inspection": {
         "commit_sha": "c3a0b66055057e779f7aaee3c571dedc12051ac9",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-25T17:49:04Z",
         "sources": {
@@ -21959,7 +22237,7 @@
             "url": "https://github.com/westkitty/LoTR_Explorer/blob/c3a0b66055057e779f7aaee3c571dedc12051ac9/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "d5f3de18d02980919ac370ad12c8c83f9b3c151c78ea0d9ae452fd9feaa56f25",
@@ -21968,6 +22246,43 @@
       "topics": [],
       "updated_at": "2026-12-25T06:36:34Z",
       "url": "https://github.com/westkitty/LoTR_Explorer",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/m_d_xmas26",
+      "id": 1511671749,
+      "inspection": {
+        "commit_sha": "153675fcd870ad5b52eece2e5f8af067b73dc849",
+        "errors": [],
+        "inspected_at": "2026-12-26T16:52:50Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "4cc96a27b0c0ea82d2124dd4cff581181faeba12",
+            "commit_sha": "153675fcd870ad5b52eece2e5f8af067b73dc849",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [
+              "Project-Template"
+            ],
+            "sha256": "3dbe12d4c1f6aa1454d48ec3e8b50ee55e91212a4833060c410db6914df68d86",
+            "url": "https://github.com/westkitty/m_d_xmas26/blob/153675fcd870ad5b52eece2e5f8af067b73dc849/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "e021bf042372c69afba4bfa164199507b600c80894ff3c72cbde7f89679565c0",
+      "name": "m_d_xmas26",
+      "pushed_at": "2026-12-25T18:13:29Z",
+      "topics": [],
+      "updated_at": "2026-12-25T19:13:32Z",
+      "url": "https://github.com/westkitty/m_d_xmas26",
       "visibility": "public"
     },
     {
@@ -22249,7 +22564,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:13Z",
+        "inspected_at": "2026-12-26T16:52:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -22512,8 +22827,10 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -23292,7 +23609,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:05Z",
+        "inspected_at": "2026-12-26T16:52:51Z",
         "sources": {},
         "state": "partial"
       },
@@ -23576,13 +23893,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "e0b91f92b42926c5ce916aa3a27a27ed6785f6da",
+        "commit_sha": "2734a670ff30c88eccf70c32a056e61e11cd0217",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:02Z",
+        "inspected_at": "2026-12-26T16:52:49Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "e0b91f92b42926c5ce916aa3a27a27ed6785f6da",
+            "commit_sha": "2734a670ff30c88eccf70c32a056e61e11cd0217",
             "formats": {
               "json": [
                 "export"
@@ -23592,15 +23909,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/e0b91f92b42926c5ce916aa3a27a27ed6785f6da/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/2734a670ff30c88eccf70c32a056e61e11cd0217/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "aeb41f50c04aed3dbaa641b9eec4bf50fd7d5dffdee2ca0dfe6cc889d2441a66",
+      "metadata_sha256": "c71595634e5fe65631fe983309d6329787cb86a7b772e6c76a03bcc5b6fbc5af",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-24T17:48:26Z",
+      "pushed_at": "2026-12-25T17:49:22Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -24277,7 +24594,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:11Z",
+        "inspected_at": "2026-12-26T16:52:57Z",
         "sources": {},
         "state": "partial"
       },
@@ -25958,7 +26275,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:21Z",
+        "inspected_at": "2026-12-26T16:53:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -26038,27 +26355,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "944bc86d10213b0da2fa31fdf59a81f8570d8cf9",
+        "commit_sha": "bf237d9a6b79220fc86a0f6f2e8c0181d9b96658",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:01Z",
+        "inspected_at": "2026-12-26T16:52:48Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "944bc86d10213b0da2fa31fdf59a81f8570d8cf9",
+            "commit_sha": "bf237d9a6b79220fc86a0f6f2e8c0181d9b96658",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/944bc86d10213b0da2fa31fdf59a81f8570d8cf9/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/bf237d9a6b79220fc86a0f6f2e8c0181d9b96658/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "b6cfd376e7dd68dc221677383366683ad943ee6edb694923276bc8ea1f68b3d2",
+      "metadata_sha256": "ff9d9731cdb0088247f5fa3b07678a148ad9ffe8b3678bb06ea3847be8262128",
       "name": "westkitty",
-      "pushed_at": "2026-12-25T04:29:30Z",
+      "pushed_at": "2026-12-26T04:27:15Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -26075,7 +26392,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:08Z",
+        "inspected_at": "2026-12-26T16:52:54Z",
         "sources": {},
         "state": "partial"
       },
@@ -26235,7 +26552,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-25T17:49:14Z",
+        "inspected_at": "2026-12-26T16:53:00Z",
         "sources": {},
         "state": "partial"
       },
@@ -26371,6 +26688,7 @@
       "id": 1511026515,
       "inspection": {
         "commit_sha": "fae409f822219ac90b66440687ce0b8da99494f1",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-25T17:49:03Z",
         "sources": {
@@ -26407,7 +26725,7 @@
             "url": "https://github.com/westkitty/WoT_Explorer/blob/fae409f822219ac90b66440687ce0b8da99494f1/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "8f6d4167d156ed35b8206623122e186e928dd4a3996f59ec8d870b87c1bf247b",
