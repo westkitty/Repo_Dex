@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "2734a670ff30c88eccf70c32a056e61e11cd0217",
+        "commit_sha": "3fa2e8594318aa86ac53b4aa6e84b1426f432686",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/2734a670ff30c88eccf70c32a056e61e11cd0217/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/3fa2e8594318aa86ac53b4aa6e84b1426f432686/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -8907,7 +8907,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "0bc1d57db0a9afd348",
       "kind": "declared-package",
       "repository_id": 1511875102,
@@ -8928,7 +8928,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "bb45f62a4715150103",
       "kind": "declared-package",
       "repository_id": 1511875102,
@@ -8949,7 +8949,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "84f7068fdc60d3e110",
       "kind": "described-export",
       "repository_id": 1511875102,
@@ -8968,19 +8968,15 @@
       "token": "json"
     }
   ],
-  "content_sha256": "80a7200635aa4035fa77076a987dda591190d7de31effd9bc4e12e47d9a3b247",
+  "content_sha256": "5444d3ebcb35ce31754521c85f74e2605d88b1a544960eb464d9a9cbc4672ca3",
   "delta": {
     "archived": [],
     "changed": [
-      "DexDictate_MacOS",
       "Repo_Dex",
       "westkitty"
     ],
     "kind": "incremental",
-    "new": [
-      "DexPose",
-      "m_d_xmas26"
-    ],
+    "new": [],
     "removed": [],
     "renamed": []
   },
@@ -8991,12 +8987,12 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-26T16:53:06Z",
+  "generated_at": "2026-12-27T17:25:18Z",
   "inventory": {
     "complete": true,
     "cumulative_source_repositories": 207,
-    "historical_cached_repositories": 202,
-    "inspected_repositories": 23,
+    "historical_cached_repositories": 205,
+    "inspected_repositories": 22,
     "public_repositories": 266,
     "sampling_limit": 36,
     "source_errors": [
@@ -9029,6 +9025,12 @@
           "Branch unavailable"
         ],
         "repository": "DexDictate_ChromeOS"
+      },
+      {
+        "errors": [
+          "Branch unavailable"
+        ],
+        "repository": "DexDraw_Redux"
       },
       {
         "errors": [
@@ -9088,19 +9090,9 @@
   ],
   "observations": [
     {
-      "kind": "new",
-      "message": "New public repositories",
-      "repositories": [
-        "DexPose",
-        "m_d_xmas26"
-      ],
-      "severity": "info"
-    },
-    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
-        "DexDictate_MacOS",
         "Repo_Dex",
         "westkitty"
       ],
@@ -13189,7 +13181,7 @@
       ],
       "evidence_level": "described",
       "explanation": "m_d_xmas26 README links to Project-Template. A documentation link does not establish a software dependency or approved integration.",
-      "freshness": "sampled-head",
+      "freshness": "historical",
       "id": "a3a13a820112914476",
       "mechanism": "explicit repository URL",
       "status": "documented",
@@ -16016,7 +16008,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:55Z",
+        "inspected_at": "2026-12-27T17:24:53Z",
         "sources": {},
         "state": "partial"
       },
@@ -16655,7 +16647,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:55Z",
+        "inspected_at": "2026-12-27T17:24:52Z",
         "sources": {},
         "state": "partial"
       },
@@ -16738,7 +16730,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:58Z",
+        "inspected_at": "2026-12-27T17:24:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -16877,7 +16869,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:56Z",
+        "inspected_at": "2026-12-27T17:24:55Z",
         "sources": {},
         "state": "partial"
       },
@@ -16937,7 +16929,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:02Z",
+        "inspected_at": "2026-12-27T17:25:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -17472,7 +17464,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:52Z",
+        "inspected_at": "2026-12-27T17:24:47Z",
         "sources": {},
         "state": "partial"
       },
@@ -17494,8 +17486,11 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "errors": [],
+        "inspected_at": "2026-12-27T17:25:17Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -17987,7 +17982,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:53Z",
+        "inspected_at": "2026-12-27T17:24:49Z",
         "sources": {},
         "state": "partial"
       },
@@ -18488,7 +18483,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:52Z",
+        "inspected_at": "2026-12-27T17:24:46Z",
         "sources": {},
         "state": "partial"
       },
@@ -18534,6 +18529,7 @@
       "id": 1140132780,
       "inspection": {
         "commit_sha": "df8a026338b83a03bb6bea52980d6d2a46c49c25",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-25T17:49:00Z",
         "sources": {
@@ -18551,7 +18547,7 @@
             "url": "https://github.com/westkitty/DexDictate_MacOS/blob/df8a026338b83a03bb6bea52980d6d2a46c49c25/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "Swift",
       "metadata_sha256": "88256919961024721c66cf4de907a453df04a3965bdd2ef9dc91e049574da160",
@@ -18643,8 +18639,10 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "errors": [
+          "Branch unavailable"
+        ],
+        "state": "error"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -19049,6 +19047,7 @@
       "id": 1511875102,
       "inspection": {
         "commit_sha": "ded209265e5b1d41087dce5dd94ceb9ea5ca96a4",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-26T16:52:49Z",
         "sources": {
@@ -19083,7 +19082,7 @@
             "url": "https://github.com/westkitty/DexPose/blob/ded209265e5b1d41087dce5dd94ceb9ea5ca96a4/package.json"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "TypeScript",
       "metadata_sha256": "a03d2507ffdb14cc52a506af882b7701171405e77b3557b35e17f1c20974eda2",
@@ -19382,7 +19381,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:01Z",
+        "inspected_at": "2026-12-27T17:25:04Z",
         "sources": {},
         "state": "partial"
       },
@@ -19677,7 +19676,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:05Z",
+        "inspected_at": "2026-12-27T17:25:12Z",
         "sources": {},
         "state": "partial"
       },
@@ -20634,7 +20633,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:04Z",
+        "inspected_at": "2026-12-27T17:25:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -21306,7 +21305,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:03Z",
+        "inspected_at": "2026-12-27T17:25:09Z",
         "sources": {},
         "state": "partial"
       },
@@ -22258,6 +22257,7 @@
       "id": 1511671749,
       "inspection": {
         "commit_sha": "153675fcd870ad5b52eece2e5f8af067b73dc849",
+        "current_head_verified": false,
         "errors": [],
         "inspected_at": "2026-12-26T16:52:50Z",
         "sources": {
@@ -22274,7 +22274,7 @@
             "url": "https://github.com/westkitty/m_d_xmas26/blob/153675fcd870ad5b52eece2e5f8af067b73dc849/README.md"
           }
         },
-        "state": "inspected"
+        "state": "cached"
       },
       "language": "HTML",
       "metadata_sha256": "e021bf042372c69afba4bfa164199507b600c80894ff3c72cbde7f89679565c0",
@@ -22564,7 +22564,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:59Z",
+        "inspected_at": "2026-12-27T17:25:00Z",
         "sources": {},
         "state": "partial"
       },
@@ -23609,7 +23609,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:51Z",
+        "inspected_at": "2026-12-27T17:24:44Z",
         "sources": {},
         "state": "partial"
       },
@@ -23893,13 +23893,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "2734a670ff30c88eccf70c32a056e61e11cd0217",
+        "commit_sha": "3fa2e8594318aa86ac53b4aa6e84b1426f432686",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:49Z",
+        "inspected_at": "2026-12-27T17:24:43Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "2734a670ff30c88eccf70c32a056e61e11cd0217",
+            "commit_sha": "3fa2e8594318aa86ac53b4aa6e84b1426f432686",
             "formats": {
               "json": [
                 "export"
@@ -23909,15 +23909,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/2734a670ff30c88eccf70c32a056e61e11cd0217/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/3fa2e8594318aa86ac53b4aa6e84b1426f432686/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "c71595634e5fe65631fe983309d6329787cb86a7b772e6c76a03bcc5b6fbc5af",
+      "metadata_sha256": "5ff753ecca58cedd8499d943678ac264236bb380500743e64d75428682b13f48",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-25T17:49:22Z",
+      "pushed_at": "2026-12-26T16:53:07Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -24594,7 +24594,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:57Z",
+        "inspected_at": "2026-12-27T17:24:57Z",
         "sources": {},
         "state": "partial"
       },
@@ -26130,8 +26130,11 @@
       "full_name": "westkitty/Vault_Architect",
       "id": 1214827574,
       "inspection": {
-        "historical_commit_sha": "",
-        "state": "not-selected"
+        "commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
+        "errors": [],
+        "inspected_at": "2026-12-27T17:25:18Z",
+        "sources": {},
+        "state": "partial"
       },
       "language": "HTML",
       "metadata_sha256": "2d5fe86645937789621a40ce029ecaa4d932ebe7e555ab3e28500773086161fa",
@@ -26275,7 +26278,7 @@
       "inspection": {
         "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:06Z",
+        "inspected_at": "2026-12-27T17:25:14Z",
         "sources": {},
         "state": "partial"
       },
@@ -26355,27 +26358,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "bf237d9a6b79220fc86a0f6f2e8c0181d9b96658",
+        "commit_sha": "83f89a3a60df9d56171aeffd03359de27e80d38d",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:48Z",
+        "inspected_at": "2026-12-27T17:24:41Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "bf237d9a6b79220fc86a0f6f2e8c0181d9b96658",
+            "commit_sha": "83f89a3a60df9d56171aeffd03359de27e80d38d",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/bf237d9a6b79220fc86a0f6f2e8c0181d9b96658/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/83f89a3a60df9d56171aeffd03359de27e80d38d/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "ff9d9731cdb0088247f5fa3b07678a148ad9ffe8b3678bb06ea3847be8262128",
+      "metadata_sha256": "7c833ca3ad1bf0f55549ecf9a3a5976f8af3c4ea9e571699758816f8319033da",
       "name": "westkitty",
-      "pushed_at": "2026-12-26T04:27:15Z",
+      "pushed_at": "2026-12-26T17:17:03Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -26392,7 +26395,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-26T16:52:54Z",
+        "inspected_at": "2026-12-27T17:24:50Z",
         "sources": {},
         "state": "partial"
       },
@@ -26552,7 +26555,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-26T16:53:00Z",
+        "inspected_at": "2026-12-27T17:25:02Z",
         "sources": {},
         "state": "partial"
       },
