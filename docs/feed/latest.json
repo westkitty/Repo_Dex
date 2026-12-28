@@ -2250,7 +2250,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "a48831fb3008984090",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2271,7 +2271,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "c4f7a0390592fcd85a",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2292,7 +2292,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "083e1e82808dcec21c",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2313,7 +2313,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "located",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "bd58aca56271a09921",
       "kind": "declared-package",
       "repository_id": 1340180608,
@@ -2334,7 +2334,7 @@
     {
       "constraint": "Declaration only; interfaces, tests, transfer and runtime operation remain unverified.",
       "evidence_level": "described",
-      "freshness": "historical",
+      "freshness": "sampled-head",
       "id": "2cfca63527d5e3cb14",
       "kind": "described-import",
       "repository_id": 1340180608,
@@ -6015,14 +6015,14 @@
       "repository_id": 1438116524,
       "source": {
         "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-        "commit_sha": "3fa2e8594318aa86ac53b4aa6e84b1426f432686",
+        "commit_sha": "c663220bf3123d69116ecee2ed1c013f7ccae93b",
         "level": "described",
         "mechanism": "described-export json",
         "path": "README.md",
         "repository": "Repo_Dex",
         "repository_id": 1438116524,
         "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-        "url": "https://github.com/westkitty/Repo_Dex/blob/3fa2e8594318aa86ac53b4aa6e84b1426f432686/README.md"
+        "url": "https://github.com/westkitty/Repo_Dex/blob/c663220bf3123d69116ecee2ed1c013f7ccae93b/README.md"
       },
       "statement": "README describes export of json",
       "token": "json"
@@ -8968,15 +8968,24 @@
       "token": "json"
     }
   ],
-  "content_sha256": "5444d3ebcb35ce31754521c85f74e2605d88b1a544960eb464d9a9cbc4672ca3",
+  "content_sha256": "59f336cf3d6392858405e110c5c5ed443f6317f9033c2f1866d464ac0d72f782",
   "delta": {
     "archived": [],
     "changed": [
+      "DexCast",
+      "DexCleaner_MacOS",
+      "museum-of-me-vnext",
       "Repo_Dex",
       "westkitty"
     ],
     "kind": "incremental",
-    "new": [],
+    "new": [
+      "death-of-a-star",
+      "Eye_of_the_Storm",
+      "falling-of-babel",
+      "Starsilk_Tension_of_the_All",
+      "The_Night_Again"
+    ],
     "removed": [],
     "renamed": []
   },
@@ -8987,13 +8996,13 @@
     "verified",
     "transferred"
   ],
-  "generated_at": "2026-12-27T17:25:18Z",
+  "generated_at": "2026-12-28T21:33:10Z",
   "inventory": {
     "complete": true,
-    "cumulative_source_repositories": 207,
-    "historical_cached_repositories": 205,
-    "inspected_repositories": 22,
-    "public_repositories": 266,
+    "cumulative_source_repositories": 212,
+    "historical_cached_repositories": 202,
+    "inspected_repositories": 27,
+    "public_repositories": 271,
     "sampling_limit": 36,
     "source_errors": [
       {
@@ -9024,24 +9033,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "DexDictate_ChromeOS"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "DexDraw_Redux"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "Game_Art_Director"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "gsun_ai"
       },
       {
@@ -9066,18 +9057,6 @@
         "errors": [
           "Branch unavailable"
         ],
-        "repository": "OffGrid"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "repository": "Project_Forge"
-      },
-      {
-        "errors": [
-          "Branch unavailable"
-        ],
         "repository": "Sprite_Foundry"
       }
     ]
@@ -9090,9 +9069,24 @@
   ],
   "observations": [
     {
+      "kind": "new",
+      "message": "New public repositories",
+      "repositories": [
+        "death-of-a-star",
+        "Eye_of_the_Storm",
+        "falling-of-babel",
+        "Starsilk_Tension_of_the_All",
+        "The_Night_Again"
+      ],
+      "severity": "info"
+    },
+    {
       "kind": "changed",
       "message": "Repository metadata or push state changed",
       "repositories": [
+        "DexCast",
+        "DexCleaner_MacOS",
+        "museum-of-me-vnext",
         "Repo_Dex",
         "westkitty"
       ],
@@ -12849,6 +12843,30 @@
       "type": "shared-technology"
     },
     {
+      "a": 1514428905,
+      "b": 1490246933,
+      "evidence": [
+        {
+          "blob_sha": "92149ffcc28bf1e36b8e15388a7fd989eca18a7f",
+          "commit_sha": "441962c8cbe5ae0bd279e007972ad2365ea41f26",
+          "level": "described",
+          "mechanism": "explicit GitHub repository URL",
+          "path": "README.md",
+          "repository": "Starsilk_Tension_of_the_All",
+          "repository_id": 1514428905,
+          "sha256": "12ef80d481492d8ac04c7c6c571fcbef648c10b379f275672d0b2015c74aa92d",
+          "url": "https://github.com/westkitty/Starsilk_Tension_of_the_All/blob/441962c8cbe5ae0bd279e007972ad2365ea41f26/README.md"
+        }
+      ],
+      "evidence_level": "described",
+      "explanation": "Starsilk_Tension_of_the_All README links to Project-Template. A documentation link does not establish a software dependency or approved integration.",
+      "freshness": "sampled-head",
+      "id": "9723f4ca595f67e662",
+      "mechanism": "explicit repository URL",
+      "status": "documented",
+      "type": "readme-reference"
+    },
+    {
       "a": 1345619777,
       "b": 1453618290,
       "evidence": [
@@ -16008,7 +16026,7 @@
       "inspection": {
         "commit_sha": "eb002109d45257eabaec2fb48803a3c82a15a030",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:53Z",
+        "inspected_at": "2026-12-28T21:32:54Z",
         "sources": {},
         "state": "partial"
       },
@@ -16647,7 +16665,7 @@
       "inspection": {
         "commit_sha": "dd6b278e8c493b9322d47de70f3bf89a1d0f6fa5",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:52Z",
+        "inspected_at": "2026-12-28T21:32:53Z",
         "sources": {},
         "state": "partial"
       },
@@ -16730,7 +16748,7 @@
       "inspection": {
         "commit_sha": "5bd357e14d9b68776d50b1dee0829b7bd5ab939f",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:59Z",
+        "inspected_at": "2026-12-28T21:32:59Z",
         "sources": {},
         "state": "partial"
       },
@@ -16869,7 +16887,7 @@
       "inspection": {
         "commit_sha": "b32877bdff5de1adb3ad51307f8f7b827ad6561b",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:55Z",
+        "inspected_at": "2026-12-28T21:32:56Z",
         "sources": {},
         "state": "partial"
       },
@@ -16929,7 +16947,7 @@
       "inspection": {
         "commit_sha": "9d9271d4d966f87df412759a374614ca343733ce",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:07Z",
+        "inspected_at": "2026-12-28T21:33:06Z",
         "sources": {},
         "state": "partial"
       },
@@ -17116,6 +17134,41 @@
       "topics": [],
       "updated_at": "2026-10-28T10:47:15Z",
       "url": "https://github.com/westkitty/Deadlight_Pantheon",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "The Death of a Star — single-file WebGL2 + WebAudio Type II core-collapse supernova spectacle",
+      "fork": false,
+      "full_name": "westkitty/death-of-a-star",
+      "id": 1514504716,
+      "inspection": {
+        "commit_sha": "d2c76cd4ba8c92a332da6cf3b4f5ab264cf3429d",
+        "errors": [],
+        "inspected_at": "2026-12-28T21:32:44Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "32d0501b6d2f66ba9386a1b9398d57c868b8bca5",
+            "commit_sha": "d2c76cd4ba8c92a332da6cf3b4f5ab264cf3429d",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "8c581eefc844e294367ad1d8424f5d3d453413f1af597ce53aabd19e4f775879",
+            "url": "https://github.com/westkitty/death-of-a-star/blob/d2c76cd4ba8c92a332da6cf3b4f5ab264cf3429d/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "1ddd8aebc8f886bd587f2065dfb2a13a97d810a5eb2d46352562aa4c65a1f57c",
+      "name": "death-of-a-star",
+      "pushed_at": "2026-12-28T02:15:35Z",
+      "topics": [],
+      "updated_at": "2026-12-28T02:15:38Z",
+      "url": "https://github.com/westkitty/death-of-a-star",
       "visibility": "public"
     },
     {
@@ -17464,7 +17517,7 @@
       "inspection": {
         "commit_sha": "1ff00d7f9982001fe6a96ccd0919bfcf25657375",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:47Z",
+        "inspected_at": "2026-12-28T21:32:49Z",
         "sources": {},
         "state": "partial"
       },
@@ -17486,11 +17539,8 @@
       "full_name": "westkitty/Dex_Hub",
       "id": 1153890810,
       "inspection": {
-        "commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
-        "errors": [],
-        "inspected_at": "2026-12-27T17:25:17Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "884adeb8d53c5c12d8098e0f030bd120047cd60a",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "0c675555e59dc0081125dc278cbe81012da9b2f2eca280482abc059f095e0670",
@@ -17982,7 +18032,7 @@
       "inspection": {
         "commit_sha": "fa5d2cd57ffd3c44e909c9056f30d49796ae6948",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:49Z",
+        "inspected_at": "2026-12-28T21:32:50Z",
         "sources": {},
         "state": "partial"
       },
@@ -18314,28 +18364,27 @@
       "full_name": "westkitty/DexCast",
       "id": 1281658135,
       "inspection": {
-        "commit_sha": "9c3159531ca960376d682bae18ab11486eac6c18",
-        "current_head_verified": false,
+        "commit_sha": "6ed05a3fe858faeabb212c8b6fc34711402c256e",
         "errors": [],
-        "inspected_at": "2026-12-20T16:11:42Z",
+        "inspected_at": "2026-12-28T21:32:34Z",
         "sources": {
           "README.md": {
             "blob_sha": "31aeb0b7ef8d2c67e59e426e51ac00b5bef21182",
-            "commit_sha": "9c3159531ca960376d682bae18ab11486eac6c18",
+            "commit_sha": "6ed05a3fe858faeabb212c8b6fc34711402c256e",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "a963a881354c7c30ada26980708e5beb5b00c7d811ef7570064b41b882e7efbf",
-            "url": "https://github.com/westkitty/DexCast/blob/9c3159531ca960376d682bae18ab11486eac6c18/README.md"
+            "url": "https://github.com/westkitty/DexCast/blob/6ed05a3fe858faeabb212c8b6fc34711402c256e/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "a5d3471275ef4ee309c1b697b51cdefc139cead8d5438981dac7fb0941fcc676",
+      "metadata_sha256": "1ef66a6f054a197d4998a27208661c903fd1d808472c58ebfd80bafe8b5e16de",
       "name": "DexCast",
-      "pushed_at": "2026-12-19T20:37:10Z",
+      "pushed_at": "2026-12-28T16:40:32Z",
       "topics": [],
       "updated_at": "2026-09-28T03:51:30Z",
       "url": "https://github.com/westkitty/DexCast",
@@ -18350,30 +18399,29 @@
       "full_name": "westkitty/DexCleaner_MacOS",
       "id": 1241132202,
       "inspection": {
-        "commit_sha": "c158f7c2887fe3111bde43f8d905d90c3fc1d93f",
-        "current_head_verified": false,
+        "commit_sha": "8a479b45ab2c10393452ec6ebc7739e39ffbba57",
         "errors": [],
-        "inspected_at": "2026-11-08T21:26:28Z",
+        "inspected_at": "2026-12-28T21:32:35Z",
         "sources": {
           "README.md": {
-            "blob_sha": "676c00448acaf7b59f02d09c89a91cbde3289d81",
-            "commit_sha": "c158f7c2887fe3111bde43f8d905d90c3fc1d93f",
+            "blob_sha": "b505686cd303d0810346817336af931362a2d809",
+            "commit_sha": "8a479b45ab2c10393452ec6ebc7739e39ffbba57",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [
               "DexCleaner_MacOS"
             ],
-            "sha256": "d0d847bda018fa3beee5d81ec93b438458c60ab9e960338b1d98b842693918de",
-            "url": "https://github.com/westkitty/DexCleaner_MacOS/blob/c158f7c2887fe3111bde43f8d905d90c3fc1d93f/README.md"
+            "sha256": "db1ae069126742c6d66c9d247919ea67f9792168b6ad2b2555faebbcd08f1416",
+            "url": "https://github.com/westkitty/DexCleaner_MacOS/blob/8a479b45ab2c10393452ec6ebc7739e39ffbba57/README.md"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "Swift",
-      "metadata_sha256": "7f56ee1c5a8d56ed095a173ab9cbe58a35c791ef6ba895df9c662ed5e62f01b4",
+      "metadata_sha256": "90e72f4088034263af11dde9e8679c716af2aab3c1f3bbd81cab76a6e4560c36",
       "name": "DexCleaner_MacOS",
-      "pushed_at": "2026-09-30T13:21:58Z",
+      "pushed_at": "2026-12-28T13:40:23Z",
       "topics": [],
       "updated_at": "2026-09-30T13:22:30Z",
       "url": "https://github.com/westkitty/DexCleaner_MacOS",
@@ -18483,7 +18531,7 @@
       "inspection": {
         "commit_sha": "657f59c5584f4ae8b45d705824afbae2ef4eaa19",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:46Z",
+        "inspected_at": "2026-12-28T21:32:48Z",
         "sources": {},
         "state": "partial"
       },
@@ -18505,10 +18553,8 @@
       "full_name": "westkitty/DexDictate_ChromeOS",
       "id": 1300405530,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "2df151067d58d7769cfe2849b0541a6d483fc8924789192ab3d9d523ef0e4f6e",
@@ -18639,10 +18685,8 @@
       "full_name": "westkitty/DexDraw_Redux",
       "id": 1228947668,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "86491eca409b8ade86d122cee44ce945c9862d7eac128123abac0268e3c243f8",
@@ -19381,7 +19425,7 @@
       "inspection": {
         "commit_sha": "b1986d53e3dace66dabcd9ac1f5eb2d5fdae2bff",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:04Z",
+        "inspected_at": "2026-12-28T21:33:03Z",
         "sources": {},
         "state": "partial"
       },
@@ -19676,7 +19720,7 @@
       "inspection": {
         "commit_sha": "907922387731458a3f9e8a72b8ed5013b34ca790",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:12Z",
+        "inspected_at": "2026-12-28T21:33:10Z",
         "sources": {},
         "state": "partial"
       },
@@ -20149,6 +20193,41 @@
       "default_branch": "main",
       "description": "",
       "fork": false,
+      "full_name": "westkitty/Eye_of_the_Storm",
+      "id": 1514510586,
+      "inspection": {
+        "commit_sha": "e86d57c0c101f0f2015226ecfc0ae858e69bc071",
+        "errors": [],
+        "inspected_at": "2026-12-28T21:32:43Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "307dc4e9621ef19573dd639b77063333a7118114",
+            "commit_sha": "e86d57c0c101f0f2015226ecfc0ae858e69bc071",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "3a5a7da395d70aa8bdfb805c81936fce4ecc1325069394285a0334ebeb38731c",
+            "url": "https://github.com/westkitty/Eye_of_the_Storm/blob/e86d57c0c101f0f2015226ecfc0ae858e69bc071/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "e13b228ea153959bfebe04665585f1017120e536df9ab492f4421ff31c265740",
+      "name": "Eye_of_the_Storm",
+      "pushed_at": "2026-12-28T02:29:18Z",
+      "topics": [],
+      "updated_at": "2026-12-28T03:29:21Z",
+      "url": "https://github.com/westkitty/Eye_of_the_Storm",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
       "full_name": "westkitty/FaceStuff",
       "id": 1236123945,
       "inspection": {
@@ -20177,6 +20256,41 @@
       "topics": [],
       "updated_at": "2026-05-12T03:32:21Z",
       "url": "https://github.com/westkitty/FaceStuff",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/falling-of-babel",
+      "id": 1514513313,
+      "inspection": {
+        "commit_sha": "f80449c8d8cb6132d5dde67702a4c653017624fb",
+        "errors": [],
+        "inspected_at": "2026-12-28T21:32:41Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "d295f2ad66e8e8f4e5602ccdddc78a25da5ee9bc",
+            "commit_sha": "f80449c8d8cb6132d5dde67702a4c653017624fb",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "1253775a6aac264bfa412b8bd798110127e603a62c4cc89605d17de645d08e22",
+            "url": "https://github.com/westkitty/falling-of-babel/blob/f80449c8d8cb6132d5dde67702a4c653017624fb/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "32d50f4394541c3a3b7fe77274e197b4dc30db7f785266023932534850d9e0bc",
+      "name": "falling-of-babel",
+      "pushed_at": "2026-12-28T04:25:10Z",
+      "topics": [],
+      "updated_at": "2026-12-28T02:26:04Z",
+      "url": "https://github.com/westkitty/falling-of-babel",
       "visibility": "public"
     },
     {
@@ -20633,7 +20747,7 @@
       "inspection": {
         "commit_sha": "3ffae40e8895fd5224d8d4e99bd06a10edbe5d25",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:10Z",
+        "inspected_at": "2026-12-28T21:33:08Z",
         "sources": {},
         "state": "partial"
       },
@@ -20711,10 +20825,8 @@
       "full_name": "westkitty/Game_Art_Director",
       "id": 1300529830,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "2c933db9e97d66761bc058d70f9f37a1ecabe357e4c60fd3b70ee9e117bbb178",
@@ -21305,7 +21417,7 @@
       "inspection": {
         "commit_sha": "804183db245f50199fce0a381ecf8bf886582b93",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:09Z",
+        "inspected_at": "2026-12-28T21:33:07Z",
         "sources": {},
         "state": "partial"
       },
@@ -22564,7 +22676,7 @@
       "inspection": {
         "commit_sha": "1a0fb6df7eb90598ff3947bab73a214192f49b3e",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:00Z",
+        "inspected_at": "2026-12-28T21:33:00Z",
         "sources": {},
         "state": "partial"
       },
@@ -22659,9 +22771,8 @@
       "id": 1340180608,
       "inspection": {
         "commit_sha": "de274b5b3c376f59831d7a507a371b3e85b89445",
-        "current_head_verified": false,
         "errors": [],
-        "inspected_at": "2026-12-23T17:55:18Z",
+        "inspected_at": "2026-12-28T21:32:36Z",
         "sources": {
           "README.md": {
             "blob_sha": "d097f8e10495bebc760752bcd3a90d58f4a307a7",
@@ -22700,12 +22811,12 @@
             "url": "https://github.com/westkitty/museum-of-me-vnext/blob/de274b5b3c376f59831d7a507a371b3e85b89445/package.json"
           }
         },
-        "state": "cached"
+        "state": "inspected"
       },
       "language": "TypeScript",
-      "metadata_sha256": "4094161eb8e7962d869eb2a5d166cab4809c92d5e99a684649da34deb3f16f47",
+      "metadata_sha256": "e35351070e2c5c844ad8c5c5298c4cd36801859f22e0cb5f8ce173ca5e02b95f",
       "name": "museum-of-me-vnext",
-      "pushed_at": "2026-12-23T17:46:39Z",
+      "pushed_at": "2026-12-28T05:09:11Z",
       "topics": [],
       "updated_at": "2026-11-12T02:27:01Z",
       "url": "https://github.com/westkitty/museum-of-me-vnext",
@@ -22827,10 +22938,8 @@
       "full_name": "westkitty/OffGrid",
       "id": 1265562759,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "7f55c5f2b9dbae96ab28aaf907ebff8660dade45c5d076f6f57aea8b939defed",
@@ -23609,7 +23718,7 @@
       "inspection": {
         "commit_sha": "325219d444794f9a62d98e247689cae8528be726",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:44Z",
+        "inspected_at": "2026-12-28T21:32:47Z",
         "sources": {},
         "state": "partial"
       },
@@ -23631,10 +23740,8 @@
       "full_name": "westkitty/Project_Forge",
       "id": 1268688565,
       "inspection": {
-        "errors": [
-          "Branch unavailable"
-        ],
-        "state": "error"
+        "historical_commit_sha": "",
+        "state": "not-selected"
       },
       "language": "",
       "metadata_sha256": "1ba2ad193e3287d1ee4752104e426cf3407b2b49f0761757e537457104bbfab5",
@@ -23893,13 +24000,13 @@
       "full_name": "westkitty/Repo_Dex",
       "id": 1438116524,
       "inspection": {
-        "commit_sha": "3fa2e8594318aa86ac53b4aa6e84b1426f432686",
+        "commit_sha": "c663220bf3123d69116ecee2ed1c013f7ccae93b",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:43Z",
+        "inspected_at": "2026-12-28T21:32:39Z",
         "sources": {
           "README.md": {
             "blob_sha": "f789c47e964dc932353c7815293116dd8d0be3be",
-            "commit_sha": "3fa2e8594318aa86ac53b4aa6e84b1426f432686",
+            "commit_sha": "c663220bf3123d69116ecee2ed1c013f7ccae93b",
             "formats": {
               "json": [
                 "export"
@@ -23909,15 +24016,15 @@
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "df9c19a4fb8f655760642f1a91f93705e79b56cc4e71a146f3ee18fbded4bfdc",
-            "url": "https://github.com/westkitty/Repo_Dex/blob/3fa2e8594318aa86ac53b4aa6e84b1426f432686/README.md"
+            "url": "https://github.com/westkitty/Repo_Dex/blob/c663220bf3123d69116ecee2ed1c013f7ccae93b/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "5ff753ecca58cedd8499d943678ac264236bb380500743e64d75428682b13f48",
+      "metadata_sha256": "697cf14bfe0d26c35a15bed8fabe28ec64bbdb094009f449bb737f8a562dc1f1",
       "name": "Repo_Dex",
-      "pushed_at": "2026-12-26T16:53:07Z",
+      "pushed_at": "2026-12-27T17:25:19Z",
       "topics": [],
       "updated_at": "2026-11-11T19:44:58Z",
       "url": "https://github.com/westkitty/Repo_Dex",
@@ -24594,7 +24701,7 @@
       "inspection": {
         "commit_sha": "a8face4e8969254940cc5ff5c120e3decf555a57",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:57Z",
+        "inspected_at": "2026-12-28T21:32:57Z",
         "sources": {},
         "state": "partial"
       },
@@ -25382,6 +25489,43 @@
       "aliases": [],
       "archived": false,
       "default_branch": "main",
+      "description": "",
+      "fork": false,
+      "full_name": "westkitty/Starsilk_Tension_of_the_All",
+      "id": 1514428905,
+      "inspection": {
+        "commit_sha": "441962c8cbe5ae0bd279e007972ad2365ea41f26",
+        "errors": [],
+        "inspected_at": "2026-12-28T21:32:45Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "92149ffcc28bf1e36b8e15388a7fd989eca18a7f",
+            "commit_sha": "441962c8cbe5ae0bd279e007972ad2365ea41f26",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [
+              "Project-Template"
+            ],
+            "sha256": "12ef80d481492d8ac04c7c6c571fcbef648c10b379f275672d0b2015c74aa92d",
+            "url": "https://github.com/westkitty/Starsilk_Tension_of_the_All/blob/441962c8cbe5ae0bd279e007972ad2365ea41f26/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "be9e10a4359df0af6e29bfd10e1b547a982586a0ecc54e14ea22b19799a63807",
+      "name": "Starsilk_Tension_of_the_All",
+      "pushed_at": "2026-12-28T02:14:23Z",
+      "topics": [],
+      "updated_at": "2026-12-28T01:47:16Z",
+      "url": "https://github.com/westkitty/Starsilk_Tension_of_the_All",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
       "description": "Turn any real town's OpenStreetMap buildings into a destructible 3D city for an original giant monster. three.js + cannon-es.",
       "fork": false,
       "full_name": "westkitty/stomp-your-own-town",
@@ -25944,6 +26088,41 @@
       "default_branch": "main",
       "description": "",
       "fork": false,
+      "full_name": "westkitty/The_Night_Again",
+      "id": 1515187799,
+      "inspection": {
+        "commit_sha": "6cbefbe2708d9420ceb68cc5817d033703be33c0",
+        "errors": [],
+        "inspected_at": "2026-12-28T21:32:40Z",
+        "sources": {
+          "README.md": {
+            "blob_sha": "89abfda5275090dd8f9d043463e7ec12d3aea5ae",
+            "commit_sha": "6cbefbe2708d9420ceb68cc5817d033703be33c0",
+            "formats": {},
+            "level": "described",
+            "path": "README.md",
+            "referenced_repositories": [],
+            "sha256": "131ef82be44c896777b9fcfd0457beea39dcbd31ed142c9895bb7361ee10ceaf",
+            "url": "https://github.com/westkitty/The_Night_Again/blob/6cbefbe2708d9420ceb68cc5817d033703be33c0/README.md"
+          }
+        },
+        "state": "inspected"
+      },
+      "language": "HTML",
+      "metadata_sha256": "c8be3f5ba4fa5b3653020202cbd54a66bbe708f8f5a96990417104c87cd8c618",
+      "name": "The_Night_Again",
+      "pushed_at": "2026-12-28T17:06:40Z",
+      "topics": [],
+      "updated_at": "2026-12-28T14:43:47Z",
+      "url": "https://github.com/westkitty/The_Night_Again",
+      "visibility": "public"
+    },
+    {
+      "aliases": [],
+      "archived": false,
+      "default_branch": "main",
+      "description": "",
+      "fork": false,
       "full_name": "westkitty/The_Screen_Weasels",
       "id": 1367693902,
       "inspection": {
@@ -26130,11 +26309,8 @@
       "full_name": "westkitty/Vault_Architect",
       "id": 1214827574,
       "inspection": {
-        "commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
-        "errors": [],
-        "inspected_at": "2026-12-27T17:25:18Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "43bf3685007b64134b9e3a6c20ea09a48dd8db02",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "2d5fe86645937789621a40ce029ecaa4d932ebe7e555ab3e28500773086161fa",
@@ -26276,11 +26452,8 @@
       "full_name": "westkitty/welcome_to_vibe_coding",
       "id": 1258993482,
       "inspection": {
-        "commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
-        "errors": [],
-        "inspected_at": "2026-12-27T17:25:14Z",
-        "sources": {},
-        "state": "partial"
+        "historical_commit_sha": "cd3fabea9dd4dcca91b1fd91b599b5608214cc22",
+        "state": "not-selected"
       },
       "language": "HTML",
       "metadata_sha256": "d246e43b22db2c2b6d06039270acee3bcb120409f1d3cb9f413c162a66b3099c",
@@ -26358,27 +26531,27 @@
       "full_name": "westkitty/westkitty",
       "id": 1167956798,
       "inspection": {
-        "commit_sha": "83f89a3a60df9d56171aeffd03359de27e80d38d",
+        "commit_sha": "fba8ae472273d0612786b997c2a3947019c839fc",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:41Z",
+        "inspected_at": "2026-12-28T21:32:37Z",
         "sources": {
           "README.md": {
             "blob_sha": "7657b525c87153c56c5f391962a348bb43660e10",
-            "commit_sha": "83f89a3a60df9d56171aeffd03359de27e80d38d",
+            "commit_sha": "fba8ae472273d0612786b997c2a3947019c839fc",
             "formats": {},
             "level": "described",
             "path": "README.md",
             "referenced_repositories": [],
             "sha256": "ff1e5240a084c6d36698818bc3d0d15d45883e42786b4d0ddc3bf4c28b3a5366",
-            "url": "https://github.com/westkitty/westkitty/blob/83f89a3a60df9d56171aeffd03359de27e80d38d/README.md"
+            "url": "https://github.com/westkitty/westkitty/blob/fba8ae472273d0612786b997c2a3947019c839fc/README.md"
           }
         },
         "state": "inspected"
       },
       "language": "Python",
-      "metadata_sha256": "7c833ca3ad1bf0f55549ecf9a3a5976f8af3c4ea9e571699758816f8319033da",
+      "metadata_sha256": "d6cf131ea82f34592563ca61c0d0355b815776deac3dcc166872aa50e1b35d5b",
       "name": "westkitty",
-      "pushed_at": "2026-12-26T17:17:03Z",
+      "pushed_at": "2026-12-28T04:35:50Z",
       "topics": [],
       "updated_at": "2026-11-12T06:36:27Z",
       "url": "https://github.com/westkitty/westkitty",
@@ -26395,7 +26568,7 @@
       "inspection": {
         "commit_sha": "e31d9a68e8c31d92e15f2d3aca998829c90da39b",
         "errors": [],
-        "inspected_at": "2026-12-27T17:24:50Z",
+        "inspected_at": "2026-12-28T21:32:51Z",
         "sources": {},
         "state": "partial"
       },
@@ -26555,7 +26728,7 @@
       "inspection": {
         "commit_sha": "e4a8be0ca6262366c0d4849d2b3199d669ef9f0e",
         "errors": [],
-        "inspected_at": "2026-12-27T17:25:02Z",
+        "inspected_at": "2026-12-28T21:33:02Z",
         "sources": {},
         "state": "partial"
       },
